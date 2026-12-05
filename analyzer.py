@@ -34,10 +34,19 @@ except Exception:
     DEEPL_AVAILABLE = False
 
 try:
-    import google.generativeai as genai
+    from google import genai
     GEMINI_AVAILABLE = True
 except Exception:
     GEMINI_AVAILABLE = False
+
+# 旧SDK（google-generativeai）はサポート終了、旧モデル名 gemini-pro も提供終了したため、
+# 後継SDK（google-genai）と現行モデルを使う
+GEMINI_MODEL = "gemini-2.5-flash"
+
+
+def _gemini_generate(prompt, api_key):
+    client = genai.Client(api_key=api_key)
+    return client.models.generate_content(model=GEMINI_MODEL, contents=prompt).text
 
 try:
     from groq import Groq
@@ -487,12 +496,7 @@ def assess_bug_with_gemini(headline, release_note, user_comment, api_key):
         return None
 
     try:
-        genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-pro')
-        prompt = _build_assessment_prompt(headline, release_note, user_comment)
-
-        response = model.generate_content(prompt)
-        return response.text
+        return _gemini_generate(_build_assessment_prompt(headline, release_note, user_comment), api_key)
     except Exception:
         return None
 
@@ -603,10 +607,7 @@ def _call_gemini_prompt(prompt, api_key):
         return None
     for attempt in range(_AI_CALL_RETRIES):
         try:
-            genai.configure(api_key=api_key)
-            model = genai.GenerativeModel('gemini-pro')
-            response = model.generate_content(prompt)
-            return response.text.strip()
+            return _gemini_generate(prompt, api_key).strip()
         except Exception:
             if attempt < _AI_CALL_RETRIES - 1:
                 time.sleep(0.5 * (attempt + 1))
