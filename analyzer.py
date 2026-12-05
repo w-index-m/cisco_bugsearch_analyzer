@@ -41,7 +41,7 @@ except Exception:
 
 # 旧SDK（google-generativeai）はサポート終了、旧モデル名 gemini-pro も提供終了したため、
 # 後継SDK（google-genai）と現行モデルを使う
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = "gemini-3.5-flash"
 
 
 def _gemini_generate(prompt, api_key):
