@@ -80,7 +80,7 @@ def check_openrouter(api_key):
                 "X-Title": "Cisco Bug Search Analyzer",
             },
             json={
-                "model": "mistralai/mistral-7b-instruct",
+                "model": "mistralai/mistral-small-3.2-24b-instruct",
                 "messages": [{"role": "user", "content": "ping"}],
                 "max_tokens": 5,
             },

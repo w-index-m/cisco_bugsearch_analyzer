@@ -42,6 +42,8 @@ except Exception:
 # 旧SDK（google-generativeai）はサポート終了、旧モデル名 gemini-pro も提供終了したため、
 # 後継SDK（google-genai）と現行モデルを使う
 GEMINI_MODEL = "gemini-3.5-flash"
+# OpenRouterの旧モデル mistralai/mistral-7b-instruct は提供終了（一覧から削除）したため現行モデルを使う
+OPEN_ROUTER_MODEL = "mistralai/mistral-small-3.2-24b-instruct"
 
 
 def _gemini_generate(prompt, api_key):
@@ -517,7 +519,7 @@ def assess_bug_with_open_router(headline, release_note, user_comment, api_key):
                 "X-Title": "Cisco Bug Search Analyzer"
             },
             json={
-                "model": "mistralai/mistral-7b-instruct",
+                "model": OPEN_ROUTER_MODEL,
                 "messages": [
                     {"role": "user", "content": prompt}
                 ],
@@ -628,7 +630,7 @@ def _call_open_router_prompt(prompt, api_key, max_tokens=150):
                     "X-Title": "Cisco Bug Search Analyzer"
                 },
                 json={
-                    "model": "mistralai/mistral-7b-instruct",
+                    "model": OPEN_ROUTER_MODEL,
                     "messages": [{"role": "user", "content": prompt}],
                     "max_tokens": max_tokens
                 },
