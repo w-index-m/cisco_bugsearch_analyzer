@@ -34,10 +34,21 @@ except Exception:
     DEEPL_AVAILABLE = False
 
 try:
-    import google.generativeai as genai
+    from google import genai
     GEMINI_AVAILABLE = True
 except Exception:
     GEMINI_AVAILABLE = False
+
+# 旧SDK（google-generativeai）はサポート終了、旧モデル名 gemini-pro も提供終了したため、
+# 後継SDK（google-genai）と現行モデルを使う
+GEMINI_MODEL = "gemini-3.5-flash"
+# OpenRouterの旧モデル mistralai/mistral-7b-instruct は提供終了（一覧から削除）したため現行モデルを使う
+OPEN_ROUTER_MODEL = "mistralai/mistral-small-3.2-24b-instruct"
+
+
+def _gemini_generate(prompt, api_key):
+    client = genai.Client(api_key=api_key)
+    return client.models.generate_content(model=GEMINI_MODEL, contents=prompt).text
 
 try:
     from groq import Groq
@@ -230,7 +241,7 @@ def translate_headline_deepl(text, api_key):
     if not text or len(text) < 3:
         return text
     try:
-        translator = deepl.Translator(api_key)
+        translator = deepl.DeepLClient(api_key)
         result = translator.translate_text(text, source_lang="EN", target_lang="JA")
         return result.text
     except Exception:
@@ -487,12 +498,7 @@ def assess_bug_with_gemini(headline, release_note, user_comment, api_key):
         return None
 
     try:
-        genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-pro')
-        prompt = _build_assessment_prompt(headline, release_note, user_comment)
-
-        response = model.generate_content(prompt)
-        return response.text
+        return _gemini_generate(_build_assessment_prompt(headline, release_note, user_comment), api_key)
     except Exception:
         return None
 
@@ -513,7 +519,7 @@ def assess_bug_with_open_router(headline, release_note, user_comment, api_key):
                 "X-Title": "Cisco Bug Search Analyzer"
             },
             json={
-                "model": "mistralai/mistral-7b-instruct",
+                "model": OPEN_ROUTER_MODEL,
                 "messages": [
                     {"role": "user", "content": prompt}
                 ],
@@ -603,10 +609,7 @@ def _call_gemini_prompt(prompt, api_key):
         return None
     for attempt in range(_AI_CALL_RETRIES):
         try:
-            genai.configure(api_key=api_key)
-            model = genai.GenerativeModel('gemini-pro')
-            response = model.generate_content(prompt)
-            return response.text.strip()
+            return _gemini_generate(prompt, api_key).strip()
         except Exception:
             if attempt < _AI_CALL_RETRIES - 1:
                 time.sleep(0.5 * (attempt + 1))
@@ -627,7 +630,7 @@ def _call_open_router_prompt(prompt, api_key, max_tokens=150):
                     "X-Title": "Cisco Bug Search Analyzer"
                 },
                 json={
-                    "model": "mistralai/mistral-7b-instruct",
+                    "model": OPEN_ROUTER_MODEL,
                     "messages": [{"role": "user", "content": prompt}],
                     "max_tokens": max_tokens
                 },

@@ -162,7 +162,7 @@ def display_bug_rows_table(rows, session_key, name, key_suffix):
 
     st.dataframe(
         display_table,
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
         column_config={
             "参考リンク": st.column_config.LinkColumn("参考リンク", display_text="開く ↗"),
@@ -397,6 +397,11 @@ if use_ai_analysis:
             label_visibility="collapsed", key="open_router_api_key_input"
         )
 
+# 翻訳の予備エンジン（Groq/OpenRouter）は、AI解説のチェックボックスとは関係なく
+# Secretsにキーがあれば使う（AI解説OFFのとき翻訳だけ英語のままになるのを防ぐ）
+translation_groq_api_key = groq_api_key or get_secret("GROQ_API_KEY")
+translation_open_router_api_key = open_router_api_key or get_secret("OPENROUTER_API_KEY")
+
 # Shodan（インターネット露出数の確認）は独立した機能のため、AI解説の
 # チェックボックスとは関係なく、Secretsにキーがあれば常に有効にする
 shodan_api_key = get_secret("SHODAN_API_KEY")
@@ -423,7 +428,8 @@ if st.button("🌍 翻訳する", key="standalone_translate_btn"):
         with st.spinner("翻訳中..."):
             _standalone_translated = translate_headline(
                 standalone_translate_text, engine=translation_engine_key,
-                deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key
+                deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key
             )
         if _standalone_translated:
             st.text_area(
@@ -609,7 +615,8 @@ if df is not None:
                         return summary
                 return translate_headline(
                     text, engine=translation_engine_key,
-                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key
+                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key
                 )
 
             def _extract_ja_release_note_fields(note):
@@ -631,7 +638,8 @@ if df is not None:
             for i, headline in enumerate(display_results["BUG headline"], 1):
                 headlines_ja.append(translate_headline(
                     headline, engine=translation_engine_key,
-                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key
+                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key
                 ))
                 progress_bar.progress(i / total_rows, text=f"見出しを翻訳中... ({i}/{total_rows})")
             progress_bar.empty()
@@ -714,7 +722,7 @@ if df is not None:
                        "（うまくいかない場合は下の「テキストでコピー」を開いてください）")
             st.dataframe(
                 display_results[display_cols],
-                use_container_width=True,
+                width="stretch",
                 hide_index=True
             )
 
@@ -828,7 +836,7 @@ if df is not None:
             selected_idx = st.selectbox(
                 "詳細を見るバグを選択",
                 range(len(results)),
-                format_func=lambda x: f"{results.iloc[x]['BUG Id']} - {translate_headline(results.iloc[x]['BUG headline'], engine=translation_engine_key, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key)}"
+                format_func=lambda x: f"{results.iloc[x]['BUG Id']} - {translate_headline(results.iloc[x]['BUG headline'], engine=translation_engine_key, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key, groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key)}"
             )
 
             if selected_idx is not None:
@@ -844,9 +852,12 @@ if df is not None:
                     st.metric("ステータス", bug["Bug Status"])
 
                 headline_en = bug["BUG headline"]
-                headline_ja = translate_headline(headline_en, engine=translation_engine_key, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key)
+                headline_ja = translate_headline(headline_en, engine=translation_engine_key, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                                                 groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key)
 
-                st.write("**タイトル（日本語）:**", headline_ja)
+                st.write("**タイトル（日本語）:**", _translated_headline_or_fallback(
+                    {"headline_ja": headline_ja, "headline_en": headline_en}
+                ))
                 st.caption(f"英語: {headline_en}")
                 if translation_engine != "Google":
                     st.caption(f"翻訳エンジン: {translation_engine}")
@@ -929,7 +940,8 @@ if df is not None:
                     for section_name, content in sections.items():
                         content_ja = translate_headline(
                             content, engine=translation_engine_key,
-                            deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key
+                            deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                            groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key
                         )
                         st.write(f"**{section_name}:**")
                         st.caption(content_ja)
@@ -1093,7 +1105,7 @@ if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_v
                 ),
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                 nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("f5_nvd_api_key_input") or None,
                 target_version=st.session_state.get("f5_target_version") or None,
             )),
@@ -1104,7 +1116,7 @@ if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_v
                 ],
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                 nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("paloalto_nvd_api_key_input") or None,
                 target_version=st.session_state.get("paloalto_target_version") or None,
             )),
@@ -1115,7 +1127,7 @@ if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_v
                 ],
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                 nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("fortigate_nvd_api_key_input") or None,
                 target_version=st.session_state.get("fortigate_target_version") or None,
             )),
@@ -1123,7 +1135,7 @@ if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_v
                 nvd_keyword=st.session_state.get("catalyst9300_keyword", "\"Catalyst 9300\""),
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                 nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("catalyst9300_nvd_api_key_input") or None,
                 target_version=st.session_state.get("catalyst9300_target_version") or None,
                 psirt_product="Cisco Catalyst 9300",
@@ -1133,7 +1145,7 @@ if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_v
                 nvd_keyword=st.session_state.get("iosxe_keyword", "\"IOS XE\""),
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                 nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("iosxe_nvd_api_key_input") or None,
                 target_version=st.session_state.get("iosxe_target_version") or None,
                 psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
@@ -1219,7 +1231,7 @@ if st.button("🔎 F5 BIG-IP バグを検索", key="f5_search_btn"):
             bug_ids=_f5_bug_ids,
             translate_engine=translation_engine_key,
             deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-            groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+            groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
             nvd_api_key=f5_nvd_api_key or None,
             target_version=f5_target_version or None,
         )
@@ -1339,7 +1351,7 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
                     nvd_keyword=keyword, source=_source_map[source],
                     translate_engine=translation_engine_key,
                     deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                    groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                     nvd_api_key=nvd_api_key or None,
                     target_version=target_version or None,
                 )
@@ -1349,7 +1361,7 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
                     nvd_keyword=keyword, source=_source_map[source],
                     translate_engine=translation_engine_key,
                     deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                    groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                     nvd_api_key=nvd_api_key or None,
                     target_version=target_version or None,
                 )
@@ -1358,7 +1370,7 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
                     nvd_keyword=keyword,
                     translate_engine=translation_engine_key,
                     deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
-                    groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                     nvd_api_key=nvd_api_key or None,
                     target_version=target_version or None,
                     psirt_os_type=psirt_os_type, psirt_product=psirt_product,
@@ -1505,13 +1517,15 @@ if st.button("📋 貼り付けたテキストを解析", key="parse_pasted_issu
             for i, (cat, issue) in enumerate(ordered_issues, 1):
                 desc_ja = translate_headline(
                     issue["description"], engine=translation_engine_key,
-                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key
+                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key
                 )
                 wa_ja = ""
                 if issue["workaround"]:
                     wa_ja = translate_headline(
                         issue["workaround"], engine=translation_engine_key,
-                        deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key
+                        deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                        groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key
                     )
                 original_ref = issue["description"]
                 if issue["workaround"]:
@@ -1533,7 +1547,7 @@ if st.button("📋 貼り付けたテキストを解析", key="parse_pasted_issu
                 vendor_issue_cols = vendor_issue_cols + ["AI解説（内容の解釈）"]
             st.dataframe(
                 pd.DataFrame(vendor_issue_rows, columns=vendor_issue_cols),
-                use_container_width=True,
+                width="stretch",
                 hide_index=True
             )
 
@@ -1616,7 +1630,7 @@ if eol_lookup_btn:
                 for m in r["milestones"]:
                     _lookup_rows.append([r["version"], m["milestone"], m["date"]])
             _lookup_table = pd.DataFrame(_lookup_rows, columns=["バージョン", "マイルストーン", "日付"])
-            st.dataframe(_lookup_table, use_container_width=True, hide_index=True)
+            st.dataframe(_lookup_table, width="stretch", hide_index=True)
             _label = eol_lookup_version.strip() if len(_lookup_results) > 1 else _lookup_results[0]["version"]
             st.session_state["combined_export_cisco_eol"] = {
                 "name": f"EOL({eol_lookup_os} {_label})",
@@ -1629,7 +1643,7 @@ if eol_lookup_btn:
                 for r in _lookup_results
             ]
             _lookup_table = pd.DataFrame(_lookup_rows, columns=["NX-OSメジャーリリース", "EoSWM", "EoVSS/LDoS"])
-            st.dataframe(_lookup_table, use_container_width=True, hide_index=True)
+            st.dataframe(_lookup_table, width="stretch", hide_index=True)
             _label = eol_lookup_version.strip() if len(_lookup_results) > 1 else _lookup_results[0]["version"]
             st.session_state["combined_export_cisco_eol"] = {
                 "name": f"EOL({eol_lookup_os} {_label})",
@@ -1699,7 +1713,7 @@ if st.button("📅 EOL情報を取得", key="eol_info_btn"):
                 }
                 for r in eol_results
             ])
-            st.dataframe(eol_table, use_container_width=True, hide_index=True)
+            st.dataframe(eol_table, width="stretch", hide_index=True)
 
             # 統合Excel出力用に、EOL情報を保持しておく（対応期限を先頭列にして優先度を分かりやすく）
             eol_rows = [
@@ -1774,7 +1788,7 @@ if st.button("📋 貼り付けたEOL通知を解析", key="parse_cisco_eol_btn"
             st.dataframe(
                 pd.DataFrame(cisco_eol_rows_parsed, columns=["milestone", "date"])
                 .rename(columns={"milestone": "マイルストーン", "date": "日付"}),
-                use_container_width=True,
+                width="stretch",
                 hide_index=True
             )
 
@@ -1805,7 +1819,7 @@ if st.button("📋 貼り付けたEOL通知を解析", key="parse_cisco_eol_btn"
                     "eoswm": "EoSWM（ソフトウェアメンテナンス終了日）",
                     "eovss_ldos": "EoVSS/LDoS（脆弱性サポート/最終サポート終了日）",
                 }),
-                use_container_width=True,
+                width="stretch",
                 hide_index=True
             )
 

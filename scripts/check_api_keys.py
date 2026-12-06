@@ -43,7 +43,7 @@ def check_deepl(api_key):
         return None, "未設定"
     try:
         import deepl
-        translator = deepl.Translator(api_key)
+        translator = deepl.DeepLClient(api_key)
         usage = translator.get_usage()
         if usage.character.limit_exceeded:
             return False, f"月間文字数上限に到達済み（{usage.character.count}/{usage.character.limit}）"
@@ -80,7 +80,7 @@ def check_openrouter(api_key):
                 "X-Title": "Cisco Bug Search Analyzer",
             },
             json={
-                "model": "mistralai/mistral-7b-instruct",
+                "model": "mistralai/mistral-small-3.2-24b-instruct",
                 "messages": [{"role": "user", "content": "ping"}],
                 "max_tokens": 5,
             },
