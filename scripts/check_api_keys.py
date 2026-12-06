@@ -43,7 +43,7 @@ def check_deepl(api_key):
         return None, "未設定"
     try:
         import deepl
-        translator = deepl.Translator(api_key)
+        translator = deepl.DeepLClient(api_key)
         usage = translator.get_usage()
         if usage.character.limit_exceeded:
             return False, f"月間文字数上限に到達済み（{usage.character.count}/{usage.character.limit}）"

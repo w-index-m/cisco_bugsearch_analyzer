@@ -239,7 +239,7 @@ def translate_headline_deepl(text, api_key):
     if not text or len(text) < 3:
         return text
     try:
-        translator = deepl.Translator(api_key)
+        translator = deepl.DeepLClient(api_key)
         result = translator.translate_text(text, source_lang="EN", target_lang="JA")
         return result.text
     except Exception:
