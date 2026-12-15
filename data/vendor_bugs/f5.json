@@ -1,9 +1,549 @@
 {
   "label": "F5 BIG-IP",
-  "generated_at": "2026-12-14T12:34:46+00:00",
-  "count": 332,
+  "generated_at": "2026-12-15T18:19:44+00:00",
+  "count": 378,
   "retention_days": 365,
   "rows": [
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2780897",
+      "headline_en": "BIG-IQ Stale and Overlapping Firewall Rule reports display no results",
+      "headline_ja": "BIG‑IQ の古くなったおよび重複したファイアウォールルールレポートは結果を表示しません",
+      "versions": "8.4.2.2, 8.4.2.3",
+      "product": "BIG-IQ, BIG-IQ Monitoring - Dashboards & Reports",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2780897.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2780725",
+      "headline_en": "ASM chassis sync: secondary blades can repeatedly re-apply an older full sync and revert newer policy changes",
+      "headline_ja": "ASMシャーシ同期：セカンダリーブレードは、古いフル同期を繰り返し再適用し、新しいポリシー変更を元に戻すことができます",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2780725.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2772585",
+      "headline_en": "BIG-IP snmpd can cause NMS monitoring failure.",
+      "headline_ja": "BIG‑IP の snmpd が NMS の監視失敗を引き起こすことがあります。",
+      "versions": "21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2772585.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2772493",
+      "headline_en": "Transparent gateway-icmp monitor can mark the wrong pool member UP on multi-threaded bigd",
+      "headline_ja": "透過ゲートウェイ‑ICMPモニターは、マルチスレッドのbigdで誤ったプールメンバーをUPとしてマークする可能性があります。",
+      "versions": "21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2772493.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2772473",
+      "headline_en": "MCPD process may crash with SIGSEGV during filestore query when config-sync is active on BIG-IP v21.x",
+      "headline_ja": "config‑syncが有効な状態で、BIG‑IP v21.xのfilestoreクエリ中にMCPDプロセスがSIGSEGVでクラッシュする可能性があります。",
+      "versions": "21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2772473.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2771745",
+      "headline_en": "MCPD process may crash when processing concurrent queries on BIG-IP v21.x",
+      "headline_ja": "MCPDプロセスは、BIG‑IP v21.xで同時クエリを処理する際にクラッシュする可能性があります。",
+      "versions": "21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2771745.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2771581",
+      "headline_en": "IPv6 TCP health monitor connections may not close cleanly on BIG-IP VE",
+      "headline_ja": "IPv6 TCP ヘルスモニターの接続は、BIG‑IP VE でクリーンに閉じない場合があります。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2771581.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2770321",
+      "headline_en": "FastL4: FLOW_INIT iRule breaks PEM classification",
+      "headline_ja": "FastL4: FLOW_INIT iRule が PEM 分類を壊す",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2770321.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2769657",
+      "headline_en": "When using CGNAT or Security nat source-translation with Port Block Allocation, the standby device never deletes zombie blocks",
+      "headline_ja": "CGNAT または Security NAT のソース変換でポートブロック割り当てを使用する場合、スタンバイ装置はゾンビブロックを決して削除しません。",
+      "versions": "17.1.3.7, 17.5.1.11, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP AFM, BIG-IP CGN, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2769657.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2768921",
+      "headline_en": "monitors_logrotate cron job generates daily \"error opening /var/log/bigdlog.1.gz: No such file or directory\" error email",
+      "headline_ja": "monitors_logrotate の cron ジョブが毎日「error opening /var/log/bigdlog.1.gz: No such file or directory」というエラーメールを生成します",
+      "versions": "21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2768921.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2763337",
+      "headline_en": "The sod daemon does not update the traffic-group after an mcpd restart",
+      "headline_ja": "SOD デーモンは MCPD の再起動後にトラフィックグループを更新しません。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP All",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2763337.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2759569",
+      "headline_en": "Deleting or modifying DNS Cache local zones in the Configuration utility fails when resource records contain double quotes",
+      "headline_ja": "構成ユーティリティで DNS キャッシュのローカルゾーンを削除または変更しようとすると、リソースレコードに二重引用符が含まれている場合に失敗します。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP DNS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2759569.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2758433",
+      "headline_en": "platform_agent hangs when getting SIGTERM",
+      "headline_ja": "platform_agent が SIGTERM を受け取ったときにハングします",
+      "versions": "17.5.1.11",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2758433.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2754429",
+      "headline_en": "Sorting Virtual Servers by \"Type\" column in the GUI fails with \"General database error retrieving information\"",
+      "headline_ja": "GUIの「タイプ」列で仮想サーバーを並べ替えると、「情報取得時の一般データベースエラー」が発生します",
+      "versions": "21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2754429.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2752797",
+      "headline_en": "MRF Generic Message Protocol queue full results in a TCP connection stall",
+      "headline_ja": "MRF汎用メッセージプロトコルのキューが満杯になると、TCP接続が停止します。",
+      "versions": "17.5.1.11",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2752797.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2751713",
+      "headline_en": "Stale FDB entries on the Standby tenant on rSeries devices when HA failover is performed by killing TMM on the Active tenant",
+      "headline_ja": "アクティブテナントで TMM を停止して HA フェイルオーバーを実行した際、rSeries デバイスのスタンバイテナントにおける古い FDB エントリが残る。",
+      "versions": "21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2751713.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2750949",
+      "headline_en": "APM OAuth rejects a valid JWT with \"Invalid JSON\" when a claim value contains escaped quotes and \"/\" or \"#\".",
+      "headline_ja": "APM OAuth は、クレーム値にエスケープされた引用符と「/」または「#」が含まれている場合、正当な JWT を「Invalid JSON」として拒否します。",
+      "versions": "17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0.3",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2750949.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2737397",
+      "headline_en": "REST keystore on the Standby device is not populated after upgrade, and gossip updates to the peer fail",
+      "headline_ja": "アップグレード後、待機デバイスのRESTキーストアが入力されず、ピアへのゴシップ更新が失敗します。",
+      "versions": "17.5.1.11, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2737397.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2737305",
+      "headline_en": "APM Network Access: Repeated HTTP::disable TCL errors in _tmm_apm_netaccess_rule after ACL rejection",
+      "headline_ja": "APM ネットワークアクセス: ACL 拒否後に _tmm_apm_netaccess_rule で繰り返し発生する HTTP::disable TCL エラー",
+      "versions": "17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2737305.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2737261",
+      "headline_en": "APM Portal Access: Browser console error \"Refused to get unsafe header F5_Origin\" on cross-origin XHR",
+      "headline_ja": "APM ポータルアクセス：クロスオリジン XHR において、ブラウザコンソールエラー「安全でないヘッダー 'F5_Origin' の取得が拒否されました」",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2737261.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2736833",
+      "headline_en": "BIG-IP VE TMM may repeatedly restart during startup on Azure or Hyper-V",
+      "headline_ja": "Azure または Hyper‑V 上で起動中に、BIG‑IP VE の TMM が繰り返し再起動することがあります。",
+      "versions": "17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2736833.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2736517",
+      "headline_en": "ROUTE::expiration and other ROUTE:: metric iRule commands reset the lifetime of path MTU cache entries",
+      "headline_ja": "ROUTE::expiration および他の ROUTE:: metric iRule コマンドは、パス MTU キャッシュエントリの有効期間をリセットします。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2736517.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2736013",
+      "headline_en": "IPv6 UDP SNMP requests not answered after IPv6 trap reconfiguration",
+      "headline_ja": "IPv6トラップの再構成後、IPv6 UDP SNMPリクエストが応答しない",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2736013.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2734693",
+      "headline_en": "RRDAG does not work on F5OS systems that do not support per-protocol RRDAG",
+      "headline_ja": "RRDAGは、プロトコルごとのRRDAGをサポートしていないF5OSシステムでは機能しません。",
+      "versions": "17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP F5OS-A, BIG-IP F5OS-C",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2734693.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2734413",
+      "headline_en": "Geolocation City2 database with CBSA metro codes returns US metro code 0 on software without CBSA support",
+      "headline_ja": "CBSA メトロコードを含む Geolocation City2 データベースは、CBSA 対応がないソフトウェアでは米国メトロコード 0 を返します。",
+      "versions": "2.0.0, 2.0.1, 2.0.2, 2.0.3, 2.1.0, 2.1.1, 2.2.0, 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.2.5, 2.3.0, 2.3.1, 2.3.2, 2.3.3, 2.3.4, 2.4.0",
+      "product": "BIG-IP NEXT BNK",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2734413.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2734357",
+      "headline_en": "Password policy enforcement is bypassed when you change a password using /bin/passwd and TACACS is selected as the authentication source",
+      "headline_ja": "パスワードポリシーの適用は、/bin/passwd を使用してパスワードを変更し、認証ソースとして TACACS を選択した場合にバイパスされます。",
+      "versions": "17.1.3.6, 17.1.3.7, 17.5.1.10, 17.5.1.11, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2734357.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2734337",
+      "headline_en": "MRF SIP parser fails on SIP URIs that contain the non-RFC-compliant characters # and ^",
+      "headline_ja": "MRF SIP パーサーは、RFC に準拠していない文字 # および ^ を含む SIP URI に対して失敗します。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2734337.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2734229",
+      "headline_en": "MCPD database transaction failures and process hangs when worker threads are enabled on BIG-IP 21.x",
+      "headline_ja": "MCPD データベース取引の失敗と、BIG‑IP 21.x でワーカースレッドを有効にした際のプロセスハング",
+      "versions": "21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2734229.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2733837",
+      "headline_en": "APM App Tunnel resource is not displayed on the webtop when its hostname contains an underscore",
+      "headline_ja": "APM App Tunnel リソースは、ホスト名にアンダースコアが含まれている場合、Webtop に表示されません。",
+      "versions": "17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0.3, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP AAM, BIG-IP AFM, BIG-IP All, BIG-IP AOM, BIG-IP APM, BIG-IP ASM, BIG-IP AVR, BIG-IP BIG-IQ, BIG-IP CGN, BIG-IP CNF, BIG-IP DDHD, BIG-IP DNS, BIG-IP EM, BIG-IP EUD, BIG-IP F5OS, BIG-IP F5OS-A, BIG-IP F5OS-C, BIG-IP FPS, BIG-IP GTM, BIG-IP Install/Upgrade, BIG-IP Link Controller, BIG-IP LTM, BIG-IP MA-All, BIG-IP MA-CM, BIG-IP MA-F5OS, BIG-IP MA-VE, BIG-IP PEM, BIG-IP PSM, BIG-IP SCP, BIG-IP SPK, BIG-IP SSLO, BIG-IP SWG, BIG-IP TMOS, BIG-IP toda_cnf, BIG-IP toda_spk, BIG-IP vCMP, BIG-IP Velos, BIG-IP WAM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2733837.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2733801",
+      "headline_en": "sslofix prints false-positive REST version mismatch warnings under diagnostic mode",
+      "headline_ja": "sslofix は診断モードで偽陽性の REST バージョン不一致警告を表示します。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP SSLO",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2733801.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2733785",
+      "headline_en": "A traffic data file is left in the root directory after an upgrade",
+      "headline_ja": "アップグレード後、ルートディレクトリにトラフィックデータファイルが残ります。",
+      "versions": "17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP ASM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2733785.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2732801",
+      "headline_en": "Filtering by Status column does not work in GUI Statistics page for virtual servers",
+      "headline_ja": "仮想サーバーのGUI統計ページで、ステータス列によるフィルタリングが機能しません",
+      "versions": "21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2732801.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2723805",
+      "headline_en": "Simultaneous loss of all blade management interfaces causes a cluster to re-load the base configuration",
+      "headline_ja": "すべてのブレード管理インターフェースが同時に失われると、クラスターはベース構成を再読み込みします。",
+      "versions": "17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM, BIG-IP vCMP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2723805.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2719613",
+      "headline_en": "APM as SAML IdP sends unsigned SAML error Response even when \"Response must be signed\" is enabled",
+      "headline_ja": "APM が SAML IdP として、\"Response must be signed\" が有効になっている場合でも、署名されていない SAML エラーレスポンスを送信します",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2719613.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2715389",
+      "headline_en": "APM Rewrite Profile RCL Settings Host Match defaults to \"Starts With\" instead of \"Any String\"",
+      "headline_ja": "APM Rewrite プロファイル RCL 設定のホストマッチは、デフォルトで「任意の文字列」ではなく「前方一致」になっています。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2715389.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2707765",
+      "headline_en": "iApp components tab fails with \"An error has occurred while trying to process your request\" in the GUI",
+      "headline_ja": "iAppコンポーネントタブがGUIで「リクエストの処理中にエラーが発生しました」というエラーで失敗します。",
+      "versions": "17.1.3.6, 17.1.3.7, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2707765.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2707293",
+      "headline_en": "Force Update disabled and false \"Standby\" status shown for MDM connectors when the APM virtual server is in a different partition",
+      "headline_ja": "Force Update が無効で、APM 仮想サーバーが別のパーティションにある場合、MDM コネクタに「スタンバイ」ステータスが false と表示されます",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2707293.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2695965",
+      "headline_en": "Kerberos authentication may fail with large Negotiate tokens",
+      "headline_ja": "Kerberos 認証は、大きな Negotiate トークンで失敗する可能性があります。",
+      "versions": "17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2695965.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2694281",
+      "headline_en": "Using traffic-matching-criteria with a large number of virtual servers may lead to a platform_agent crash",
+      "headline_ja": "トラフィックマッチング基準を多数の仮想サーバーで使用すると、platform_agent がクラッシュする可能性があります。",
+      "versions": "21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2694281.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2694249",
+      "headline_en": "ACCESS iRule commands may fail after a pending command is aborted by connection closure",
+      "headline_ja": "接続が閉じられて保留中のコマンドが中止された後、ACCESS iRule コマンドが失敗することがあります。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP APM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2694249.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2690865",
+      "headline_en": "Remote users whose usernames contain a dollar sign ($) cannot access some GUI pages",
+      "headline_ja": "ユーザー名にドル記号（$）が含まれるリモートユーザーは、一部のGUIページにアクセスできません。",
+      "versions": "17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2690865.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2690857",
+      "headline_en": "PEM middleware statistics can cause gaps and false throughput spikes in performance graphs",
+      "headline_ja": "PEMミドルウェアの統計は、パフォーマンスグラフにギャップや偽のスループットスパイクを引き起こす可能性があります。",
+      "versions": "17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP PEM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2690857.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2690757",
+      "headline_en": "all_suggestions table in the ips database grows without limit",
+      "headline_ja": "IPS データベースの all_suggestions テーブルが限界なく増え続ける。",
+      "versions": "17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP AFM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2690757.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2568437",
+      "headline_en": "BIG-IP sends HTTP/2 RST_STREAM frames with the incorrect error code FLOW_CONTROL_ERROR",
+      "headline_ja": "BIG‑IP は HTTP/2 の RST_STREAM フレームを、誤ったエラーコード FLOW_CONTROL_ERROR で送信します。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP LTM",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2568437.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2551877",
+      "headline_en": "Large TMM heaps are not fully filled with the fill pattern at startup",
+      "headline_ja": "大きな TMM ヒープは起動時にフィルパターンで完全に埋められていません。",
+      "versions": "17.1.0, 17.1.0.1, 17.1.0.2, 17.1.0.3, 17.1.1, 17.1.1.1, 17.1.1.2, 17.1.1.3, 17.1.1.4, 17.1.2, 17.1.2.1, 17.1.2.2, 17.1.3, 17.1.3.1, 17.1.3.2, 17.1.3.4, 17.1.3.5, 17.1.3.6, 17.1.3.7, 17.5.0, 17.5.1, 17.5.1.2, 17.5.1.3, 17.5.1.4, 17.5.1.5, 17.5.1.6, 17.5.1.8, 17.5.1.9, 17.5.1.10, 17.5.1.11, 21.0.0, 21.0.0.1, 21.0.0.2, 21.0.0.3, 21.1.0, 21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2551877.html",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
     {
       "source": "NVD (CVSS 9.8)",
       "id": "CVE-2026-145717",
@@ -16,7 +556,7 @@
       "kev": true,
       "epss": 0.1246,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -28,7 +568,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2770357.html",
       "date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -40,7 +580,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2735165.html",
       "date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -64,7 +604,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736453.html",
       "date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -76,7 +616,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2727501.html",
       "date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -88,7 +628,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2719645.html",
       "date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -100,7 +640,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2769097.html",
       "date": "2026-12-02",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -136,7 +676,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2719641.html",
       "date": "2026-11-19",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -150,7 +690,7 @@
       "kev": false,
       "epss": 0.00848,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -164,7 +704,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -178,7 +718,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -192,7 +732,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -206,7 +746,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -220,7 +760,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -232,9 +772,9 @@
       "date": "2026-11-18",
       "cvss": 8.1,
       "kev": false,
-      "epss": 0.00345,
+      "epss": 0.00391,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -248,7 +788,7 @@
       "kev": false,
       "epss": 0.00485,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -262,7 +802,7 @@
       "kev": false,
       "epss": 0.00448,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -276,7 +816,7 @@
       "kev": false,
       "epss": 0.00513,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -290,7 +830,7 @@
       "kev": false,
       "epss": 0.00513,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -302,7 +842,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707865.html",
       "date": "2026-11-06",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -314,7 +854,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707837.html",
       "date": "2026-11-06",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -326,7 +866,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2695537.html",
       "date": "2026-10-30",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -338,7 +878,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2687717.html",
       "date": "2026-10-28",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -350,7 +890,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690333.html",
       "date": "2026-10-23",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -374,7 +914,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2693653.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -386,7 +926,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2693549.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -398,7 +938,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690677.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -410,7 +950,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690389.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -422,7 +962,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690357.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -434,7 +974,19 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690329.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
+    },
+    {
+      "source": "F5 Bug Tracker",
+      "id": "ID2687781",
+      "headline_en": "QUIC/HTTP3 virtual server with server-side UDP shows proxy initialization failure and repeated BD restarts",
+      "headline_ja": "サーバー側 UDP を使用した QUIC/HTTP3 仮想サーバーで、プロキシの初期化失敗と繰り返しの BD 再起動が発生しています",
+      "versions": "21.1.0.1, 21.1.0.2, 21.1.0.3, 21.1.0.4",
+      "product": "BIG-IP, BIG-IP TMOS",
+      "url": "https://cdn.f5.com/product/bugtracker/ID2687781.html",
+      "date": "2026-10-22",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -446,7 +998,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2687673.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -458,7 +1010,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567293.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -470,7 +1022,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2621657.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -482,7 +1034,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2602601.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -494,7 +1046,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2599241.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -506,7 +1058,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2570477.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -518,7 +1070,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567485.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -530,7 +1082,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2561029.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -542,7 +1094,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2549941.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -554,7 +1106,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567693.html",
       "date": "2026-10-20",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -566,7 +1118,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2566501.html",
       "date": "2026-10-20",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -602,7 +1154,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2589617.html",
       "date": "2026-10-14",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -626,7 +1178,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2570321.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -638,7 +1190,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2568665.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -650,7 +1202,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2568469.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -662,7 +1214,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567365.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -674,7 +1226,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567321.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -686,7 +1238,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2566965.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -698,7 +1250,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2564817.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -710,7 +1262,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2561121.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -722,7 +1274,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2553501.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -734,7 +1286,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2553445.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -746,7 +1298,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2552397.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -830,7 +1382,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2560921.html",
       "date": "2026-10-12",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -842,7 +1394,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567745.html",
       "date": "2026-10-10",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -854,7 +1406,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567669.html",
       "date": "2026-10-10",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -950,7 +1502,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567377.html",
       "date": "2026-10-09",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -962,7 +1514,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2564877.html",
       "date": "2026-10-09",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -974,7 +1526,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2561821.html",
       "date": "2026-10-08",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -986,7 +1538,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2549661.html",
       "date": "2026-10-08",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1070,7 +1622,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2564781.html",
       "date": "2026-10-07",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1118,7 +1670,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2555325.html",
       "date": "2026-10-06",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1142,7 +1694,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2553085.html",
       "date": "2026-10-05",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1286,7 +1838,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2552769.html",
       "date": "2026-10-01",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1298,7 +1850,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2552245.html",
       "date": "2026-10-01",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1394,7 +1946,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2551933.html",
       "date": "2026-09-30",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1564,7 +2116,7 @@
       "kev": true,
       "epss": 0.34909,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1636,9 +2188,9 @@
       "date": "2026-09-02",
       "cvss": 8.8,
       "kev": false,
-      "epss": 0.00249,
+      "epss": 0.0028,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.1)",
@@ -1652,7 +2204,7 @@
       "kev": false,
       "epss": 0.00186,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1666,7 +2218,7 @@
       "kev": false,
       "epss": 0.00496,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1680,7 +2232,7 @@
       "kev": false,
       "epss": 0.00533,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1694,7 +2246,7 @@
       "kev": false,
       "epss": 0.00499,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1708,7 +2260,7 @@
       "kev": false,
       "epss": 0.00156,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1722,7 +2274,7 @@
       "kev": false,
       "epss": 0.00258,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1736,7 +2288,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1750,7 +2302,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1764,7 +2316,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -1778,7 +2330,7 @@
       "kev": false,
       "epss": 0.00162,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.9)",
@@ -1792,7 +2344,7 @@
       "kev": false,
       "epss": 0.00111,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1806,7 +2358,7 @@
       "kev": false,
       "epss": 0.00273,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1820,7 +2372,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1834,7 +2386,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1848,7 +2400,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1862,7 +2414,7 @@
       "kev": false,
       "epss": 0.00273,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1876,7 +2428,7 @@
       "kev": false,
       "epss": 0.00312,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1890,7 +2442,7 @@
       "kev": false,
       "epss": 0.00299,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1904,7 +2456,7 @@
       "kev": false,
       "epss": 0.00211,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1918,7 +2470,7 @@
       "kev": false,
       "epss": 0.00211,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1932,7 +2484,7 @@
       "kev": false,
       "epss": 0.00287,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1946,7 +2498,7 @@
       "kev": false,
       "epss": 0.00108,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -1960,7 +2512,7 @@
       "kev": false,
       "epss": 0.0092,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -1974,7 +2526,7 @@
       "kev": false,
       "epss": 0.00086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -1988,7 +2540,7 @@
       "kev": false,
       "epss": 0.00086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -2002,7 +2554,7 @@
       "kev": false,
       "epss": 0.00194,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2014,9 +2566,9 @@
       "date": "2026-02-18",
       "cvss": 7.5,
       "kev": false,
-      "epss": 0.00332,
+      "epss": 0.00335,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -2030,7 +2582,7 @@
       "kev": false,
       "epss": 0.00215,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -2044,7 +2596,7 @@
       "kev": false,
       "epss": 0.00366,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.3)",
@@ -2058,7 +2610,7 @@
       "kev": false,
       "epss": 0.00119,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.1)",
@@ -2072,7 +2624,7 @@
       "kev": false,
       "epss": 0.00187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -2086,7 +2638,7 @@
       "kev": true,
       "epss": 0.0231,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2100,7 +2652,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2114,7 +2666,7 @@
       "kev": false,
       "epss": 0.00408,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2128,7 +2680,7 @@
       "kev": false,
       "epss": 0.00388,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2142,7 +2694,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2156,7 +2708,7 @@
       "kev": false,
       "epss": 0.00368,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2170,7 +2722,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2184,7 +2736,7 @@
       "kev": false,
       "epss": 0.00386,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2198,7 +2750,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2212,7 +2764,7 @@
       "kev": false,
       "epss": 0.00406,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2226,7 +2778,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2240,7 +2792,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2254,7 +2806,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2268,7 +2820,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2282,7 +2834,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2296,7 +2848,7 @@
       "kev": false,
       "epss": 0.00313,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2310,7 +2862,7 @@
       "kev": false,
       "epss": 0.00401,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2324,7 +2876,7 @@
       "kev": false,
       "epss": 0.00212,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2338,7 +2890,7 @@
       "kev": false,
       "epss": 0.00292,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -2352,7 +2904,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -2366,7 +2918,7 @@
       "kev": false,
       "epss": 0.0041,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -2380,7 +2932,7 @@
       "kev": false,
       "epss": 0.00258,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2394,7 +2946,7 @@
       "kev": false,
       "epss": 0.00393,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2408,7 +2960,7 @@
       "kev": false,
       "epss": 0.00393,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2422,7 +2974,7 @@
       "kev": false,
       "epss": 0.24304,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2436,7 +2988,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2450,7 +3002,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2464,7 +3016,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2478,7 +3030,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -2492,7 +3044,7 @@
       "kev": false,
       "epss": 0.07103,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.0)",
@@ -2506,7 +3058,7 @@
       "kev": false,
       "epss": 0.00447,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2520,7 +3072,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2534,7 +3086,7 @@
       "kev": false,
       "epss": 0.00418,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2548,7 +3100,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2562,7 +3114,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2576,7 +3128,7 @@
       "kev": false,
       "epss": 0.00449,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2590,7 +3142,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2604,7 +3156,7 @@
       "kev": false,
       "epss": 0.00406,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2618,7 +3170,7 @@
       "kev": false,
       "epss": 0.00161,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.1)",
@@ -2632,7 +3184,7 @@
       "kev": false,
       "epss": 0.00143,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -2646,7 +3198,7 @@
       "kev": false,
       "epss": 0.10644,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2660,7 +3212,7 @@
       "kev": false,
       "epss": 0.00481,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2674,7 +3226,7 @@
       "kev": false,
       "epss": 0.00481,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -2688,7 +3240,7 @@
       "kev": false,
       "epss": 0.00448,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -2702,7 +3254,7 @@
       "kev": false,
       "epss": 0.00301,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.2)",
@@ -2716,7 +3268,7 @@
       "kev": false,
       "epss": 0.00154,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.0)",
@@ -2730,7 +3282,7 @@
       "kev": false,
       "epss": 0.00582,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2744,7 +3296,7 @@
       "kev": false,
       "epss": 0.07163,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2758,7 +3310,7 @@
       "kev": false,
       "epss": 0.00524,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2772,7 +3324,7 @@
       "kev": false,
       "epss": 0.07086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2786,7 +3338,7 @@
       "kev": false,
       "epss": 0.00548,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2800,7 +3352,7 @@
       "kev": false,
       "epss": 0.00205,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2814,7 +3366,7 @@
       "kev": false,
       "epss": 0.00233,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2828,7 +3380,7 @@
       "kev": false,
       "epss": 0.00461,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2842,7 +3394,7 @@
       "kev": false,
       "epss": 0.00314,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -2856,7 +3408,7 @@
       "kev": false,
       "epss": 0.00272,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2870,7 +3422,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2884,7 +3436,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2898,7 +3450,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2912,7 +3464,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2926,7 +3478,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2940,7 +3492,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2954,7 +3506,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -2968,7 +3520,7 @@
       "kev": false,
       "epss": 0.00497,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -2982,7 +3534,7 @@
       "kev": false,
       "epss": 0.00153,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2996,7 +3548,7 @@
       "kev": false,
       "epss": 0.00178,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -3010,7 +3562,7 @@
       "kev": false,
       "epss": 0.00167,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.8)",
@@ -3024,7 +3576,7 @@
       "kev": false,
       "epss": 0.00302,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -3036,9 +3588,9 @@
       "date": "2023-10-26",
       "cvss": 9.8,
       "kev": true,
-      "epss": 0.955,
+      "epss": 0.96715,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -3052,7 +3604,7 @@
       "kev": true,
       "epss": 0.04262,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 9.9)",
@@ -3066,7 +3618,7 @@
       "kev": false,
       "epss": 0.0229,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -3080,7 +3632,7 @@
       "kev": false,
       "epss": 0.00533,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -3094,7 +3646,7 @@
       "kev": false,
       "epss": 0.00547,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3108,7 +3660,7 @@
       "kev": false,
       "epss": 0.00157,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3122,7 +3674,7 @@
       "kev": false,
       "epss": 0.00456,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.3)",
@@ -3136,7 +3688,7 @@
       "kev": false,
       "epss": 0.00154,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3150,7 +3702,7 @@
       "kev": false,
       "epss": 0.00652,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -3164,7 +3716,7 @@
       "kev": false,
       "epss": 0.00184,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -3178,7 +3730,7 @@
       "kev": false,
       "epss": 0.00184,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3192,7 +3744,7 @@
       "kev": false,
       "epss": 0.00188,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3206,7 +3758,7 @@
       "kev": false,
       "epss": 0.00188,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -3220,7 +3772,7 @@
       "kev": false,
       "epss": 0.00298,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3234,7 +3786,7 @@
       "kev": false,
       "epss": 0.00279,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3248,7 +3800,7 @@
       "kev": false,
       "epss": 0.00172,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3262,7 +3814,7 @@
       "kev": false,
       "epss": 0.00145,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3276,7 +3828,7 @@
       "kev": false,
       "epss": 0.00387,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -3290,7 +3842,7 @@
       "kev": false,
       "epss": 0.00135,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -3304,7 +3856,7 @@
       "kev": false,
       "epss": 0.00176,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -3318,7 +3870,7 @@
       "kev": false,
       "epss": 0.00341,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3332,7 +3884,7 @@
       "kev": false,
       "epss": 0.00387,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3346,7 +3898,7 @@
       "kev": false,
       "epss": 0.00286,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -3360,7 +3912,7 @@
       "kev": false,
       "epss": 0.00219,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -3374,7 +3926,7 @@
       "kev": false,
       "epss": 0.01187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.5)",
@@ -3388,7 +3940,7 @@
       "kev": false,
       "epss": 0.70782,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3402,7 +3954,7 @@
       "kev": false,
       "epss": 0.00223,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3416,7 +3968,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3430,7 +3982,7 @@
       "kev": false,
       "epss": 0.01647,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3444,7 +3996,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3458,7 +4010,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3472,7 +4024,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3486,7 +4038,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3500,7 +4052,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3514,7 +4066,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3528,7 +4080,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3542,7 +4094,7 @@
       "kev": false,
       "epss": 0.00203,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -3556,7 +4108,7 @@
       "kev": false,
       "epss": 0.00371,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -3570,7 +4122,7 @@
       "kev": false,
       "epss": 0.00565,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -3584,7 +4136,7 @@
       "kev": false,
       "epss": 0.00555,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -3598,7 +4150,7 @@
       "kev": false,
       "epss": 0.92668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -3610,9 +4162,9 @@
       "date": "2022-12-07",
       "cvss": 8.7,
       "kev": false,
-      "epss": 0.77243,
+      "epss": 0.76023,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3626,7 +4178,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3640,7 +4192,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3654,7 +4206,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3668,7 +4220,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3682,7 +4234,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3696,7 +4248,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3710,7 +4262,7 @@
       "kev": false,
       "epss": 0.01474,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3724,7 +4276,7 @@
       "kev": false,
       "epss": 0.00736,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3738,7 +4290,7 @@
       "kev": false,
       "epss": 0.00736,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3752,7 +4304,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -3766,7 +4318,7 @@
       "kev": false,
       "epss": 0.00736,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.7)",
@@ -3780,7 +4332,7 @@
       "kev": false,
       "epss": 0.00319,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -3794,7 +4346,7 @@
       "kev": false,
       "epss": 0.00757,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -3808,7 +4360,7 @@
       "kev": false,
       "epss": 0.00707,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3822,7 +4374,7 @@
       "kev": false,
       "epss": 0.00493,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3836,7 +4388,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3850,7 +4402,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3864,7 +4416,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3878,7 +4430,7 @@
       "kev": false,
       "epss": 0.01278,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3892,7 +4444,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3906,7 +4458,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3920,7 +4472,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3934,7 +4486,7 @@
       "kev": false,
       "epss": 0.00534,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3948,7 +4500,7 @@
       "kev": false,
       "epss": 0.00934,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3962,7 +4514,7 @@
       "kev": false,
       "epss": 0.02129,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3976,7 +4528,7 @@
       "kev": false,
       "epss": 0.00198,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -3990,7 +4542,7 @@
       "kev": false,
       "epss": 0.00755,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -4004,7 +4556,7 @@
       "kev": false,
       "epss": 0.00738,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.8)",
@@ -4018,7 +4570,7 @@
       "kev": false,
       "epss": 0.00457,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -4032,7 +4584,7 @@
       "kev": false,
       "epss": 0.00776,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 3.7)",
@@ -4046,7 +4598,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -4074,7 +4626,7 @@
       "kev": false,
       "epss": 0.00636,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -4088,7 +4640,7 @@
       "kev": false,
       "epss": 0.00208,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4102,7 +4654,7 @@
       "kev": false,
       "epss": 0.0093,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4116,7 +4668,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4130,7 +4682,7 @@
       "kev": false,
       "epss": 0.0093,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4144,7 +4696,7 @@
       "kev": false,
       "epss": 0.0093,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4212,9 +4764,9 @@
       "date": "2022-05-05",
       "cvss": 7.3,
       "kev": false,
-      "epss": 0.00283,
+      "epss": 0.003,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -4256,7 +4808,7 @@
       "kev": false,
       "epss": 0.00771,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -4284,7 +4836,7 @@
       "kev": false,
       "epss": 0.00819,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -4298,7 +4850,7 @@
       "kev": false,
       "epss": 0.00816,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -4312,7 +4864,7 @@
       "kev": false,
       "epss": 0.00819,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -4340,7 +4892,7 @@
       "kev": false,
       "epss": 0.00915,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -4354,7 +4906,7 @@
       "kev": false,
       "epss": 0.00915,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -4396,7 +4948,7 @@
       "kev": false,
       "epss": 0.01574,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "source": "NVD (CVSS 4.3)",
