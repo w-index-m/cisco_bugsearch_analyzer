@@ -1,0 +1,36 @@
+name: tmp nxos live search check
+on:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PSIRT_CLIENT_ID: ${{ secrets.PSIRT_CLIENT_ID }}
+          PSIRT_CLIENT_SECRET: ${{ secrets.PSIRT_CLIENT_SECRET }}
+        run: |
+          python - <<'PY'
+          import os, time, collections, analyzer as a
+          for term in ["NX-OS", "NXOS", "Nexus"]:
+              t=time.time(); r=a.search_cve_by_keyword(term, results_limit=2000, api_key=os.environ["NVD_API_KEY"], timeout=60)
+              print(term, "->", r.get("error") if isinstance(r, dict) else len(r), f"{time.time()-t:.1f}s")
+          t=time.time()
+          rows=a.search_vendor_bugs_with_psirt("NX-OS NXOS Nexus", version_extractor=a._extract_nxos_versions,
+              translate_engine="groq", groq_api_key=os.environ["GROQ_API_KEY"], nvd_api_key=os.environ["NVD_API_KEY"],
+              results_limit=20, psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
+              cisco_psirt_client_id=os.environ["PSIRT_CLIENT_ID"], cisco_psirt_client_secret=os.environ["PSIRT_CLIENT_SECRET"])
+          print("live search:", f"{time.time()-t:.1f}s", rows.get("error") if isinstance(rows, dict) else len(rows))
+          if isinstance(rows, list):
+              print(collections.Counter(r["source"].split(" ")[0] for r in rows))
+              print(collections.Counter(a.detect_cisco_os_families(r["headline_en"]) for r in rows))
+              for r in rows[:8]:
+                  print(r["date"], r["id"], a.detect_cisco_os_families(r["headline_en"]), "|", (r["headline_ja"] or "")[:40])
+          PY

@@ -1170,7 +1170,7 @@ if st.button("🚀 6機種をまとめて検索（並列実行）", key="combo_v
                 cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
             )),
             "nxos": (analyzer.search_vendor_bugs_with_psirt, dict(
-                nvd_keyword=st.session_state.get("nxos_keyword", "\"NX-OS\""),
+                nvd_keyword=st.session_state.get("nxos_keyword", "NX-OS NXOS Nexus"),
                 version_extractor=analyzer._extract_nxos_versions,
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
@@ -1472,7 +1472,7 @@ render_vendor_bug_search(
     psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
 )
 render_vendor_bug_search(
-    "Cisco NX-OS（Nexus）バグ検索", "🗄️", "nxos", "\"NX-OS\"", version_placeholder="例: 10.4(3)F",
+    "Cisco NX-OS（Nexus）バグ検索", "🗄️", "nxos", "NX-OS NXOS Nexus", version_placeholder="例: 10.4(3)F",
     official_links=[
         ("Cisco NX-OS Software セキュリティアドバイザリ", "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"),
     ],

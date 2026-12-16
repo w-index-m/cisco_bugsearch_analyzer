@@ -2576,6 +2576,9 @@ _CISCO_OS_FAMILY_PATTERNS = (
     ("NX-OS", re.compile(r"\bNX-?OS\b", re.I)),
     ("IOS XR", re.compile(r"\bIOS[ -]XR\b", re.I)),
     ("IOS", re.compile(r"\bIOS\b(?![ -]X[ER])")),
+    # NX-OSと明記されず「Cisco Nexus 9000 Series Switches」のように機種名だけが
+    # 書かれている脆弱性もあるため、その場合は「Nexus」と表示する
+    ("Nexus", re.compile(r"\bNexus\b", re.I)),
 )
 
 
@@ -2584,6 +2587,8 @@ def detect_cisco_os_families(text):
     if not text:
         return None
     found = [name for name, pattern in _CISCO_OS_FAMILY_PATTERNS if pattern.search(text)]
+    if "NX-OS" in found and "Nexus" in found:
+        found.remove("Nexus")
     return ", ".join(found) or None
 
 
@@ -3044,7 +3049,8 @@ def _psirt_advisory_to_row(advisory):
 
 def collect_cisco_psirt_rows(os_type=None, product=None, version=None, client_id=None, client_secret=None,
                               translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
-                              groq_api_key=None, open_router_api_key=None, include_kev_epss=True):
+                              groq_api_key=None, open_router_api_key=None, include_kev_epss=True,
+                              results_limit=None):
     """
     Cisco PSIRT openVuln APIからアドバイザリを取得し、このモジュール共通の行
     フォーマットのリストに変換する。os_type+version（OS種別+バージョン指定）を
@@ -3067,6 +3073,12 @@ def collect_cisco_psirt_rows(os_type=None, product=None, version=None, client_id
         return []
 
     rows = [_psirt_advisory_to_row(a) for a in advisories if isinstance(a, dict)]
+    # 製品名検索では100件前後のアドバイザリが返るため、全件を翻訳すると
+    # ライブ検索が数分以上「検索中…」のまま止まって見える。NVD側と同じく
+    # 新しい順に並べて results_limit 件だけを翻訳・表示する
+    if results_limit:
+        rows.sort(key=lambda r: r.get("date") or "", reverse=True)
+        rows = rows[:results_limit]
 
     if translate_engine:
         for i, r in enumerate(rows):
@@ -3125,7 +3137,7 @@ def search_vendor_bugs_with_psirt(nvd_keyword, version_extractor=_extract_generi
             client_id=cisco_psirt_client_id, client_secret=cisco_psirt_client_secret,
             translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
             groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
-            include_kev_epss=include_kev_epss,
+            include_kev_epss=include_kev_epss, results_limit=results_limit,
         )
         # rowsの"id"は_merge_same_advisory_rows()でカンマ区切りに統合済みのことが
         # あるため、単純な完全一致ではなくカンマ区切りを展開して比較する
