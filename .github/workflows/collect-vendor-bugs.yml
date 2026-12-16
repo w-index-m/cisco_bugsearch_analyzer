@@ -1,6 +1,6 @@
 name: Collect vendor bug/CVE cache
 
-# F5 BIG-IP / Palo Alto (PAN-OS) / FortiGate (FortiOS) / Catalyst 9300 / Cisco IOS XE
+# F5 BIG-IP / Palo Alto (PAN-OS) / FortiGate (FortiOS) / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS
 # のバグ・CVE情報をNVD等から定期的に収集し、data/vendor_bugs/ 配下のJSONとして
 # コミットしておく。
 #

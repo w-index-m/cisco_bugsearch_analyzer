@@ -18,13 +18,13 @@ Cisco のバグ情報（CSV/Excel）だけでなく、F5 BIG-IP / Palo Alto (PAN
 - 📝 **リリースノート表示** - 症状・条件・回避策を日本語（機械翻訳 または AI要約）で表示
 - 🏷️ **自動分類** - バグ見出しから「利用機能」「素因」「発生しやすさ（推定）」をキーワード・ステータスから自動推定
 
-### 他ベンダー・他製品（F5 / Palo Alto / FortiGate / Catalyst 9300 / Cisco IOS XE）のバグ・CVE検索
+### 他ベンダー・他製品（F5 / Palo Alto / FortiGate / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS）のバグ・CVE検索
 - 🔧 **F5 BIG-IP バグ検索** - NVD（CVE/CVSS）と F5公式バグトラッカー（CVEにならない一般的な既知の問題）の両方から収集。バグトラッカー側は全件一覧ページから最新のBug IDを動的に発見し、対象製品（BIG-IP Next(BNK) 等）・対象OS（バージョン）・見出しを取得
-- 🔥 **Palo Alto (PAN-OS)** / 🛡️ **FortiGate (FortiOS)** / 🔀 **Catalyst 9300** / 🖥️ **Cisco IOS XE** バグ検索 - NVDキーワード検索（スペース区切りでOR、ダブルクォートでAND句）。対象バージョンを指定すると影響有無を判定
+- 🔥 **Palo Alto (PAN-OS)** / 🛡️ **FortiGate (FortiOS)** / 🔀 **Catalyst 9300** / 🖥️ **Cisco IOS XE** / 🗄️ **Cisco NX-OS（Nexus）** バグ検索 - NVDキーワード検索（スペース区切りでOR、ダブルクォートでAND句）。対象バージョンを指定すると影響有無を判定
 - 🔥 **PAN-OS Known Issues（リリースノート）** - Palo Alto はNVDのCVEに加え、公式リリースノートの Known Issues（CVEにならない一般不具合 PAN-XXXXXX）をサポート中の各トレイン（10.2 / 11.1 / 11.2 / 12.1 / 12.2）から自動収集し、未修正/修正済みバージョン付きで合流表示
-- ⚡ **5機種まとめて検索（並列実行）** - F5 / Palo Alto / FortiGate / Catalyst 9300 / Cisco IOS XE を並列でNVD検索し、待ち時間を短縮
+- ⚡ **6機種まとめて検索（並列実行）** - F5 / Palo Alto / FortiGate / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS を並列でNVD検索し、待ち時間を短縮
 - 🛡️ **KEV / EPSS 表示** - CISA KEV（実際に悪用が確認された既知の脆弱性）と FIRST EPSS（悪用予測確率スコア）を各CVE行に自動付与し、CVSSだけに頼らない優先度判断が可能
-- 📇 **Cisco PSIRT openVuln API 連携（任意）** - `PSIRT_CLIENT_ID` / `PSIRT_CLIENT_SECRET` を設定すると、Catalyst 9300 / Cisco IOS XE の検索でCisco公式セキュリティアドバイザリ（NVDより早く出ることが多い）もNVD結果に自動合流表示
+- 📇 **Cisco PSIRT openVuln API 連携（任意）** - `PSIRT_CLIENT_ID` / `PSIRT_CLIENT_SECRET` を設定すると、Catalyst 9300 / Cisco IOS XE / Cisco NX-OS の検索でCisco公式セキュリティアドバイザリ（NVDより早く出ることが多い）もNVD結果に自動合流表示
 - 🌐 **Shodan 露出数チェック（任意）** - `SHODAN_API_KEY` を設定すると、対象バージョンの機器が実際に何台インターネットに露出しているかをワンクリックで確認（クエリクレジットを消費しない `/shodan/host/count` を使用）
 - 📦 **GitHub Actions によるキャッシュ収集** - `.github/workflows/collect-vendor-bugs.yml` が毎日自動で5機種分のデータを収集し `data/vendor_bugs/` にコミット。アプリはまずこのキャッシュを即座に表示し、必要ならライブ検索も可能
 - 🔍 **表の絞り込み検索ボックス** - 結果テーブルは Canvas 描画のため、ブラウザ標準のCtrl+F検索が効かない。アプリ内の専用テキストボックスでCVE ID・バージョン・見出し等を絞り込み可能
@@ -126,13 +126,13 @@ PSIRT_CLIENT_SECRET = "xxx"
 - **インターフェース/L2/L3系**: 1gbps, 1G, ethernet, 10gbps, 10G, fiber, speed, duplex, lacp, vlan, 802.1q, trunk, ipv4, svi, flowcontrol, mac aging-time, static-route, vrf, access-list 等
 - **監視系**: snmp, read, write, trap, syslog, ntp, ssh, netflow, cdp, span, issu
 
-### 2. F5 BIG-IP / Palo Alto (PAN-OS) / FortiGate (FortiOS) / Catalyst 9300 / Cisco IOS XE のバグ・CVE検索
+### 2. F5 BIG-IP / Palo Alto (PAN-OS) / FortiGate (FortiOS) / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS のバグ・CVE検索
 - 各セクションはまず **GitHub Actionsが毎日収集したキャッシュ**（`data/vendor_bugs/`）を即座に表示します
 - **NVD検索キーワード**を指定して **「🔎 検索」** を押すと、キャッシュとは別にその場でライブ検索できます（スペース区切りでOR検索、ダブルクォートで囲むとAND句）
 - 対象バージョンを入力すると、NVDのバージョン範囲データから影響有無を判定
 - 結果テーブルには CVSS 由来の重大度に加え、**KEV**（実際に悪用が確認された既知の脆弱性）・**EPSS**（悪用予測確率スコア）が自動付与されます
 - **F5のみ**: NVD検索に加え、F5公式バグトラッカー（CVEにならない一般的な既知の問題）から対象製品（BIG-IP Next(BNK)等）・対象OS・見出しも収集
-- **Catalyst 9300 / Cisco IOS XEのみ**: `PSIRT_CLIENT_ID`/`PSIRT_CLIENT_SECRET`（Cisco API Consoleで取得）を設定していれば、Cisco公式セキュリティアドバイザリ（PSIRT openVuln API）もNVD検索結果に自動合流
+- **Catalyst 9300 / Cisco IOS XE / Cisco NX-OSのみ**: `PSIRT_CLIENT_ID`/`PSIRT_CLIENT_SECRET`（Cisco API Consoleで取得）を設定していれば、Cisco公式セキュリティアドバイザリ（PSIRT openVuln API）もNVD検索結果に自動合流
 - `SHODAN_API_KEY` を設定していれば、**「🌐 Shodanでインターネット露出数を確認」** ボタンで対象バージョンの機器が実際に何台露出しているかを確認可能
 - 表の上部にある **「🔍 この表をキーワードで絞り込み」** ボックスでCVE ID・バージョン・見出し等を絞り込み表示（ブラウザ標準のCtrl+Fは表内を検索できないため）
 - **「🚀 5機種をまとめて検索（並列実行）」** で5機種のライブ検索を同時実行可能
@@ -264,10 +264,10 @@ python f5_bigip_tmm_bugs.py --nvd-keyword "BIG-IP" --bugtracker-limit 100
 - Release notes are parsed into Symptom / Conditions / Workaround sections and translated to Japanese (or summarized with AI)
 - Automatic tagging of "affected feature", "root cause hint", and "estimated likelihood" from headline keywords and status
 
-**Other vendors/products (F5 BIG-IP / Palo Alto PAN-OS / FortiGate FortiOS / Catalyst 9300 / Cisco IOS XE)**
+**Other vendors/products (F5 BIG-IP / Palo Alto PAN-OS / FortiGate FortiOS / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS)**
 - Dedicated search sections that query the NVD (National Vulnerability Database) by keyword (space-separated terms are OR'd; quote a phrase for AND/exact matching), plus F5's official bug tracker for non-CVE known issues (F5's tracker index is crawled dynamically to discover recent Bug IDs, and affected product info such as "BIG-IP Next (BNK)" is captured), and PAN-OS release-note Known Issues (non-CVE PAN-XXXXXX bugs with open/fixed-in status) for each supported PAN-OS train
 - Every CVE result is enriched with **CVSS**, **CISA KEV** (confirmed real-world exploitation) and **FIRST EPSS** (predicted exploitation probability) so you're not relying on CVSS alone
-- Optional **Cisco PSIRT openVuln API integration**: with `PSIRT_CLIENT_ID`/`PSIRT_CLIENT_SECRET` configured, official Cisco security advisories (often published ahead of NVD) are merged into the Catalyst 9300 / Cisco IOS XE search results
+- Optional **Cisco PSIRT openVuln API integration**: with `PSIRT_CLIENT_ID`/`PSIRT_CLIENT_SECRET` configured, official Cisco security advisories (often published ahead of NVD) are merged into the Catalyst 9300 / Cisco IOS XE / Cisco NX-OS search results
 - Optional **Shodan exposure check**: with a `SHODAN_API_KEY` configured, one click shows how many internet-facing devices match the target version, using Shodan's credit-free `/shodan/host/count` endpoint
 - **Parallel combined search** across all five products, and an **in-table filter box** (the results table is Canvas-rendered, so browser-native Ctrl+F can't search it — use the app's own search box instead)
 - A daily **GitHub Actions job** pre-collects all five products' data into `data/vendor_bugs/*.json` so the app can display results instantly even before you run a live search

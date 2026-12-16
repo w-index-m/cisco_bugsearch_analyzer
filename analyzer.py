@@ -3037,6 +3037,10 @@ def collect_cisco_psirt_rows(os_type=None, product=None, version=None, client_id
         return []
     if os_type and version:
         advisories = fetch_cisco_psirt_by_os_version(os_type, version, client_id, client_secret)
+        # Cisco側が認識しないバージョン表記（例: NX-OS の "10.2(5)"、正しくは "10.2(5)M"）は
+        # 406 Not Acceptable で拒否されるため、その場合は製品名での検索に切り替える
+        if isinstance(advisories, dict) and "error" in advisories and product:
+            advisories = fetch_cisco_psirt_by_product(product, client_id, client_secret)
     elif product:
         advisories = fetch_cisco_psirt_by_product(product, client_id, client_secret)
     else:
