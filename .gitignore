@@ -47,3 +47,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# 前回のライブ検索結果（アプリのサーバー上にだけ保存する）
+data/last_search/

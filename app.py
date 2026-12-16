@@ -5,6 +5,7 @@ import time
 import json
 import os
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import analyzer
 
@@ -115,6 +116,74 @@ def _translated_headline_or_fallback(r):
     if ja and ja != en:
         return ja
     return "(翻訳できませんでした)"
+
+
+# 最後に実行したライブ検索の結果を機種ごとにサーバー上へ保存し、次にアプリを
+# 開いた時（ブラウザを閉じた後や別の端末から開いた時も）に「前回の検索結果」
+# として表示する。保存先はアプリのサーバー上のファイルなので、見る人全員で
+# 共通になり、Streamlit Cloud のアプリ再起動で消える（Git管理外）。
+_LAST_SEARCH_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "last_search")
+
+
+def _save_last_search(key, results, label):
+    """ライブ検索の結果を session_state に入れ、成功していればファイルにも保存する"""
+    st.session_state[f"{key}_live_results"] = results
+    st.session_state[f"{key}_live_label"] = label
+    st.session_state[f"{key}_live_saved_at"] = None
+    if not isinstance(results, list) or not results:
+        # 失敗・0件の時は、前回うまく取れた結果を上書きしない
+        return
+    try:
+        os.makedirs(_LAST_SEARCH_DIR, exist_ok=True)
+        path = os.path.join(_LAST_SEARCH_DIR, f"{key}.json")
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({
+                "saved_at": datetime.now(ZoneInfo("Asia/Tokyo")).strftime("%Y-%m-%d %H:%M"),
+                "label": label, "rows": results,
+            }, f, ensure_ascii=False, default=str)
+        os.replace(tmp, path)
+    except OSError:
+        pass
+
+
+def _load_last_search(key):
+    """保存済みの前回の検索結果を session_state に戻す（今回のセッションで未検索の時だけ）"""
+    if st.session_state.get(f"{key}_live_results") is not None:
+        return
+    try:
+        with open(os.path.join(_LAST_SEARCH_DIR, f"{key}.json"), encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return
+    if isinstance(data.get("rows"), list) and data["rows"]:
+        st.session_state[f"{key}_live_results"] = data["rows"]
+        st.session_state[f"{key}_live_label"] = data.get("label") or key
+        st.session_state[f"{key}_live_saved_at"] = data.get("saved_at")
+
+
+def show_live_results(key, default_label, empty_message):
+    """ライブ検索の結果（無ければ保存済みの前回の結果）を表示する"""
+    _load_last_search(key)
+    results = st.session_state.get(f"{key}_live_results")
+    if results is None:
+        return
+    saved_at = st.session_state.get(f"{key}_live_saved_at")
+    if saved_at:
+        st.info(
+            f"🕘 前回の検索結果を表示しています（{saved_at} 検索）。"
+            "最新の結果にするには、検索ボタンを押してください。"
+        )
+    if isinstance(results, dict) and "error" in results:
+        st.error(f"NVDへの問い合わせに失敗しました: {results['error']}")
+    elif not results:
+        st.warning(empty_message)
+    else:
+        st.success(f"✓ {len(results)} 件見つかりました（新しい順）")
+        display_bug_rows_table(
+            results, key, st.session_state.get(f"{key}_live_label", default_label),
+            "last" if saved_at else "live",
+        )
 
 
 def _row_product(r):
@@ -1123,8 +1192,7 @@ def _combo_on_done(key, result, done, total, progress_bar, started, done_area):
     """並列検索で1機種終わるごとに、進捗率を更新し、その機種の結果をすぐ表示する"""
     label = _COMBO_LABELS.get(key, key)
     # 下の各セクションにも、終わった機種から結果を反映しておく
-    st.session_state[f"{key}_live_results"] = result
-    st.session_state[f"{key}_live_label"] = f"{label}(並列検索)"
+    _save_last_search(key, result, f"{label}(並列検索)")
     pct = int(done * 100 / total)
     done_keys = st.session_state.setdefault("_combo_done", set())
     done_keys.add(key)
@@ -1303,20 +1371,11 @@ if st.button("🔎 F5 BIG-IP バグを検索", key="f5_search_btn"):
             nvd_api_key=f5_nvd_api_key or None,
             target_version=f5_target_version or None,
         )
-    st.session_state["f5_live_results"] = f5_results
-    st.session_state["f5_live_label"] = f"F5 BIG-IP({f5_nvd_keyword[:15]})"
+    _save_last_search("f5", f5_results, f"F5 BIG-IP({f5_nvd_keyword[:15]})")
 
 # ライブ検索結果は session_state に保持し、他ベンダーのボタン操作等で
 # スクリプトが再実行されても表示が消えないようにする
-f5_live_results = st.session_state.get("f5_live_results")
-if f5_live_results is not None:
-    if isinstance(f5_live_results, dict) and "error" in f5_live_results:
-        st.error(f"NVDへの問い合わせに失敗しました: {f5_live_results['error']}")
-    elif not f5_live_results:
-        st.warning("該当するバグ/CVEが見つかりませんでした")
-    else:
-        st.success(f"✓ {len(f5_live_results)} 件見つかりました（新しい順）")
-        display_bug_rows_table(f5_live_results, "f5", st.session_state.get("f5_live_label", "F5 BIG-IP"), "live")
+show_live_results("f5", "F5 BIG-IP", "該当するバグ/CVEが見つかりませんでした")
 
 st.markdown("---")
 
@@ -1445,24 +1504,12 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
                     psirt_os_type=psirt_os_type, psirt_product=psirt_product,
                     cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
                 )
-        st.session_state[f"{session_key}_live_results"] = results
-        st.session_state[f"{session_key}_live_label"] = f"{title}({keyword[:15]})"
+        _save_last_search(session_key, results, f"{title}({keyword[:15]})")
 
     # ライブ検索結果は session_state に保持し、別ベンダーのボタン操作等で
     # スクリプトが再実行されても表示が消えないようにする（st.button の判定は
     # そのボタンが押された回のスクリプト実行でしか True にならないため）。
-    live_results = st.session_state.get(f"{session_key}_live_results")
-    if live_results is not None:
-        if isinstance(live_results, dict) and "error" in live_results:
-            st.error(f"NVDへの問い合わせに失敗しました: {live_results['error']}")
-        elif not live_results:
-            st.warning("該当するCVEが見つかりませんでした")
-        else:
-            st.success(f"✓ {len(live_results)} 件見つかりました（新しい順）")
-            display_bug_rows_table(
-                live_results, session_key,
-                st.session_state.get(f"{session_key}_live_label", title), "live"
-            )
+    show_live_results(session_key, title, "該当するCVEが見つかりませんでした")
 
     st.markdown("---")
 
