@@ -3670,7 +3670,7 @@ def search_f5_bigip_tmm_bugs(source="both", nvd_keyword="BIG-IP", bug_ids=None,
     return sort_bug_rows_by_date_desc(all_rows)
 
 
-def search_vendor_bugs_parallel(jobs, max_workers=None):
+def search_vendor_bugs_parallel(jobs, max_workers=None, on_done=None):
     """
     複数ベンダーのバグ検索（search_f5_bigip_tmm_bugs / search_vendor_bugs 等）を
     スレッドで並列実行する。いずれもNVD等へのHTTP通信待ちが支配的なI/Oバウンドな
@@ -3681,6 +3681,9 @@ def search_vendor_bugs_parallel(jobs, max_workers=None):
         jobs: {"キー": (関数, {キーワード引数}), ...} の辞書。
               例: {"f5": (search_f5_bigip_tmm_bugs, {...}), "paloalto": (search_vendor_bugs, {...})}
         max_workers: 同時実行数（省略時はジョブ数に合わせる）
+        on_done: 1件終わるごとに on_done(キー, 結果, 完了件数, 全件数) を呼ぶ関数（任意）。
+                 呼び出し元のスレッドで呼ばれるため、Streamlitの画面更新に使える
+                 （終わった機種から順に結果と進捗率を表示する用途）
 
     Returns:
         {"キー": 結果（行のリスト、または失敗時は {"error": ...}）, ...}
@@ -3702,6 +3705,8 @@ def search_vendor_bugs_parallel(jobs, max_workers=None):
                 results[key] = future.result()
             except Exception as e:
                 results[key] = {"error": str(e)}
+            if on_done:
+                on_done(key, results[key], len(results), len(jobs))
 
     return results
 

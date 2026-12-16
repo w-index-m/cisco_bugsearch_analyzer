@@ -1,37 +1,29 @@
-name: tmp nxos live search check
+name: tmp nxos release notes probe
 on:
   pull_request:
 jobs:
-  check:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - run: pip install -r requirements.txt
-      - env:
-          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          PSIRT_CLIENT_ID: ${{ secrets.PSIRT_CLIENT_ID }}
-          PSIRT_CLIENT_SECRET: ${{ secrets.PSIRT_CLIENT_SECRET }}
-        run: |
-          python - <<'PY'
-          import os, time, collections, analyzer as a
-          for term in ["Cisco Nexus"]:
-              t=time.time(); r=a.search_cve_by_keyword(term, results_limit=2000, api_key=os.environ["NVD_API_KEY"], timeout=60, exact_match=True)
-              print(term, "->", r.get("error") if isinstance(r, dict) else len(r), f"{time.time()-t:.1f}s")
-          t=time.time()
-          rows=a.search_vendor_bugs_with_psirt("NX-OS NXOS \"Cisco Nexus\"", version_extractor=a._extract_nxos_versions,
-              translate_engine="groq", groq_api_key=os.environ["GROQ_API_KEY"], nvd_api_key=os.environ["NVD_API_KEY"],
-              results_limit=20, psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
-              cisco_psirt_client_id=os.environ["PSIRT_CLIENT_ID"], cisco_psirt_client_secret=os.environ["PSIRT_CLIENT_SECRET"])
-          print("live search:", f"{time.time()-t:.1f}s", rows.get("error") if isinstance(rows, dict) else len(rows))
-          if isinstance(rows, list):
-              print("translated", sum(1 for r in rows if r["headline_ja"] and r["headline_ja"] != r["headline_en"]), "of", len(rows))
-              print(collections.Counter(r["source"].split(" ")[0] for r in rows))
-              print(collections.Counter(a.detect_cisco_os_families(r["headline_en"]) for r in rows))
-              for r in rows[:8]:
-                  print(r["date"], r["id"], a.detect_cisco_os_families(r["headline_en"]), "|", (r["headline_ja"] or "")[:40])
+      - run: |
+          python3 - <<'PY'
+          import re, urllib.request
+          UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+          def get(u):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r:
+                      return r.status, r.read().decode("utf-8", "replace")
+              except Exception as e:
+                  return getattr(e, "code", None) or type(e).__name__, ""
+          idx="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/products-release-notes-list.html"
+          st, html = get(idx); print("index", st, len(html))
+          links = sorted(set(re.findall(r'href="([^"]*release-notes[^"]*nx-?os[^"]*\.html)"', html, re.I)))
+          print("release-notes links:", len(links))
+          for l in links[:15]: print("  ", l)
+          for l in links[:3]:
+              u = l if l.startswith("http") else "https://www.cisco.com" + l
+              st2, page = get(u)
+              ids = set(re.findall(r"\bCSC[a-z]{2}\d{5}\b", page))
+              print("page", st2, len(page), "CSC ids:", len(ids), sorted(ids)[:5], "open-issues" , bool(re.search(r"Open (Issues|Bugs)", page, re.I)), u)
           PY

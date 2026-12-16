@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import importlib
+import time
 import json
 import os
 from datetime import datetime
@@ -1112,8 +1113,49 @@ st.caption(
     "比べ、待ち時間が『6件の合計』ではなく『一番遅い1件』に近くなります。"
     "各セクションの検索キーワード・対象バージョンの入力欄はそのまま使われます。"
 )
+_COMBO_LABELS = {
+    "f5": "F5 BIG-IP", "paloalto": "Palo Alto (PAN-OS)", "fortigate": "FortiGate (FortiOS)",
+    "catalyst9300": "Catalyst 9300", "iosxe": "Cisco IOS XE", "nxos": "Cisco NX-OS",
+}
+
+
+def _combo_on_done(key, result, done, total, progress_bar, started, done_area):
+    """並列検索で1機種終わるごとに、進捗率を更新し、その機種の結果をすぐ表示する"""
+    label = _COMBO_LABELS.get(key, key)
+    # 下の各セクションにも、終わった機種から結果を反映しておく
+    st.session_state[f"{key}_live_results"] = result
+    st.session_state[f"{key}_live_label"] = f"{label}(並列検索)"
+    pct = int(done * 100 / total)
+    done_keys = st.session_state.setdefault("_combo_done", set())
+    done_keys.add(key)
+    remaining = [v for k, v in _COMBO_LABELS.items() if k not in done_keys]
+    progress_bar.progress(
+        done / total,
+        text=f"{pct}% 完了（{done}/{total}機種、経過 {int(time.time() - started)}秒）"
+             + (f" ／ 検索中: {', '.join(remaining)}" if remaining else ""),
+    )
+    with done_area:
+        if isinstance(result, dict) and "error" in result:
+            st.error(f"❌ {label}: 取得に失敗しました（{result['error']}）")
+        elif not result:
+            st.warning(f"⚠️ {label}: 該当なし")
+        else:
+            with st.expander(f"✅ {label}: {len(result)} 件（新しい順の先頭10件。全件は下の{label}セクション）"):
+                st.dataframe(pd.DataFrame([
+                    {"日付": r.get("date") or "不明", "ID": r.get("id"), "対象製品": _row_product(r),
+                     "見出し": _translated_headline_or_fallback(r)}
+                    for r in result[:10]
+                ]), hide_index=True, width="stretch")
+
+
 if st.button("🚀 6機種をまとめて検索（並列実行）", key="combo_vendor_search_btn"):
-    with st.spinner("F5 / Palo Alto / FortiGate / Catalyst 9300 / IOS XE / NX-OS を並列検索中..."):
+    st.session_state["_combo_done"] = set()
+    _combo_started = time.time()
+    _combo_progress = st.progress(
+        0.0, text=f"0% 完了（0/6機種） ／ 検索中: {', '.join(_COMBO_LABELS.values())}"
+    )
+    _combo_done_area = st.container()
+    with st.spinner("終わった機種から順に、下に結果を表示します..."):
         _combo_results = analyzer.search_vendor_bugs_parallel({
             "f5": (analyzer.search_f5_bigip_tmm_bugs, dict(
                 source={"両方": "both", "NVDのみ": "nvd", "F5バグトラッカーのみ": "bugtracker"}[st.session_state.get("f5_source", "両方")],
@@ -1180,14 +1222,11 @@ if st.button("🚀 6機種をまとめて検索（並列実行）", key="combo_v
                 psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
                 cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
             )),
-        })
-    for _key, _label in [
-        ("f5", "F5 BIG-IP"), ("paloalto", "Palo Alto (PAN-OS)"), ("fortigate", "FortiGate (FortiOS)"),
-        ("catalyst9300", "Catalyst 9300"), ("iosxe", "Cisco IOS XE"), ("nxos", "Cisco NX-OS"),
-    ]:
-        st.session_state[f"{_key}_live_results"] = _combo_results.get(_key)
-        st.session_state[f"{_key}_live_label"] = f"{_label}(並列検索)"
-    st.success("並列検索が完了しました。各セクションの結果表示をご確認ください。")
+        }, on_done=lambda k, r, d, t: _combo_on_done(k, r, d, t, _combo_progress, _combo_started, _combo_done_area))
+    st.success(
+        f"並列検索が完了しました（{int(time.time() - _combo_started)}秒）。"
+        "各セクションの結果表示もご確認ください。"
+    )
 
 st.markdown("---")
 st.markdown("### 🔧 F5 BIG-IP バグ検索")
