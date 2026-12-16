@@ -1,10 +1,21 @@
 import streamlit as st
 import pandas as pd
+import importlib
 import json
+import os
 from datetime import datetime
 
 import analyzer
-from analyzer import (
+
+# Streamlit Cloud は main の更新時に app.py を読み直すが、import 済みの analyzer は
+# メモリ上の古いものを使い続けるため、新しく追加した関数が「無い」という
+# AttributeError になることがある。analyzer.py が更新されていたら読み直す。
+_analyzer_mtime = os.path.getmtime(analyzer.__file__)
+if getattr(analyzer, "_loaded_mtime", None) != _analyzer_mtime:
+    analyzer = importlib.reload(analyzer)
+    analyzer._loaded_mtime = _analyzer_mtime
+
+from analyzer import (  # noqa: E402
     clean_html_tags,
     parse_release_note,
     get_cisco_release_notes_url,
