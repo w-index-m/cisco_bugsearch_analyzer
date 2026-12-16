@@ -8,6 +8,7 @@ import io
 import os
 import re
 import json
+import threading
 import time
 import shlex
 import zipfile
@@ -235,6 +236,41 @@ def _cache_success_only(fn):
     return wrapper
 
 
+# 翻訳エンジンの一時停止（サーキットブレーカー）。Groqの1日上限切れや、Google翻訳が
+# クラウドのIPからブロックされている時は、1件ごとに全エンジンを再試行込みで
+# 順に試すため、失敗が確定している呼び出しだけで1件数秒かかり、ライブ検索が
+# 数分「検索中…」のまま止まって見えていた。連続して失敗したエンジンは
+# しばらく呼ばずに飛ばす（成功すればカウントは元に戻る）。
+_ENGINE_FAIL_LIMIT = 3
+_ENGINE_COOLDOWN_SEC = 600
+_engine_failures = {}
+_engine_disabled_until = {}
+_engine_lock = threading.Lock()
+
+
+def _engine_available(name):
+    return time.time() >= _engine_disabled_until.get(name, 0)
+
+
+def _engine_result(name, result):
+    """エンジン呼び出しの結果を記録し、そのまま返す"""
+    with _engine_lock:
+        if result:
+            _engine_failures[name] = 0
+        else:
+            _engine_failures[name] = _engine_failures.get(name, 0) + 1
+            if _engine_failures[name] >= _ENGINE_FAIL_LIMIT:
+                _engine_disabled_until[name] = time.time() + _ENGINE_COOLDOWN_SEC
+                _engine_failures[name] = 0
+    return result
+
+
+def _try_engine(name, func, *args):
+    if not _engine_available(name):
+        return None
+    return _engine_result(name, func(*args))
+
+
 @_cache_success_only
 def translate_headline_deepl(text, api_key):
     """DeepL API を使用して日本語に翻訳"""
@@ -371,42 +407,25 @@ def translate_headline(text, engine='google', deepl_api_key=None, nvidia_api_key
     if known:
         return known
 
-    if engine == 'nvidia' and nvidia_api_key:
-        result = translate_headline_nvidia(text, nvidia_api_key)
-        if result:
-            return result
+    deepl_ok = bool(deepl_api_key and DEEPL_AVAILABLE)
+    engines = {
+        'nvidia': (translate_headline_nvidia, nvidia_api_key) if nvidia_api_key else None,
+        'deepl': (translate_headline_deepl, deepl_api_key) if deepl_ok else None,
+        'groq': (translate_headline_groq, groq_api_key) if groq_api_key else None,
+        'openrouter': (translate_headline_openrouter, open_router_api_key) if open_router_api_key else None,
+    }
+    order = []
+    if engines.get(engine):
+        order.append(engine)
+    order.append('google')
+    order += [e for e in ('deepl', 'groq', 'openrouter') if e != engine and engines.get(e)]
 
-    if engine == 'deepl' and deepl_api_key and DEEPL_AVAILABLE:
-        result = translate_headline_deepl(text, deepl_api_key)
-        if result:
-            return result
-
-    if engine == 'groq' and groq_api_key:
-        result = translate_headline_groq(text, groq_api_key)
-        if result:
-            return result
-
-    if engine == 'openrouter' and open_router_api_key:
-        result = translate_headline_openrouter(text, open_router_api_key)
-        if result:
-            return result
-
-    result = translate_headline_google(text)
-    if result:
-        return result
-
-    if engine != 'deepl' and deepl_api_key and DEEPL_AVAILABLE:
-        result = translate_headline_deepl(text, deepl_api_key)
-        if result:
-            return result
-
-    if engine != 'groq' and groq_api_key:
-        result = translate_headline_groq(text, groq_api_key)
-        if result:
-            return result
-
-    if engine != 'openrouter' and open_router_api_key:
-        result = translate_headline_openrouter(text, open_router_api_key)
+    for name in order:
+        if name == 'google':
+            result = _try_engine('google', translate_headline_google, text)
+        else:
+            func, key = engines[name]
+            result = _try_engine(name, func, text, key)
         if result:
             return result
 
@@ -590,7 +609,8 @@ def _call_groq_prompt(prompt, api_key, max_tokens=150):
         return None
     for attempt in range(_AI_CALL_RETRIES):
         try:
-            client = Groq(api_key=api_key)
+            # SDK内蔵の再試行（429時はretry-afterに従って待つ）は使わず、ここでの再試行に一本化する
+            client = Groq(api_key=api_key, max_retries=0)
             message = client.chat.completions.create(
                 model="openai/gpt-oss-120b",
                 max_tokens=max_tokens,

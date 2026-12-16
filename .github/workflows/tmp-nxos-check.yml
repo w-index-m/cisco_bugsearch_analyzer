@@ -1,29 +1,30 @@
-name: tmp nxos release notes probe
+name: tmp nxos live search check
 on:
   pull_request:
 jobs:
-  probe:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
-      - run: |
-          python3 - <<'PY'
-          import re, urllib.request
-          UA={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
-          def get(u):
-              try:
-                  with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r:
-                      return r.status, r.read().decode("utf-8", "replace")
-              except Exception as e:
-                  return getattr(e, "code", None) or type(e).__name__, ""
-          idx="https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/products-release-notes-list.html"
-          st, html = get(idx); print("index", st, len(html))
-          links = sorted(set(re.findall(r'href="([^"]*release-notes[^"]*nx-?os[^"]*\.html)"', html, re.I)))
-          print("release-notes links:", len(links))
-          for l in links[:15]: print("  ", l)
-          for l in links[:3]:
-              u = l if l.startswith("http") else "https://www.cisco.com" + l
-              st2, page = get(u)
-              ids = set(re.findall(r"\bCSC[a-z]{2}\d{5}\b", page))
-              print("page", st2, len(page), "CSC ids:", len(ids), sorted(ids)[:5], "open-issues" , bool(re.search(r"Open (Issues|Bugs)", page, re.I)), u)
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PSIRT_CLIENT_ID: ${{ secrets.PSIRT_CLIENT_ID }}
+          PSIRT_CLIENT_SECRET: ${{ secrets.PSIRT_CLIENT_SECRET }}
+        run: |
+          python - <<'PY'
+          import os, time, collections, analyzer as a
+          t=time.time()
+          rows=a.search_vendor_bugs_with_psirt("NX-OS NXOS \"Cisco Nexus\"", version_extractor=a._extract_nxos_versions,
+              translate_engine="groq", groq_api_key=os.environ["GROQ_API_KEY"], nvd_api_key=os.environ["NVD_API_KEY"],
+              results_limit=20, psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
+              cisco_psirt_client_id=os.environ["PSIRT_CLIENT_ID"], cisco_psirt_client_secret=os.environ["PSIRT_CLIENT_SECRET"])
+          print("live search:", f"{time.time()-t:.1f}s", rows.get("error") if isinstance(rows, dict) else len(rows))
+          print("translated", sum(1 for r in rows if r["headline_ja"] and r["headline_ja"] != r["headline_en"]), "of", len(rows))
+          print("disabled engines:", {k: int(v - time.time()) for k, v in a._engine_disabled_until.items()})
           PY
