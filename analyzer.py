@@ -1595,6 +1595,7 @@ def search_cve_by_keyword(keyword, results_limit=20, api_key=None, timeout=20, t
                   "severity_ja", "published", "url", ["affected", "affected_ja"]}, ...]
         失敗時: {"error": "エラーメッセージ"}
     """
+    api_key = (api_key or "").strip()
     headers = {"apiKey": api_key} if api_key else {}
     params = {"keywordSearch": keyword, "resultsPerPage": results_limit}
     if exact_match:
@@ -1610,6 +1611,8 @@ def search_cve_by_keyword(keyword, results_limit=20, api_key=None, timeout=20, t
     # 再試行する。
     # 応答タイムアウト・接続エラー・5xx（NVD側の一時的な不調）も同様に、
     # 間隔を空けて再試行する（実際に日次収集でRead timed outが連日発生した）。
+    # NVDは無効なAPIキーに 404 Not Found を返すため、キー付きで404になった場合は
+    # キー無し（レート制限が厳しくなるだけで検索自体は可能）で1度だけ試し直す。
     last_data = None
     for attempt in range(3):
         try:
@@ -1622,10 +1625,20 @@ def search_cve_by_keyword(keyword, results_limit=20, api_key=None, timeout=20, t
                 continue
             return {"error": str(e)}
         except requests.exceptions.HTTPError as e:
-            if e.response is not None and e.response.status_code >= 500 and attempt < 2:
+            status = e.response.status_code if e.response is not None else None
+            if status == 404 and headers:
+                headers = {}
+                try:
+                    response = requests.get(NVD_API_BASE, params=params, timeout=timeout)
+                    response.raise_for_status()
+                    data = response.json()
+                except Exception as retry_error:
+                    return {"error": f"{e}（APIキー無しでの再試行も失敗: {retry_error}）"}
+            elif status is not None and status >= 500 and attempt < 2:
                 time.sleep(10 * (attempt + 1))
                 continue
-            return {"error": str(e)}
+            else:
+                return {"error": str(e)}
         except Exception as e:
             return {"error": str(e)}
 
@@ -2541,6 +2554,19 @@ def _extract_generic_versions(text):
         if v not in seen:
             seen.append(v)
     return seen
+
+
+# NX-OS のバージョンは "9.3(10)" "10.4(3)F" "7.0(3)I7(9)" のように括弧付きで、
+# 汎用の X.Y.Z 抽出では拾えないため専用の正規表現で抽出する
+_NXOS_VERSION_RE = re.compile(r'\b(\d{1,2}\.\d{1,2}\(\d+[a-z]?\)(?:[A-Z]\d*(?:\(\d+[a-z]?\))?)?)')
+
+
+def _extract_nxos_versions(text):
+    """本文中から NX-OS 形式のバージョンを抽出する（重複除去）。無ければ X.Y.Z 形式も拾う"""
+    if not text:
+        return []
+    found = list(dict.fromkeys(_NXOS_VERSION_RE.findall(text)))
+    return found or _extract_generic_versions(text)
 
 
 # ==================== CISA KEV / FIRST EPSS（優先度判断の補助情報） ====================
