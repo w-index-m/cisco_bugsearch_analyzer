@@ -2569,6 +2569,24 @@ def _extract_nxos_versions(text):
     return found or _extract_generic_versions(text)
 
 
+# Ciscoの脆弱性説明文には個別バージョンが書かれないことが多いため、少なくとも
+# どのOS系統（IOS XE / NX-OS 等）の脆弱性かを本文から判定して表示する
+_CISCO_OS_FAMILY_PATTERNS = (
+    ("IOS XE", re.compile(r"\bIOS[ -]XE\b", re.I)),
+    ("NX-OS", re.compile(r"\bNX-?OS\b", re.I)),
+    ("IOS XR", re.compile(r"\bIOS[ -]XR\b", re.I)),
+    ("IOS", re.compile(r"\bIOS\b(?![ -]X[ER])")),
+)
+
+
+def detect_cisco_os_families(text):
+    """本文に現れる Cisco のOS系統を "IOS XE, NX-OS" のような文字列で返す。無ければ None"""
+    if not text:
+        return None
+    found = [name for name, pattern in _CISCO_OS_FAMILY_PATTERNS if pattern.search(text)]
+    return ", ".join(found) or None
+
+
 # ==================== CISA KEV / FIRST EPSS（優先度判断の補助情報） ====================
 #
 # CVSSだけでは「本当に急ぐべきか」が分からないため、実際に悪用が確認された

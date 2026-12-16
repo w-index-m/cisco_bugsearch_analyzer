@@ -105,6 +105,12 @@ def _translated_headline_or_fallback(r):
     return "(翻訳できませんでした)"
 
 
+def _row_product(r):
+    """表の「対象製品」欄の値。ベンダー提供の製品情報が無い行は、Ciscoの脆弱性なら
+    本文から判定したOS系統（例: "IOS XE, NX-OS"）を使う"""
+    return r.get("product") or analyzer.detect_cisco_os_families(r.get("headline_en")) or "-"
+
+
 def display_bug_rows_table(rows, session_key, name, key_suffix):
     """
     F5/Palo Alto/FortiGateのバグ収集結果（新しい順ソート済み）を、テーブル表示・
@@ -122,8 +128,9 @@ def display_bug_rows_table(rows, session_key, name, key_suffix):
             "対象OS(バージョン)": r["versions"],
             # F5公式バグトラッカー由来の行にのみ付与される情報（例: "BIG-IP TMOS,
             # BIG-IP vCMP" や、BIG-IP以外の製品の場合は "BIG-IP Next (BNK)" 等）。
-            # NVD由来の行には無いため「-」にする
-            "対象製品": r.get("product") or "-",
+            # それ以外の行は、Ciscoの脆弱性なら本文からOS系統（IOS XE / NX-OS 等）を
+            # 判定して表示し、判定できなければ「-」にする
+            "対象製品": _row_product(r),
             # Ciscoバグ検索の表（BUG headline (日本語)/(英語原文)）と同じく、
             # 日本語訳と英語原文を別カラムに分けて両方見えるようにする
             "見出し(日本語)": _translated_headline_or_fallback(r),
@@ -182,7 +189,7 @@ def display_bug_rows_table(rows, session_key, name, key_suffix):
         )
 
     export_rows = [
-        [r.get("date") or "不明", r["source"], r["id"], r["versions"], r.get("product") or "-",
+        [r.get("date") or "不明", r["source"], r["id"], r["versions"], _row_product(r),
          _translated_headline_or_fallback(r), r["headline_en"],
          _format_kev_flag(r.get("kev")), _format_epss_score(r.get("epss")), r["url"]]
         for r in rows
