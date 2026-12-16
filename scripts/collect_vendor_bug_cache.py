@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-F5 BIG-IP / Palo Alto (PAN-OS) / FortiGate (FortiOS) / Catalyst 9300 / Cisco IOS XE
+F5 BIG-IP / Palo Alto (PAN-OS) / FortiGate (FortiOS) / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS
 のバグ情報をNVD等から収集し、data/vendor_bugs/ 配下にJSONとしてキャッシュするスクリプト。
 
 このプロジェクトの開発・実行環境（サンドボックス）からは NVD (services.nvd.nist.gov)
@@ -106,6 +106,18 @@ TARGETS = [
             cisco_psirt_client_id=keys["psirt_client_id"], cisco_psirt_client_secret=keys["psirt_client_secret"],
         ),
     },
+    {
+        "key": "nxos",
+        "label": "Cisco NX-OS (Nexus)",
+        "collect": lambda keys: analyzer.search_vendor_bugs_with_psirt(
+            nvd_keyword='"NX-OS"', version_extractor=analyzer._extract_nxos_versions, translate_engine="groq",
+            nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
+            groq_api_key=keys["groq"], open_router_api_key=keys["openrouter"],
+            results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,
+            psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
+            cisco_psirt_client_id=keys["psirt_client_id"], cisco_psirt_client_secret=keys["psirt_client_secret"],
+        ),
+    },
 ]
 
 
@@ -117,6 +129,7 @@ CVELIST_FALLBACK_KEYWORDS = {
     "fortigate": "FortiOS",
     "catalyst9300": '"Catalyst 9300"',
     "iosxe": '"IOS XE"',
+    "nxos": '"NX-OS"',
 }
 CVELIST_FALLBACK_MAX_DAYS = 14
 
@@ -203,7 +216,10 @@ def _fallback_from_cvelist(target, prev_payload, keys):
                 records_by_id[record.get("cveMetadata", {}).get("cveId")] = record
         day += timedelta(days=1)
 
-    extractor = analyzer._extract_bigip_versions if target["key"] == "f5" else analyzer._extract_generic_versions
+    extractor = {
+        "f5": analyzer._extract_bigip_versions,
+        "nxos": analyzer._extract_nxos_versions,
+    }.get(target["key"], analyzer._extract_generic_versions)
     candidates = analyzer.cvelist_records_to_rows(
         list(records_by_id.values()), CVELIST_FALLBACK_KEYWORDS[target["key"]], version_extractor=extractor,
     )
@@ -250,7 +266,7 @@ def main():
     )
     parser.add_argument(
         "--cisco-psirt-client-id",
-        help="Cisco PSIRT openVuln API の Client ID（任意。Catalyst 9300/IOS XEでCisco公式アドバイザリも合流収集する）"
+        help="Cisco PSIRT openVuln API の Client ID（任意。Catalyst 9300/IOS XE/NX-OSでCisco公式アドバイザリも合流収集する）"
     )
     parser.add_argument(
         "--cisco-psirt-client-secret",

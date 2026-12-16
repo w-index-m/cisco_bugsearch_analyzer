@@ -105,6 +105,12 @@ def _translated_headline_or_fallback(r):
     return "(翻訳できませんでした)"
 
 
+def _row_product(r):
+    """表の「対象製品」欄の値。ベンダー提供の製品情報が無い行は、Ciscoの脆弱性なら
+    本文から判定したOS系統（例: "IOS XE, NX-OS"）を使う"""
+    return r.get("product") or analyzer.detect_cisco_os_families(r.get("headline_en")) or "-"
+
+
 def display_bug_rows_table(rows, session_key, name, key_suffix):
     """
     F5/Palo Alto/FortiGateのバグ収集結果（新しい順ソート済み）を、テーブル表示・
@@ -122,8 +128,9 @@ def display_bug_rows_table(rows, session_key, name, key_suffix):
             "対象OS(バージョン)": r["versions"],
             # F5公式バグトラッカー由来の行にのみ付与される情報（例: "BIG-IP TMOS,
             # BIG-IP vCMP" や、BIG-IP以外の製品の場合は "BIG-IP Next (BNK)" 等）。
-            # NVD由来の行には無いため「-」にする
-            "対象製品": r.get("product") or "-",
+            # それ以外の行は、Ciscoの脆弱性なら本文からOS系統（IOS XE / NX-OS 等）を
+            # 判定して表示し、判定できなければ「-」にする
+            "対象製品": _row_product(r),
             # Ciscoバグ検索の表（BUG headline (日本語)/(英語原文)）と同じく、
             # 日本語訳と英語原文を別カラムに分けて両方見えるようにする
             "見出し(日本語)": _translated_headline_or_fallback(r),
@@ -182,7 +189,7 @@ def display_bug_rows_table(rows, session_key, name, key_suffix):
         )
 
     export_rows = [
-        [r.get("date") or "不明", r["source"], r["id"], r["versions"], r.get("product") or "-",
+        [r.get("date") or "不明", r["source"], r["id"], r["versions"], _row_product(r),
          _translated_headline_or_fallback(r), r["headline_en"],
          _format_kev_flag(r.get("kev")), _format_epss_score(r.get("epss")), r["url"]]
         for r in rows
@@ -1088,14 +1095,14 @@ st.info(
     "- Cisco Bug Search Tool（Cisco公式バグ検索、要ログイン）: https://bst.cloudapps.cisco.com/bugsearch/"
 )
 
-st.markdown("### ⚡ F5 / Palo Alto / FortiGate / Catalyst 9300 / IOS XE をまとめて検索")
+st.markdown("### ⚡ F5 / Palo Alto / FortiGate / Catalyst 9300 / IOS XE / NX-OS をまとめて検索")
 st.caption(
-    "5機種分のNVD検索をスレッドで並列実行します。1件ずつ検索ボタンを押す場合に"
-    "比べ、待ち時間が『5件の合計』ではなく『一番遅い1件』に近くなります。"
+    "6機種分のNVD検索をスレッドで並列実行します。1件ずつ検索ボタンを押す場合に"
+    "比べ、待ち時間が『6件の合計』ではなく『一番遅い1件』に近くなります。"
     "各セクションの検索キーワード・対象バージョンの入力欄はそのまま使われます。"
 )
-if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_vendor_search_btn"):
-    with st.spinner("F5 / Palo Alto / FortiGate / Catalyst 9300 / IOS XE を並列検索中..."):
+if st.button("🚀 6機種をまとめて検索（並列実行）", key="combo_vendor_search_btn"):
+    with st.spinner("F5 / Palo Alto / FortiGate / Catalyst 9300 / IOS XE / NX-OS を並列検索中..."):
         _combo_results = analyzer.search_vendor_bugs_parallel({
             "f5": (analyzer.search_f5_bigip_tmm_bugs, dict(
                 source={"両方": "both", "NVDのみ": "nvd", "F5バグトラッカーのみ": "bugtracker"}[st.session_state.get("f5_source", "両方")],
@@ -1151,10 +1158,21 @@ if st.button("🚀 5機種をまとめて検索（並列実行）", key="combo_v
                 psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
                 cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
             )),
+            "nxos": (analyzer.search_vendor_bugs_with_psirt, dict(
+                nvd_keyword=st.session_state.get("nxos_keyword", "\"NX-OS\""),
+                version_extractor=analyzer._extract_nxos_versions,
+                translate_engine=translation_engine_key,
+                deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
+                nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("nxos_nvd_api_key_input") or None,
+                target_version=st.session_state.get("nxos_target_version") or None,
+                psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
+                cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
+            )),
         })
     for _key, _label in [
         ("f5", "F5 BIG-IP"), ("paloalto", "Palo Alto (PAN-OS)"), ("fortigate", "FortiGate (FortiOS)"),
-        ("catalyst9300", "Catalyst 9300"), ("iosxe", "Cisco IOS XE"),
+        ("catalyst9300", "Catalyst 9300"), ("iosxe", "Cisco IOS XE"), ("nxos", "Cisco NX-OS"),
     ]:
         st.session_state[f"{_key}_live_results"] = _combo_results.get(_key)
         st.session_state[f"{_key}_live_label"] = f"{_label}(並列検索)"
@@ -1255,7 +1273,7 @@ st.markdown("---")
 
 def render_vendor_bug_search(title, icon, session_key, default_keyword, version_placeholder="例: 11.1.2",
                               official_links=None, psirt_os_type=None, psirt_product=None, fortiguard=False,
-                              panos_release_notes=False, extra_note=None):
+                              panos_release_notes=False, extra_note=None, version_extractor=None):
     """
     Palo Alto / FortiGate 等、F5のような個別バグIDページの公開トラッカーが
     確認できていないベンダー向けの、NVDベースのバグ検索UIを描画する共通関数。
@@ -1368,6 +1386,7 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
             else:
                 results = analyzer.search_vendor_bugs_with_psirt(
                     nvd_keyword=keyword,
+                    version_extractor=version_extractor or analyzer._extract_generic_versions,
                     translate_engine=translation_engine_key,
                     deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
                     groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
@@ -1440,6 +1459,14 @@ render_vendor_bug_search(
         ("Cisco IOS XE リリースノート一覧", "https://www.cisco.com/c/en/us/support/ios-nx-os-software/ios-xe/products-release-notes-list.html"),
     ],
     psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
+)
+render_vendor_bug_search(
+    "Cisco NX-OS（Nexus）バグ検索", "🗄️", "nxos", "\"NX-OS\"", version_placeholder="例: 10.4(3)F",
+    official_links=[
+        ("Cisco NX-OS Software セキュリティアドバイザリ", "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"),
+    ],
+    psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
+    version_extractor=analyzer._extract_nxos_versions,
 )
 
 st.markdown("**一般的な既知の問題を貼り付けて分析**")
