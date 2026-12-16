@@ -8,6 +8,7 @@ import io
 import os
 import re
 import json
+import threading
 import time
 import shlex
 import zipfile
@@ -235,6 +236,41 @@ def _cache_success_only(fn):
     return wrapper
 
 
+# 翻訳エンジンの一時停止（サーキットブレーカー）。Groqの1日上限切れや、Google翻訳が
+# クラウドのIPからブロックされている時は、1件ごとに全エンジンを再試行込みで
+# 順に試すため、失敗が確定している呼び出しだけで1件数秒かかり、ライブ検索が
+# 数分「検索中…」のまま止まって見えていた。連続して失敗したエンジンは
+# しばらく呼ばずに飛ばす（成功すればカウントは元に戻る）。
+_ENGINE_FAIL_LIMIT = 3
+_ENGINE_COOLDOWN_SEC = 600
+_engine_failures = {}
+_engine_disabled_until = {}
+_engine_lock = threading.Lock()
+
+
+def _engine_available(name):
+    return time.time() >= _engine_disabled_until.get(name, 0)
+
+
+def _engine_result(name, result):
+    """エンジン呼び出しの結果を記録し、そのまま返す"""
+    with _engine_lock:
+        if result:
+            _engine_failures[name] = 0
+        else:
+            _engine_failures[name] = _engine_failures.get(name, 0) + 1
+            if _engine_failures[name] >= _ENGINE_FAIL_LIMIT:
+                _engine_disabled_until[name] = time.time() + _ENGINE_COOLDOWN_SEC
+                _engine_failures[name] = 0
+    return result
+
+
+def _try_engine(name, func, *args):
+    if not _engine_available(name):
+        return None
+    return _engine_result(name, func(*args))
+
+
 @_cache_success_only
 def translate_headline_deepl(text, api_key):
     """DeepL API を使用して日本語に翻訳"""
@@ -371,42 +407,25 @@ def translate_headline(text, engine='google', deepl_api_key=None, nvidia_api_key
     if known:
         return known
 
-    if engine == 'nvidia' and nvidia_api_key:
-        result = translate_headline_nvidia(text, nvidia_api_key)
-        if result:
-            return result
+    deepl_ok = bool(deepl_api_key and DEEPL_AVAILABLE)
+    engines = {
+        'nvidia': (translate_headline_nvidia, nvidia_api_key) if nvidia_api_key else None,
+        'deepl': (translate_headline_deepl, deepl_api_key) if deepl_ok else None,
+        'groq': (translate_headline_groq, groq_api_key) if groq_api_key else None,
+        'openrouter': (translate_headline_openrouter, open_router_api_key) if open_router_api_key else None,
+    }
+    order = []
+    if engines.get(engine):
+        order.append(engine)
+    order.append('google')
+    order += [e for e in ('deepl', 'groq', 'openrouter') if e != engine and engines.get(e)]
 
-    if engine == 'deepl' and deepl_api_key and DEEPL_AVAILABLE:
-        result = translate_headline_deepl(text, deepl_api_key)
-        if result:
-            return result
-
-    if engine == 'groq' and groq_api_key:
-        result = translate_headline_groq(text, groq_api_key)
-        if result:
-            return result
-
-    if engine == 'openrouter' and open_router_api_key:
-        result = translate_headline_openrouter(text, open_router_api_key)
-        if result:
-            return result
-
-    result = translate_headline_google(text)
-    if result:
-        return result
-
-    if engine != 'deepl' and deepl_api_key and DEEPL_AVAILABLE:
-        result = translate_headline_deepl(text, deepl_api_key)
-        if result:
-            return result
-
-    if engine != 'groq' and groq_api_key:
-        result = translate_headline_groq(text, groq_api_key)
-        if result:
-            return result
-
-    if engine != 'openrouter' and open_router_api_key:
-        result = translate_headline_openrouter(text, open_router_api_key)
+    for name in order:
+        if name == 'google':
+            result = _try_engine('google', translate_headline_google, text)
+        else:
+            func, key = engines[name]
+            result = _try_engine(name, func, text, key)
         if result:
             return result
 
@@ -590,7 +609,8 @@ def _call_groq_prompt(prompt, api_key, max_tokens=150):
         return None
     for attempt in range(_AI_CALL_RETRIES):
         try:
-            client = Groq(api_key=api_key)
+            # SDK内蔵の再試行（429時はretry-afterに従って待つ）は使わず、ここでの再試行に一本化する
+            client = Groq(api_key=api_key, max_retries=0)
             message = client.chat.completions.create(
                 model="openai/gpt-oss-120b",
                 max_tokens=max_tokens,
@@ -2576,6 +2596,9 @@ _CISCO_OS_FAMILY_PATTERNS = (
     ("NX-OS", re.compile(r"\bNX-?OS\b", re.I)),
     ("IOS XR", re.compile(r"\bIOS[ -]XR\b", re.I)),
     ("IOS", re.compile(r"\bIOS\b(?![ -]X[ER])")),
+    # NX-OSと明記されず「Cisco Nexus 9000 Series Switches」のように機種名だけが
+    # 書かれている脆弱性もあるため、その場合は「Nexus」と表示する
+    ("Nexus", re.compile(r"\bNexus\b", re.I)),
 )
 
 
@@ -2584,6 +2607,8 @@ def detect_cisco_os_families(text):
     if not text:
         return None
     found = [name for name, pattern in _CISCO_OS_FAMILY_PATTERNS if pattern.search(text)]
+    if "NX-OS" in found and "Nexus" in found:
+        found.remove("Nexus")
     return ", ".join(found) or None
 
 
@@ -3044,7 +3069,8 @@ def _psirt_advisory_to_row(advisory):
 
 def collect_cisco_psirt_rows(os_type=None, product=None, version=None, client_id=None, client_secret=None,
                               translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
-                              groq_api_key=None, open_router_api_key=None, include_kev_epss=True):
+                              groq_api_key=None, open_router_api_key=None, include_kev_epss=True,
+                              results_limit=None):
     """
     Cisco PSIRT openVuln APIからアドバイザリを取得し、このモジュール共通の行
     フォーマットのリストに変換する。os_type+version（OS種別+バージョン指定）を
@@ -3067,6 +3093,12 @@ def collect_cisco_psirt_rows(os_type=None, product=None, version=None, client_id
         return []
 
     rows = [_psirt_advisory_to_row(a) for a in advisories if isinstance(a, dict)]
+    # 製品名検索では100件前後のアドバイザリが返るため、全件を翻訳すると
+    # ライブ検索が数分以上「検索中…」のまま止まって見える。NVD側と同じく
+    # 新しい順に並べて results_limit 件だけを翻訳・表示する
+    if results_limit:
+        rows.sort(key=lambda r: r.get("date") or "", reverse=True)
+        rows = rows[:results_limit]
 
     if translate_engine:
         for i, r in enumerate(rows):
@@ -3125,7 +3157,7 @@ def search_vendor_bugs_with_psirt(nvd_keyword, version_extractor=_extract_generi
             client_id=cisco_psirt_client_id, client_secret=cisco_psirt_client_secret,
             translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
             groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
-            include_kev_epss=include_kev_epss,
+            include_kev_epss=include_kev_epss, results_limit=results_limit,
         )
         # rowsの"id"は_merge_same_advisory_rows()でカンマ区切りに統合済みのことが
         # あるため、単純な完全一致ではなくカンマ区切りを展開して比較する
@@ -3658,7 +3690,7 @@ def search_f5_bigip_tmm_bugs(source="both", nvd_keyword="BIG-IP", bug_ids=None,
     return sort_bug_rows_by_date_desc(all_rows)
 
 
-def search_vendor_bugs_parallel(jobs, max_workers=None):
+def search_vendor_bugs_parallel(jobs, max_workers=None, on_done=None):
     """
     複数ベンダーのバグ検索（search_f5_bigip_tmm_bugs / search_vendor_bugs 等）を
     スレッドで並列実行する。いずれもNVD等へのHTTP通信待ちが支配的なI/Oバウンドな
@@ -3669,6 +3701,9 @@ def search_vendor_bugs_parallel(jobs, max_workers=None):
         jobs: {"キー": (関数, {キーワード引数}), ...} の辞書。
               例: {"f5": (search_f5_bigip_tmm_bugs, {...}), "paloalto": (search_vendor_bugs, {...})}
         max_workers: 同時実行数（省略時はジョブ数に合わせる）
+        on_done: 1件終わるごとに on_done(キー, 結果, 完了件数, 全件数) を呼ぶ関数（任意）。
+                 呼び出し元のスレッドで呼ばれるため、Streamlitの画面更新に使える
+                 （終わった機種から順に結果と進捗率を表示する用途）
 
     Returns:
         {"キー": 結果（行のリスト、または失敗時は {"error": ...}）, ...}
@@ -3690,6 +3725,8 @@ def search_vendor_bugs_parallel(jobs, max_workers=None):
                 results[key] = future.result()
             except Exception as e:
                 results[key] = {"error": str(e)}
+            if on_done:
+                on_done(key, results[key], len(results), len(jobs))
 
     return results
 

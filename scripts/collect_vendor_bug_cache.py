@@ -110,7 +110,7 @@ TARGETS = [
         "key": "nxos",
         "label": "Cisco NX-OS (Nexus)",
         "collect": lambda keys: analyzer.search_vendor_bugs_with_psirt(
-            nvd_keyword='"NX-OS"', version_extractor=analyzer._extract_nxos_versions, translate_engine="groq",
+            nvd_keyword='NX-OS NXOS "Cisco Nexus"', version_extractor=analyzer._extract_nxos_versions, translate_engine="groq",
             nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
             groq_api_key=keys["groq"], open_router_api_key=keys["openrouter"],
             results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,
@@ -129,7 +129,7 @@ CVELIST_FALLBACK_KEYWORDS = {
     "fortigate": "FortiOS",
     "catalyst9300": '"Catalyst 9300"',
     "iosxe": '"IOS XE"',
-    "nxos": '"NX-OS"',
+    "nxos": 'NX-OS NXOS "Cisco Nexus"',
 }
 CVELIST_FALLBACK_MAX_DAYS = 14
 
