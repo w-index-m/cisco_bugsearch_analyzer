@@ -1,7 +1,7 @@
 {
   "label": "Cisco NX-OS (Nexus)",
-  "generated_at": "2026-12-16T12:45:52+00:00",
-  "count": 204,
+  "generated_at": "2026-12-17T04:40:40+00:00",
+  "count": 263,
   "retention_days": 365,
   "rows": [
     {
@@ -16,7 +16,7 @@
       "kev": false,
       "epss": 0.4884,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.4)",
@@ -30,7 +30,7 @@
       "kev": true,
       "epss": 0.99998,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -44,7 +44,7 @@
       "kev": false,
       "epss": 0.00522,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -58,7 +58,7 @@
       "kev": false,
       "epss": 0.0054,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -72,7 +72,7 @@
       "kev": false,
       "epss": 0.00486,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -86,7 +86,7 @@
       "kev": false,
       "epss": 0.00586,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -100,7 +100,7 @@
       "kev": false,
       "epss": 0.00326,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -114,7 +114,7 @@
       "kev": false,
       "epss": 0.04007,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -128,7 +128,7 @@
       "kev": false,
       "epss": 0.00356,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -142,7 +142,7 @@
       "kev": false,
       "epss": 0.00295,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -156,7 +156,7 @@
       "kev": false,
       "epss": 0.00295,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -170,7 +170,7 @@
       "kev": false,
       "epss": 0.00295,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -184,7 +184,21 @@
       "kev": false,
       "epss": 0.00373,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.8)",
+      "id": "CVE-2026-20038",
+      "headline_en": "A vulnerability in the endpoint group (EPG) contract functionality of Cisco Nexus 9000 Series Fabric Switches in ACI Mode could allow an unauthenticated, remote attacker to bypass configured EPG contracts.\r\n\r\nThis vulnerability is due to an improper control with EPG contracts. An attacker could exploit this vulnerability by sending IPv4 or IPv6 packets using UDP source and destination ports that are assigned to DHCP traffic through an affected device. A successful exploit could allow the attacker to bypass EPG contracts on the affected device.",
+      "headline_ja": "Cisco Nexus 9000シリーズファブリックスイッチ（ACIモード）のエンドポイントグループ（EPG）コントラクト機能にある脆弱性により、認証されていないリモート攻撃者が設定されたEPGコントラクトを迂回できる可能性があります。\n\nこの脆弱性は、EPGコントラクトの不適切な制御が原因です。攻撃者は、影響を受けたデバイスを介して、DHCPトラフィックに割り当てられたUDP送信元および宛先ポートを使用したIPv4またはIPv6パケットを送信することでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者は影響を受けたデバイス上でEPGコントラクトを迂回できるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-aci-epgcbp-SfDU7NLf",
+      "date": "2026-10-07",
+      "cvss": 5.8,
+      "kev": false,
+      "epss": 0.00301,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -198,7 +212,7 @@
       "kev": false,
       "epss": 0.00108,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "Cisco PSIRT (CVSS -)",
@@ -212,21 +226,105 @@
       "kev": false,
       "epss": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
-      "source": "Cisco PSIRT (CVSS 9.8)",
+      "source": "NVD (CVSS 9.9)",
+      "id": "CVE-2026-20325",
+      "headline_en": "The vulnerabilities tracked by CVE-2026-20325 are related to improper neutralization of special elements used in a command issue that are grouped under the Common Weakness Enumeration (CWE) CWE-77.\n\nAs part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Nexus Dashboard engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.",
+      "headline_ja": "CVE-2026-20325で追跡されている脆弱性は、コマンド実行時に使用される特殊要素の不適切な中和に関するもので、共通脆弱性識別子（CWE）CWE-77に分類されています。\n\nCiscoの積極的なセキュリティと製品品質への継続的な取り組みの一環として、Cisco Nexus Dashboard エンジニアリングチームは包括的な社内セキュリティレビューを実施しました。このレビューにより、内部で発見された複数の脆弱性に対応するソフトウェア強化リリースが行われました。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-ndw1-psFvnrg",
+      "date": "2026-09-16",
+      "cvss": 9.9,
+      "kev": false,
+      "epss": 0.0034,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 9.9)",
+      "id": "CVE-2026-20322",
+      "headline_en": "The vulnerabilities tracked by CVE-2026-20322 are related to improper access control issues that are grouped under the Common Weakness Enumeration (CWE) CWE-284.\n\nAs part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Nexus Dashboard engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.",
+      "headline_ja": "CVE-2026-20322で追跡されている脆弱性は、共通弱点分類（CWE）CWE-284に分類される不適切なアクセス制御問題に関連しています。\n\nCiscoの継続的なプロアクティブなセキュリティと製品品質への取り組みの一環として、Cisco Nexus Dashboardのエンジニアリングチームは包括的な社内セキュリティレビューを実施しました。このレビューの結果、社内で発見された複数の脆弱性に対処するソフトウェアハードニングリリースが行われました。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-ndw1-psFvnrg",
+      "date": "2026-09-16",
+      "cvss": 9.9,
+      "kev": false,
+      "epss": 0.00274,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 9.8)",
+      "id": "CVE-2026-20326",
+      "headline_en": "The vulnerabilities tracked by CVE-2026-20326 are related to missing authentication for critical function issues that are grouped under the Common Weakness Enumeration (CWE) CWE-306.\n\nAs part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Nexus Dashboard engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.",
+      "headline_ja": "CVE-2026-20326で追跡される脆弱性は、共通脆弱性分類（CWE）CWE-306に分類される重要機能の認証欠如に関するものです。\n\nCiscoは、プロアクティブなセキュリティと製品品質への継続的な取り組みの一環として、Cisco Nexus Dashboardエンジニアリングチームが包括的な社内セキュリティレビューを実施しました。このレビューにより、内部で発見された複数の脆弱性に対処するソフトウェアハードニングリリースが作成されました。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-ndw1-psFvnrg",
+      "date": "2026-09-16",
+      "cvss": 9.8,
+      "kev": false,
+      "epss": 0.00387,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.8)",
+      "id": "CVE-2026-76409",
+      "headline_en": "The vulnerabilities tracked by CVE-2026-76409 are related to improper limitation of a pathname issues that are grouped under the Common Weakness Enumeration (CWE) CWE-22.\n\nAs part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Nexus Dashboard engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.",
+      "headline_ja": "CVE-2026-76409で追跡されている脆弱性は、パス名の不適切な制限に関する問題で、Common Weakness Enumeration（CWE）CWE-22に分類されます。\n\nCiscoの継続的なプロアクティブなセキュリティと製品品質への取り組みの一環として、Cisco Nexus Dashboardエンジニアリングチームは包括的な内部セキュリティレビューを実施しました。このレビューにより、社内で発見された複数の脆弱性に対処するソフトウェアハードニングリリースが実現しました。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-ndw1-psFvnrg",
+      "date": "2026-09-16",
+      "cvss": 8.8,
+      "kev": false,
+      "epss": 0.00497,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.8)",
+      "id": "CVE-2026-20360",
+      "headline_en": "The vulnerabilities tracked by CVE-2026-20360 are related to information exposure and insecure handling issues that are grouped under the Common Weakness Enumeration (CWE) CWE-200.\n\nAs part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Nexus Dashboard engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.",
+      "headline_ja": "CVE-2026-20360で追跡されている脆弱性は、情報漏洩や不適切な取り扱いに関する問題であり、共通弱点番号（CWE）CWE-200に分類されています。\n\nCiscoは、積極的なセキュリティと製品品質への継続的な取り組みの一環として、Cisco Nexus Dashboardエンジニアリングチームが包括的な内部セキュリティレビューを実施しました。このレビューにより、内部で発見された複数の脆弱性に対応するソフトウェアハードニングリリースが行われました。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-ndw1-psFvnrg",
+      "date": "2026-09-16",
+      "cvss": 8.8,
+      "kev": false,
+      "epss": 0.00315,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.8)",
+      "id": "CVE-2026-20361",
+      "headline_en": "The vulnerabilities tracked by CVE-2026-20361 are related to SQL injection issues that are grouped under the Common Weakness Enumeration (CWE) CWE-89.\n\nAs part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Nexus Dashboard engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.",
+      "headline_ja": "CVE‑2026‑20361で追跡されている脆弱性は、共通脆弱性識別子（CWE）CWE‑89に分類されるSQLインジェクション問題に関連しています。\n\nCiscoの継続的なプロアクティブなセキュリティと製品品質への取り組みの一環として、Cisco Nexus Dashboard エンジニアリングチームは包括的な内部セキュリティレビューを実施しました。このレビューにより、内部で発見された複数の脆弱性に対応するソフトウェアハードニングリリースが実現されました。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-ndw1-psFvnrg",
+      "date": "2026-09-16",
+      "cvss": 8.8,
+      "kev": false,
+      "epss": 0.00282,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 9.8)",
       "id": "CVE-2026-20212",
-      "headline_en": "Cisco Nexus 9000 Series Switches Silicon One Remote Code Execution Vulnerability",
-      "headline_ja": "Cisco Nexus 9000 シリーズスイッチの「Silicon One」におけるリモートコード実行の脆弱性",
-      "versions": "(不明)",
+      "headline_en": "A vulnerability in the Silicon One integration for Cisco Nexus 9000 Series Switches could allow an unauthenticated, remote attacker to execute code with root privileges.\r\n\r\nThis vulnerability exists because TCP ports 43210 and 43211 are accessible in the default Layer 3 (L3) virtual routing and forwarding (VRF). A successful exploit could allow the attacker to connect to an affected device and send crafted input that could be executed as code with root privileges. The exploitation of this vulnerability could also cause the S1HAL process to crash, which could cause the device to reload.",
+      "headline_ja": "Cisco Nexus 9000 シリーズスイッチ用 Silicon One 統合に存在する脆弱性により、認証されていないリモート攻撃者が root 権限でコードを実行できる可能性があります。\n\nこの脆弱性は、デフォルトのレイヤ 3（L3）仮想ルーティング・フォワーディング（VRF）において TCP ポート 43210 と 43211 がアクセス可能であることが原因です。攻撃が成功すると、攻撃者は対象デバイスに接続し、細工された入力を送信して root 権限でコードとして実行させることができます。この脆弱性を悪用すると、S1HAL プロセスがクラッシュし、デバイスがリロードされる可能性もあります。",
+      "versions": "(本文から検出できず)",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-n9k-s1-rce-EH8dEtr",
       "date": "2026-09-02",
       "cvss": 9.8,
       "kev": false,
       "epss": 0.00558,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -240,7 +338,91 @@
       "kev": false,
       "epss": 0.00467,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.5)",
+      "id": "CVE-2026-20042",
+      "headline_en": "A vulnerability in the configuration backup feature of Cisco Nexus Dashboard could allow an attacker who has the encryption password and access to Full or Config-only backup files to access sensitive information.\r\n\r\nThis vulnerability exists because authentication details are included in the encrypted backup files. An attacker with a valid backup file and encryption password from an affected device could decrypt the backup file. The attacker could then use the authentication details in the backup file to access internal-only APIs on the affected device. A successful exploit could allow the attacker to execute arbitrary commands on the underlying operating system as the root user.",
+      "headline_ja": "Cisco Nexus Dashboard の構成バックアップ機能に存在する脆弱性により、暗号化パスワードと Full または Config のみのバックアップファイルへのアクセス権を持つ攻撃者が機密情報にアクセスできる可能性があります。\n\nこの脆弱性は、認証情報が暗号化されたバックアップファイルに含まれていることが原因です。影響を受けたデバイスから有効なバックアップファイルと暗号化パスワードを取得した攻撃者は、バックアップファイルを復号化できます。その後、バックアップファイル内の認証情報を使用して、対象デバイスの内部専用 API にアクセスできます。攻撃が成功すると、攻撃者はルートユーザーとして基盤となるオペレーティングシステム上で任意のコマンドを実行できるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nd-cbid-5YqkOSHu",
+      "date": "2026-04-01",
+      "cvss": 6.5,
+      "kev": false,
+      "epss": 0.00327,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.1)",
+      "id": "CVE-2026-20041",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard and Cisco Nexus Dashboard Insights could allow an unauthenticated, remote attacker to conduct a server-side request forgery (SSRF) attack through an affected device.\r\n\r\nThis vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by persuading an authenticated user of the device management interface to click a crafted link. A successful exploit could allow the attacker to send arbitrary network requests that are sourced from the affected device to an attacker-controlled server. The attacker could then execute arbitrary script code in the context of the affected interface or access sensitive browser-based information.",
+      "headline_ja": "Cisco Nexus Dashboard および Cisco Nexus Dashboard Insights に存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイスを介してサーバーサイドリクエストフォージェリ（SSRF）攻撃を実行できる可能性があります。\n\nこの脆弱性は、特定の HTTP リクエストに対する入力検証が不適切であることに起因しています。 攻撃者は、デバイス管理インターフェースの認証済みユーザーを誘導し、細工されたリンクをクリックさせることで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は、影響を受けるデバイスを発信元とする任意のネットワークリクエストを、攻撃者が制御するサーバーに送信できるようになります。その結果、攻撃者は、影響を受けるインターフェースのコンテキストで任意のスクリプトコードを実行したり、ブラウザ上の機密情報にアクセスしたりすることが可能になります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nd-ssrf-NAen4O7r",
+      "date": "2026-04-01",
+      "cvss": 6.1,
+      "kev": false,
+      "epss": 0.00289,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.9)",
+      "id": "CVE-2026-20174",
+      "headline_en": "A vulnerability in the Metadata update feature of Cisco Nexus Dashboard Insights could allow an authenticated, remote attacker to write arbitrary files to an affected system.\r\n\r\nThis vulnerability is due to insufficient validation of the metadata update file. An attacker could exploit this vulnerability by crafting a metadata update file and manually uploading it to an affected device. A successful exploit could allow the attacker to write arbitrary files to the underlying operating system as the root user. To exploit this vulnerability, the attacker must have valid administrative credentials.\r\nNote: Manual uploading of metadata files is typical for Air-Gap environments but not for Cisco Intersight Cloud connected devices. However, the manual upload option exists for both deployments.",
+      "headline_ja": "Cisco Nexus Dashboard Insights のメタデータ更新機能にある脆弱性により、認証されたリモート攻撃者が対象システムに任意のファイルを書き込むことが可能になる可能性があります。\n\nこの脆弱性は、メタデータ更新ファイルの検証が不十分であることが原因です。攻撃者はメタデータ更新ファイルを作成し、手動で対象デバイスにアップロードすることでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者は root ユーザーとして基盤となるオペレーティングシステムに任意のファイルを書き込むことができます。この脆弱性を利用するには、攻撃者は有効な管理者クレデンシャルを保持している必要があります。\n\n注：メタデータファイルの手動アップロードはエアギャップ環境では一般的ですが、Cisco Intersight Cloud に接続されたデバイスでは一般的ではありません。ただし、手動アップロードオプションは両方の展開形態で利用可能です。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndi-afw-rJuRC5dZ",
+      "date": "2026-04-01",
+      "cvss": 4.9,
+      "kev": false,
+      "epss": 0.00556,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.7)",
+      "id": "CVE-2026-20048",
+      "headline_en": "A vulnerability in the Simple Network Management Protocol (SNMP) subsystem of Cisco Nexus 9000 Series Fabric Switches in ACI mode could allow an authenticated, remote attacker to cause a denial of service (DoS) condition on an affected device.\r\n\r\nThis vulnerability is due to improper processing when parsing SNMP requests. An attacker could exploit this vulnerability by continuously sending SNMP queries to a specific MIB of an affected device. A successful exploit could allow the attacker to cause a kernel panic on the device, resulting in a reload and a DoS condition.\r\nNote: This vulnerability affects SNMP versions 1, 2c, and 3. To exploit this vulnerability through SNMPv1 or SNMPv2c, the attacker must have a valid read-only SNMP community string for the affected system. To exploit this vulnerability through SNMPv3, the attacker must have valid SNMP user credentials for the affected system.",
+      "headline_ja": "ACI モードの Cisco Nexus 9000 シリーズ ファブリックスイッチの Simple Network Management Protocol (SNMP) サブシステムに存在する脆弱性により、認証済みのリモート攻撃者が、影響を受けるデバイス上でサービス拒否 (DoS) 状態を引き起こす可能性があります。\r\n\r\nこの脆弱性は、SNMPリクエストの解析における不適切な処理に起因しています。攻撃者は、影響を受けるデバイスの特定のMIBに対してSNMPクエリを継続的に送信することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者はデバイス上でカーネルパニックを引き起こし、リロードおよびDoS状態を招く可能性があります。\r\n注：この脆弱性は、SNMPバージョン1、2c、および3に影響します。SNMPv1またはSNMPv2cを介してこの脆弱性を悪用するには、攻撃者は影響を受けるシステムに対する有効な読み取り専用SNMPコミュニティ文字列を持っている必要があります。SNMPv3を介してこの脆弱性を悪用するには、攻撃者は影響を受けるシステムに対する有効なSNMPユーザー認証情報を持っている必要があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-dsnmp-cNN39Uh",
+      "date": "2026-02-25",
+      "cvss": 7.7,
+      "kev": false,
+      "epss": 0.00352,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.4)",
+      "id": "CVE-2026-20051",
+      "headline_en": "A vulnerability with the Ethernet VPN (EVPN) Layer 2 ingress packet processing of Cisco Nexus 3600 Platform Switches and Cisco Nexus 9500-R Series Switching Platforms could allow an unauthenticated, adjacent attacker to trigger a Layer 2 traffic loop.\r\n\r\nThis vulnerability is due to a logic error when processing a crafted Layer 2 ingress frame. An attacker could exploit this vulnerability by sending a stream of crafted Ethernet frames through the targeted device. A successful exploit could allow the attacker to cause a Layer 2 Virtual eXtensible LAN (VxLAN) traffic loop, which, in turn, could result in a denial of service (DoS) condition. This Layer 2 loop could oversubscribe the bandwidth on network interfaces, which would result in all data plane traffic being dropped. To exploit this vulnerability, the attacker must be Layer 2-adjacent to the affected device.\r\nNote: To stop active exploitation of this vulnerability, manual intervention is required to both stop the crafted traffic and flap all involved network interfaces. For additional assistance if a Layer 2 loop that is related to this vulnerability is suspected, contact the Cisco Technical Assistance Center (TAC) or the proper support provider. ",
+      "headline_ja": "Cisco Nexus 3600 プラットフォームスイッチおよび Cisco Nexus 9500‑R シリーズスイッチングプラットフォームの Ethernet VPN（EVPN）レイヤ 2 受信パケット処理に関する脆弱性により、認証されていない隣接攻撃者がレイヤ 2 トラフィックループを引き起こす可能性があります。\n\nこの脆弱性は、細工されたレイヤ 2 受信フレームを処理する際の論理エラーが原因です。攻撃者は、標的デバイスに細工されたイーサネットフレームのストリームを送信することでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者はレイヤ 2 バーチャル eXtensible LAN（VxLAN）トラフィックループを発生させることができ、結果としてサービス拒否（DoS）状態になる可能性があります。このレイヤ 2 ループはネットワークインターフェイスの帯域幅を過負荷にし、すべてのデータプレーントラフィックがドロップされます。脆弱性を悪用するには、攻撃者は影響を受けるデバイスにレイヤ 2 で隣接している必要があります。\n\n※この脆弱性のアクティブな悪用を停止するには、細工されたトラフィックを停止し、関係するすべてのネットワークインターフェイスをフラップさせるための手動介入が必要です。脆弱性に関連したレイヤ 2 ループが疑われる場合は、Cisco テクニカルアシスタンスセンター（TAC）または適切なサポートプロバイダーへご連絡ください。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-ether-dos-Kv8YNWZ4",
+      "date": "2026-02-25",
+      "cvss": 7.4,
+      "kev": false,
+      "epss": 0.00177,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.4)",
+      "id": "CVE-2026-20033",
+      "headline_en": "A vulnerability in Cisco Nexus 9000 Series Fabric Switches in ACI mode could allow an unauthenticated, adjacent attacker to cause a denial of service (DoS) condition on an affected device.\r\n\r\nThis vulnerability is due to insufficient validation when processing specific Ethernet frames. An attacker could exploit this vulnerability by sending a crafted Ethernet frame to the management interface of an affected device. A successful exploit could allow the attacker to cause the device to reload unexpectedly, resulting in a DoS condition.\r\nNote: Only the out-of-band (OOB) management interface is affected.",
+      "headline_ja": "Cisco Nexus 9000シリーズ ファブリックスイッチ（ACIモード）に存在する脆弱性により、認証されていない隣接攻撃者が対象デバイスでサービス拒否（DoS）状態を引き起こす可能性があります。\n\nこの脆弱性は、特定の Ethernet フレームを処理する際の検証不足が原因です。攻撃者は、対象デバイスの管理インターフェースに細工された Ethernet フレームを送信することでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、デバイスが予期せずリロードされ、DoS 状態となります。\n\n※ 対象となるのはアウト・オブ・バンド（OOB）管理インターフェースのみです。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-cpdos-qLsv6pFD",
+      "date": "2026-02-25",
+      "cvss": 7.4,
+      "kev": false,
+      "epss": 0.00177,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -254,21 +436,7 @@
       "kev": false,
       "epss": 0.0019,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "source": "Cisco PSIRT (CVSS 7.4)",
-      "id": "CVE-2026-20051",
-      "headline_en": "Cisco Nexus 3600 and 9500-R Series Switching Platforms Layer 2 Loop Denial of Service Vulnerability",
-      "headline_ja": "Cisco Nexus 3600 および 9500-R シリーズ スイッチングプラットフォームにおけるレイヤー 2 ループによるサービス拒否（DoS）の脆弱性",
-      "versions": "(不明)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-ether-dos-Kv8YNWZ4",
-      "date": "2026-02-25",
-      "cvss": 7.4,
-      "kev": false,
-      "epss": 0.00177,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -282,7 +450,7 @@
       "kev": false,
       "epss": 0.00113,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -296,7 +464,21 @@
       "kev": false,
       "epss": 0.00291,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.5)",
+      "id": "CVE-2025-20344",
+      "headline_en": "A vulnerability in the backup restore functionality of Cisco Nexus Dashboard could allow an authenticated, remote attacker to conduct a path traversal attack on an affected device.\r\n\r\nThis vulnerability is due to insufficient validation of the contents of a backup file. An attacker with valid Administrator credentials could exploit this vulnerability by restoring a crafted backup file to an affected device. A successful exploit could allow the attacker to gain root privileges on the underlying shell on the affected device.",
+      "headline_ja": "Cisco Nexus Dashboard のバックアップ復元機能に存在する脆弱性により、認証済みのリモート攻撃者が、影響を受けるデバイスに対してパストラバーサル攻撃を実行できる可能性があります。\r\n\r\nこの脆弱性は、バックアップファイルの内容に対する検証が不十分であることに起因しています。有効な管理者資格情報を持つ攻撃者は、細工されたバックアップファイルを影響を受けるデバイスに復元することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は影響を受けるデバイスの基盤となるシェル上でroot権限を取得できる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nd-ptrs-XU2Fm2Wb",
+      "date": "2025-08-27",
+      "cvss": 6.5,
+      "kev": false,
+      "epss": 0.00692,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -310,7 +492,21 @@
       "kev": false,
       "epss": 0.00155,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.4)",
+      "id": "CVE-2025-20347, CVE-2025-20348",
+      "headline_en": "A vulnerability in the REST API endpoints of Cisco Nexus Dashboard and Cisco Nexus Dashboard Fabric Controller (NDFC) could allow an authenticated, low-privileged, remote attacker to view sensitive information or upload and modify files on an affected device.\r\n\r\nThis vulnerability exists because of missing authorization controls on some REST API endpoints. An attacker could exploit th vulnerability by sending crafted API requests to an affected endpoint. A successful exploit could allow the attacker to perform limited Administrator functions, such as accessing sensitive information regarding HTTP Proxy and NTP configurations, uploading images, and damaging image files on an affected device.",
+      "headline_ja": "Cisco Nexus Dashboard および Cisco Nexus Dashboard Fabric Controller (NDFC) の REST API エンドポイントに存在する脆弱性により、認証済みで権限の低いリモート攻撃者が、影響を受けるデバイス上の機密情報を閲覧したり、ファイルをアップロード・変更したりする可能性がある。\r\n\r\nこの脆弱性は、一部の REST API エンドポイントにおいて認証制御が欠如していることに起因しています。攻撃者は、影響を受けるエンドポイントに細工された API リクエストを送信することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は、HTTP プロキシや NTP の設定に関する機密情報へのアクセス、イメージファイルのアップロード、および影響を受けるデバイス上のイメージファイルへの改ざんなど、限定的な管理者機能を実行できる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nshs-urapi-gJuBVFpu",
+      "date": "2025-08-27",
+      "cvss": 5.4,
+      "kev": false,
+      "epss": 0.00351,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.0)",
@@ -324,7 +520,7 @@
       "kev": false,
       "epss": 0.00422,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -338,7 +534,21 @@
       "kev": false,
       "epss": 0.01837,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.7)",
+      "id": "CVE-2025-20163",
+      "headline_en": "A vulnerability in the SSH implementation of Cisco Nexus Dashboard Fabric Controller (NDFC) could allow an unauthenticated, remote attacker to impersonate Cisco NDFC-managed devices.\r\n\r\nThis vulnerability is due to insufficient SSH host key validation. An attacker could exploit this vulnerability by performing a machine-in-the-middle attack on SSH connections to Cisco NDFC-managed devices, which could allow an attacker to intercept this traffic. A successful exploit could allow the attacker to impersonate a managed device and capture user credentials.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC）のSSH実装における脆弱性により、認証されていないリモート攻撃者がCisco NDFCで管理されているデバイスになりすますことが可能になる可能性があります。\n\nこの脆弱性は、SSHホストキーの検証が不十分であることが原因です。攻撃者は、Cisco NDFCで管理されているデバイスへのSSH接続に対して中間者（Man‑in‑the‑Middle）攻撃を行うことでこの脆弱性を悪用でき、トラフィックを傍受できる可能性があります。攻撃が成功すると、攻撃者は管理対象デバイスになりすまし、ユーザー認証情報を取得できる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-shkv-snQJtjrp",
+      "date": "2025-06-04",
+      "cvss": 8.7,
+      "kev": false,
+      "epss": 0.00439,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -352,7 +562,21 @@
       "kev": false,
       "epss": 0.00248,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.3)",
+      "id": "CVE-2025-20150",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard could allow an unauthenticated, remote attacker to enumerate LDAP user accounts.\r\n\r\nThis vulnerability is due to the improper handling of LDAP authentication requests. An attacker could exploit this vulnerability by sending authentication requests to an affected system. A successful exploit could allow an attacker to determine which usernames are valid LDAP user accounts.",
+      "headline_ja": "Cisco Nexus Dashboard に存在する脆弱性により、認証されていないリモートの攻撃者が LDAP ユーザーアカウントを列挙できる可能性があります。\r\n\r\nこの脆弱性は、LDAP認証リクエストの不適切な処理に起因しています。攻撃者は、影響を受けるシステムに認証リクエストを送信することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者はどのユーザー名が有効なLDAPユーザーアカウントであるかを特定できてしまう可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nd-unenum-2xFFh472",
+      "date": "2025-04-16",
+      "cvss": 5.3,
+      "kev": false,
+      "epss": 0.00542,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -366,7 +590,7 @@
       "kev": false,
       "epss": 0.00319,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -380,7 +604,7 @@
       "kev": false,
       "epss": 0.00466,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.2)",
@@ -394,7 +618,147 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.8)",
+      "id": "CVE-2024-20536",
+      "headline_en": "A vulnerability in a REST API endpoint and web-based management interface of Cisco Nexus Dashboard Fabric Controller (NDFC) could allow an authenticated, remote attacker with read-only privileges to execute arbitrary SQL commands on an affected device.\r\n\r\nThis vulnerability is due to insufficient validation of user-supplied input. An attacker could exploit this vulnerability by sending a crafted request to a specific REST API endpoint or web-based management interface. A successful exploit could allow the attacker to read, modify, or delete arbitrary data on an internal database, which could affect the availability of the device. ",
+      "headline_ja": "REST API エンドポイントおよび Cisco Nexus Dashboard Fabric Controller（NDFC）の Web ベース管理インターフェースの脆弱性により、読み取り専用権限を持つ認証済みのリモート攻撃者が、影響を受けたデバイス上で任意の SQL コマンドを実行できる可能性があります。\n\nこの脆弱性は、ユーザー提供入力の検証が不十分であることが原因です。攻撃者は、特定の REST API エンドポイントまたは Web ベース管理インターフェースに細工したリクエストを送信することでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者は内部データベース上の任意のデータを読み取り、変更、または削除でき、デバイスの可用性に影響を与える可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-sqli-CyPPAxrL",
+      "date": "2024-11-06",
+      "cvss": 8.8,
+      "kev": false,
+      "epss": 0.00767,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.3)",
+      "id": "CVE-2024-20371",
+      "headline_en": "A vulnerability in the access control list (ACL) programming of Cisco Nexus 3550-F Switches could allow an unauthenticated, remote attacker to send traffic that should be blocked to the management interface of an affected device. \r\n\r\nThis vulnerability exists because ACL deny rules are not properly enforced at the time of device reboot. An attacker could exploit this vulnerability by attempting to send traffic to the management interface of an affected device. A successful exploit could allow the attacker to send traffic to the management interface of the affected device.",
+      "headline_ja": "Cisco Nexus 3550-F スイッチのアクセス制御リスト（ACL）のプログラミングに存在する脆弱性により、認証されていないリモートの攻撃者が、本来ブロックされるべきトラフィックを、影響を受けるデバイスの管理インターフェースに送信できる可能性があります。 \r\n\r\nこの脆弱性は、デバイスの再起動時にACLの拒否ルールが適切に適用されないことに起因しています。攻撃者は、影響を受けるデバイスの管理インターフェースにトラフィックを送信しようと試みることで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は影響を受けるデバイスの管理インターフェースにトラフィックを送信できるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-3550-acl-bypass-mhskZc2q",
+      "date": "2024-11-06",
+      "cvss": 5.3,
+      "kev": false,
+      "epss": 0.00458,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 9.9)",
+      "id": "CVE-2024-20432",
+      "headline_en": "A vulnerability in the REST API and web UI of Cisco Nexus Dashboard Fabric Controller (NDFC) could allow an authenticated, low-privileged, remote attacker to perform a command injection attack against an affected device.\r\n \r\nThis vulnerability is due to improper user authorization and insufficient validation of command arguments. An attacker could exploit this vulnerability by submitting crafted commands to an affected REST API endpoint or through the web UI. A successful exploit could allow the attacker to execute arbitrary commands on the CLI of a Cisco NDFC-managed device with network-admin privileges.\r\n \r\nNote: This vulnerability does not affect Cisco NDFC when it is configured for storage area network (SAN) controller deployment.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC）のREST APIおよびWeb UIに存在する脆弱性により、認証済みで権限の低いリモート攻撃者が、影響を受けるデバイスに対してコマンドインジェクション攻撃を実行できる可能性があります。\r\n \r\nこの脆弱性は、不適切なユーザー認証およびコマンド引数の検証不足に起因しています。攻撃者は、細工されたコマンドを影響を受けるREST APIエンドポイントに送信するか、Web UIを介してこの脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者はネットワーク管理者権限でCisco NDFCが管理するデバイスのCLI上で任意のコマンドを実行できるようになる可能性があります。\r\n \r\n注：この脆弱性は、ストレージ・エリア・ネットワーク（SAN）コントローラとして展開されるように構成されている Cisco NDFC には影響しません。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-cmdinj-UvYZrKfr",
+      "date": "2024-10-02",
+      "cvss": 9.9,
+      "kev": false,
+      "epss": 0.01133,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.8)",
+      "id": "CVE-2024-20449",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard Fabric Controller (NDFC) could allow an authenticated, remote attacker with low privileges to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper path validation. An attacker could exploit this vulnerability by using the Secure Copy Protocol (SCP) to upload malicious code to an affected device using path traversal techniques. A successful exploit could allow the attacker to execute arbitrary code in a specific container with the privileges of root.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC）の脆弱性により、認証済みで権限の低いリモート攻撃者が、影響を受けるデバイス上で任意のコードを実行できる可能性があります。\r\n\r\nこの脆弱性は、パス検証の不備に起因しています。攻撃者は、Secure Copy Protocol（SCP）を利用し、パストラバーサル手法を用いて悪意のあるコードを影響を受けるデバイスにアップロードすることで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は特定のコンテナ内で root の権限を持って任意のコードを実行できる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-ptrce-BUSHLbp",
+      "date": "2024-10-02",
+      "cvss": 8.8,
+      "kev": false,
+      "epss": 0.00938,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.3)",
+      "id": "CVE-2024-20491",
+      "headline_en": "A vulnerability in a logging function of Cisco Nexus Dashboard Insights could allow an attacker with access to a tech support file to view sensitive information.\r\n\r\nThis vulnerability exists because remote controller credentials are recorded in an internal log that is stored in the tech support file. An attacker could exploit this vulnerability by accessing a tech support file that is generated from an affected system. A successful exploit could allow the attacker to view remote controller admin credentials in clear text.\r\nNote: Best practice is to store debug logs and tech support files safely and to share them only with trusted parties because they may contain sensitive information.",
+      "headline_ja": "Cisco Nexus Dashboard Insights のロギング機能に存在する脆弱性により、テクニカルサポートファイルにアクセスできる攻撃者が機密情報を閲覧できる可能性があります。\n\nこの脆弱性は、リモートコントローラーの認証情報が、テクニカルサポートファイルに保存されている内部ログに記録されていることに起因します。攻撃者は、影響を受けるシステムから生成されたテクニカルサポートファイルにアクセスすることで、この脆弱性を悪用する可能性があります。 この脆弱性が悪用されると、攻撃者はリモートコントローラーの管理者認証情報を平文で閲覧できるようになる可能性があります。\n注：デバッグログやテクニカルサポートファイルには機密情報が含まれている可能性があるため、これらを安全に保管し、信頼できる相手とのみ共有することがベストプラクティスです。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndhs-idv-Bk8VqEDc",
+      "date": "2024-10-02",
+      "cvss": 6.3,
+      "kev": false,
+      "epss": 0.00286,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.3)",
+      "id": "CVE-2024-20490",
+      "headline_en": "A vulnerability in a logging function of Cisco Nexus Dashboard Fabric Controller (NDFC) and Cisco Nexus Dashboard Orchestrator (NDO) could allow an attacker with access to a tech support file to view sensitive information.\r\n\r\nThis vulnerability exists because HTTP proxy credentials could be recorded in an internal log that is stored in the tech support file. An attacker could exploit this vulnerability by accessing a tech support file that is generated from an affected system. A successful exploit could allow the attacker to view HTTP proxy server admin credentials in clear text that are configured on Nexus Dashboard to reach an external network.\r\nNote: Best practice is to store debug logs and tech support files safely and to share them only with trusted parties because they may contain sensitive information.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC）および Cisco Nexus Dashboard Orchestrator（NDO）のロギング機能にある脆弱性により、テクニカルサポートファイルへのアクセス権を持つ攻撃者が機密情報を閲覧できる可能性があります。\n\nこの脆弱性は、HTTP プロキシの認証情報が内部ログに記録され、そのログがテクニカルサポートファイルに保存されることが原因です。攻撃者は、影響を受けたシステムから生成されたテクニカルサポートファイルにアクセスすることでこの脆弱性を悪用できます。攻撃が成功すると、攻撃者は Nexus Dashboard で外部ネットワークに接続するために設定された HTTP プロキシサーバーの管理者資格情報を平文で確認できるようになります。\n\n※ベストプラクティスとして、デバッグログやテクニカルサポートファイルは機密情報を含む可能性があるため、安全に保管し、信頼できる相手にのみ共有してください。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndhs-idv-Bk8VqEDc",
+      "date": "2024-10-02",
+      "cvss": 6.3,
+      "kev": false,
+      "epss": 0.00286,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.3)",
+      "id": "CVE-2024-20448",
+      "headline_en": "A vulnerability in the Cisco Nexus Dashboard Fabric Controller (NDFC) software, formerly Cisco Data Center Network Manager (DCNM), could allow an attacker with access to a backup file to view sensitive information.\r\n\r\nThis vulnerability is due to the improper storage of sensitive information within config only and full backup files. An attacker could exploit this vulnerability by parsing the contents of a backup file that is generated from an affected device. A successful exploit could allow the attacker to access sensitive information, including NDFC-connected device credentials, the NDFC site manager private key, and the scheduled backup file encryption key.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC）ソフトウェア（旧称：Cisco Data Center Network Manager（DCNM））に存在する脆弱性により、バックアップファイルにアクセスできる攻撃者が機密情報を閲覧できる可能性があります。\n\nこの脆弱性は、設定専用バックアップファイルおよび完全バックアップファイル内での機密情報の不適切な保存に起因しています。 攻撃者は、影響を受けるデバイスから生成されたバックアップファイルの内容を解析することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は、NDFCに接続されたデバイスの認証情報、NDFCサイトマネージャーの秘密鍵、およびスケジュールされたバックアップファイルの暗号化キーなどの機密情報にアクセスできるようになる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-cidv-XvyX2wLj",
+      "date": "2024-10-02",
+      "cvss": 6.3,
+      "kev": false,
+      "epss": 0.0012,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.9)",
+      "id": "CVE-2024-20385",
+      "headline_en": "A vulnerability in the SSL/TLS implementation of Cisco Nexus Dashboard Orchestrator (NDO) could allow an unauthenticated, remote attacker to intercept sensitive information from an affected device. \r\n\r\nThis vulnerability exists because the Cisco NDO Validate Peer Certificate site management feature validates the certificates for Cisco Application Policy Infrastructure Controller (APIC), Cisco Cloud Network Controller (CNC), and Cisco Nexus Dashboard only when a new site is added or an existing one is reregistered. An attacker could exploit this vulnerability by using machine-in-the-middle techniques to intercept the traffic between the affected device and Cisco NDO and then using a crafted certificate to impersonate the affected device. A successful exploit could allow the attacker to learn sensitive information during communications between these devices.",
+      "headline_ja": "Cisco Nexus Dashboard Orchestrator (NDO) の SSL/TLS 実装に存在する脆弱性により、認証されていない遠隔攻撃者が影響を受けたデバイスから機密情報を傍受できる可能性があります。\n\nこの脆弱性は、Cisco NDO の「Validate Peer Certificate」サイト管理機能が、Cisco Application Policy Infrastructure Controller（APIC）、Cisco Cloud Network Controller（CNC）、および Cisco Nexus Dashboard の証明書を、新しいサイトが追加されたときまたは既存のサイトが再登録されたときにのみ検証するために存在します。攻撃者は、機械的な中間者（Man‑in‑the‑Middle）手法を用いて影響デバイスと Cisco NDO 間のトラフィックを傍受し、さらに細工した証明書で対象デバイスになりすますことでこの脆弱性を悪用できる可能性があります。成功した攻撃により、攻撃者はこれらのデバイス間の通信中に機密情報を取得できる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndo-tlsvld-FdUF3cpw",
+      "date": "2024-10-02",
+      "cvss": 5.9,
+      "kev": false,
+      "epss": 0.003,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.5)",
+      "id": "CVE-2024-20444",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard Fabric Controller (NDFC), formerly Cisco Data Center Network Manager (DCNM), could allow an authenticated, remote attacker with network-admin privileges to perform a command injection attack against an affected device.\r\n \r\nThis vulnerability is due to insufficient validation of command arguments. An attacker could exploit this vulnerability by submitting crafted command arguments to a specific REST API endpoint. A successful exploit could allow the attacker to overwrite sensitive files or crash a specific container, which would restart on its own, causing a low-impact denial of service (DoS) condition.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC、旧称 Cisco Data Center Network Manager（DCNM））の脆弱性により、ネットワーク管理者権限を持つ認証済みリモート攻撃者が、対象デバイスに対してコマンドインジェクション攻撃を実行できる可能性があります。\n\nこの脆弱性は、コマンド引数の検証が不十分であることが原因です。攻撃者は、特定の REST API エンドポイントに細工したコマンド引数を送信することでこの脆弱性を悪用できます。攻撃が成功すると、攻撃者は機密ファイルを書き換えたり、特定のコンテナをクラッシュさせたりでき、コンテナは自動的に再起動するため、低影響のサービス拒否（DoS）状態が発生します。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-raci-T46k3jnN",
+      "date": "2024-10-02",
+      "cvss": 5.5,
+      "kev": false,
+      "epss": 0.00755,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.4)",
+      "id": "CVE-2024-20442",
+      "headline_en": "A vulnerability in the REST API endpoints of Cisco Nexus Dashboard could allow an authenticated, low-privileged, remote attacker to perform limited Administrator actions on an affected device.\r\n\r\nThis vulnerability is due to insufficient authorization controls on some REST API endpoints. An attacker could exploit this vulnerability by sending crafted API requests to an affected endpoint. A successful exploit could allow the attacker to perform limited Administrator functions such as viewing portions of the web UI, generating config only or full backup files, and deleting tech support files. This vulnerability only affects a subset of REST API endpoints and does not affect the web-based management interface.",
+      "headline_ja": "Cisco Nexus Dashboard の REST API エンドポイントに存在する脆弱性により、認証済みで権限の低いリモート攻撃者が、影響を受けるデバイス上で限定的な管理者操作を実行できる可能性があります。\n\nこの脆弱性は、一部の REST API エンドポイントにおける権限制御が不十分であることに起因しています。攻撃者は、影響を受けるエンドポイントに細工された API リクエストを送信することで、この脆弱性を悪用する可能性があります。 攻撃が成功した場合、攻撃者は、Web UI の一部の表示、設定のみのバックアップファイルまたは完全なバックアップファイルの生成、テクニカルサポート用ファイルの削除など、限定的な管理者機能を実行できるようになります。この脆弱性は、REST API エンドポイントの一部にのみ影響し、Web ベースの管理インターフェースには影響しません。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndhs-uaapi-Jh4V6zpN",
+      "date": "2024-10-02",
+      "cvss": 5.4,
+      "kev": false,
+      "epss": 0.00362,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -408,7 +772,7 @@
       "kev": false,
       "epss": 0.00799,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -422,7 +786,7 @@
       "kev": false,
       "epss": 0.00149,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -436,7 +800,7 @@
       "kev": false,
       "epss": 0.0016,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -450,7 +814,7 @@
       "kev": false,
       "epss": 0.00194,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -464,7 +828,7 @@
       "kev": false,
       "epss": 0.0047,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -478,7 +842,77 @@
       "kev": true,
       "epss": 0.04306,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.5)",
+      "id": "CVE-2024-20348",
+      "headline_en": "A vulnerability in the Out-of-Band (OOB) Plug and Play (PnP) feature of Cisco Nexus Dashboard Fabric Controller (NDFC) could allow an unauthenticated, remote attacker to read arbitrary files.\r\n\r This vulnerability is due to an unauthenticated provisioning web server. An attacker could exploit this vulnerability through direct web requests to the provisioning server. A successful exploit could allow the attacker to read sensitive files in the PnP container that could facilitate further attacks on the PnP infrastructure.",
+      "headline_ja": "Cisco Nexus Dashboard Fabric Controller（NDFC）のOut-of-Band（OOB）Plug and Play（PnP）機能にある脆弱性により、認証されていないリモート攻撃者が任意のファイルを読み取れる可能性があります。\n\nこの脆弱性は、認証されていないプロビジョニングWebサーバーが原因です。攻撃者はプロビジョニングサーバーへの直接的なWebリクエストを通じてこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者はPnPコンテナ内の機密ファイルを読み取ることができ、PnPインフラストラクチャに対するさらなる攻撃を容易にする可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfc-dir-trav-SSn3AYDw",
+      "date": "2024-04-03",
+      "cvss": 7.5,
+      "kev": false,
+      "epss": 0.00803,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.5)",
+      "id": "CVE-2024-20281",
+      "headline_en": "A vulnerability in the web-based management interface of Cisco Nexus Dashboard and Cisco Nexus Dashboard hosted services could allow an unauthenticated, remote attacker to conduct a cross-site request forgery (CSRF) attack on an affected system.\r\n\r This vulnerability is due to insufficient CSRF protections for the web-based management interface on an affected system. An attacker could exploit this vulnerability by persuading a user to click a malicious link. A successful exploit could allow the attacker to perform arbitrary actions with the privilege level of the affected user. If the affected user has administrative privileges, these actions could include modifying the system configuration and creating new privileged accounts.\r\n\r Note: There are internal security mechanisms in place that limit the scope of this exploit, reducing the Security Impact Rating of this vulnerability.",
+      "headline_ja": "Cisco Nexus Dashboard および Cisco Nexus Dashboard ホスト型サービスの Web ベース管理インターフェースに存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるシステムに対してクロスサイトリクエストフォージェリ（CSRF）攻撃を実行できる可能性があります。\n\nこの脆弱性は、影響を受けるシステムの Web ベース管理インターフェースにおける CSRF 対策が不十分であることに起因しています。 攻撃者は、ユーザーに悪意のあるリンクをクリックさせることで、この脆弱性を悪用する可能性があります。 攻撃が成功した場合、攻撃者は影響を受けるユーザーの権限レベルで任意の操作を実行できるようになります。影響を受けるユーザーが管理者権限を持っている場合、これらの操作にはシステム構成の変更や、新しい特権アカウントの作成などが含まれる可能性があります。\n\n注：この攻撃の範囲を制限する内部的なセキュリティメカニズムが実装されているため、この脆弱性のセキュリティ影響評価は低くなっています。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndfccsrf-TEmZEfJ9",
+      "date": "2024-04-03",
+      "cvss": 7.5,
+      "kev": false,
+      "epss": 0.0026,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.0)",
+      "id": "CVE-2024-20282",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard could allow an authenticated, local attacker with valid rescue-user credentials to elevate privileges to root on an affected device.\r\n\r This vulnerability is due to insufficient protections for a sensitive access token. An attacker could exploit this vulnerability by using this token to access resources within the device infrastructure. A successful exploit could allow an attacker to gain root access to the filesystem or hosted containers on an affected device.",
+      "headline_ja": "Cisco Nexus Dashboard の脆弱性により、認証済みのローカル攻撃者が有効な rescue-user 資格情報を使用して、影響を受けたデバイスで特権を root に昇格させることが可能になる場合があります。\n\nこの脆弱性は、機密性の高いアクセストークンに対する保護が不十分であることが原因です。攻撃者はこのトークンを使用してデバイスインフラストラクチャ内のリソースにアクセスすることで、脆弱性を悪用できる可能性があります。成功した攻撃により、攻撃者は影響を受けたデバイス上のファイルシステムやホストされたコンテナへの root アクセスを取得できる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndru-pesc-kZ2PQLZH",
+      "date": "2024-04-03",
+      "cvss": 6.0,
+      "kev": false,
+      "epss": 0.00168,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.4)",
+      "id": "CVE-2024-20302",
+      "headline_en": "A vulnerability in the tenant security implementation of Cisco Nexus Dashboard Orchestrator (NDO) could allow an authenticated, remote attacker to modify or delete tenant templates on an affected system. \r\n \r\nThis vulnerability is due to improper access controls within tenant security. An attacker who is using a valid user account with write privileges and either a Site Manager or Tenant Manager role could exploit this vulnerability. A successful exploit could allow the attacker to modify or delete tenant templates under non-associated tenants, which could disrupt network traffic.",
+      "headline_ja": "Cisco Nexus Dashboard Orchestrator（NDO）のテナントセキュリティ実装に存在する脆弱性により、認証済みのリモート攻撃者が、影響を受けるシステム上のテナントテンプレートを変更または削除できる可能性があります。 \r\n \r\nこの脆弱性は、テナントセキュリティ内の不適切なアクセス制御に起因しています。書き込み権限を持つ有効なユーザーアカウントを使用し、かつ「サイトマネージャー」または「テナントマネージャー」の役割を持つ攻撃者が、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は関連付けられていないテナントのテナントテンプレートを変更または削除することが可能となり、ネットワークトラフィックに支障をきたす恐れがあります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndo-upav-YRqsCcSP",
+      "date": "2024-04-03",
+      "cvss": 5.4,
+      "kev": false,
+      "epss": 0.00383,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.3)",
+      "id": "CVE-2024-20283",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard could allow an authenticated, remote attacker to learn cluster deployment information on an affected device.\r\n\r This vulnerability is due to improper access controls on a specific API endpoint. An attacker could exploit this vulnerability by sending queries to the API endpoint. A successful exploit could allow an attacker to access metrics and information about devices in the Nexus Dashboard cluster.",
+      "headline_ja": "Cisco Nexus Dashboard に存在する脆弱性により、認証済みのリモート攻撃者が、影響を受けるデバイス上のクラスタの展開情報を取得できる可能性があります。\n\nこの脆弱性は、特定の API エンドポイントにおける不適切なアクセス制御に起因しています。攻撃者は、この API エンドポイントにクエリを送信することで、この脆弱性を悪用する可能性があります。 この脆弱性が悪用されると、攻撃者は Nexus Dashboard クラスタ内のデバイスに関するメトリクスや情報にアクセスできるようになる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndidv-LmXdvAf2",
+      "date": "2024-04-03",
+      "cvss": 4.3,
+      "kev": false,
+      "epss": 0.00407,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -492,7 +926,7 @@
       "kev": false,
       "epss": 0.00709,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -506,7 +940,7 @@
       "kev": false,
       "epss": 0.00926,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.6)",
@@ -520,7 +954,7 @@
       "kev": false,
       "epss": 0.00318,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -534,7 +968,7 @@
       "kev": false,
       "epss": 0.0089,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.5)",
@@ -548,7 +982,7 @@
       "kev": true,
       "epss": 0.99999,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -562,7 +996,7 @@
       "kev": false,
       "epss": 0.00326,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -576,7 +1010,7 @@
       "kev": false,
       "epss": 0.00237,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -590,7 +1024,77 @@
       "kev": false,
       "epss": 0.00579,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.4)",
+      "id": "CVE-2023-20185",
+      "headline_en": "A vulnerability in the Cisco ACI Multi-Site CloudSec encryption feature of Cisco Nexus 9000 Series Fabric Switches in ACI mode could allow an unauthenticated, remote attacker to read or modify intersite encrypted traffic.\r\n\r This vulnerability is due to an issue with the implementation of the ciphers that are used by the CloudSec encryption feature on affected switches. An attacker with an on-path position between the ACI sites could exploit this vulnerability by intercepting intersite encrypted traffic and using cryptanalytic techniques to break the encryption. A successful exploit could allow the attacker to read or modify the traffic that is transmitted between the sites.\r\n\r Cisco has not released and will not release software updates that address this vulnerability.",
+      "headline_ja": "Cisco Nexus 9000 シリーズファブリックスイッチ（ACI モード）の Cisco ACI マルチサイト CloudSec 暗号化機能にある脆弱性により、認証されていないリモート攻撃者がサイト間の暗号化トラフィックを読み取ったり改ざんしたりできる可能性があります。\n\nこの脆弱性は、影響を受けるスイッチ上の CloudSec 暗号化機能で使用される暗号の実装に問題があることが原因です。ACI サイト間の経路上にいる攻撃者は、サイト間の暗号化トラフィックを傍受し、暗号解析技術を用いて暗号を破ることでこの脆弱性を悪用できます。攻撃が成功すると、攻撃者はサイト間で送信されるトラフィックを読み取ったり改ざんしたりできるようになります。\n\nCisco はこの脆弱性に対処するソフトウェアアップデートをリリースしておらず、今後もリリースする予定はありません。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-aci-cloudsec-enc-Vs5Wn2sX",
+      "date": "2023-07-12",
+      "cvss": 7.4,
+      "kev": false,
+      "epss": 0.00343,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.5)",
+      "id": "CVE-2023-20014",
+      "headline_en": "A vulnerability in the DNS functionality of Cisco Nexus Dashboard Software could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition.\r\n\r This vulnerability is due to the improper processing of DNS requests. An attacker could exploit this vulnerability by sending a continuous stream of DNS requests to an affected device. A successful exploit could allow the attacker to cause the coredns service to stop working or cause the device to reload, resulting in a DoS condition.",
+      "headline_ja": "Cisco Nexus Dashboard Software の DNS 機能に存在する脆弱性により、認証されていないリモートの攻撃者がサービス拒否（DoS）状態を引き起こす可能性があります。\n\nこの脆弱性は、DNS リクエストの不適切な処理に起因しています。 攻撃者は、影響を受けるデバイスに対して DNS リクエストを連続して送信することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は coredns サービスの動作を停止させたり、デバイスの再起動を引き起こしたりすることができ、その結果、DoS 状態が発生する可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndb-dnsdos-bYscZOsu",
+      "date": "2023-03-01",
+      "cvss": 7.5,
+      "kev": false,
+      "epss": 0.00979,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.1)",
+      "id": "CVE-2023-20053",
+      "headline_en": "A vulnerability in the web-based management interface of Cisco Nexus Dashboard could allow an unauthenticated, remote attacker to conduct a cross-site scripting (XSS) attack against a user of the web-based management interface of an affected device.\r\n\r This vulnerability is due to insufficient user input validation. An attacker could exploit this vulnerability by persuading a user of the interface to click a crafted link. A successful exploit could allow the attacker to execute arbitrary script code in the context of the affected interface or access sensitive, browser-based information.",
+      "headline_ja": "Cisco Nexus Dashboard の Web ベース管理インターフェースに存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイスの Web ベース管理インターフェースのユーザーに対してクロスサイトスクリプティング（XSS）攻撃を実行できる可能性があります。\n\nこの脆弱性は、ユーザー入力の検証が不十分であることに起因しています。 攻撃者は、インターフェースのユーザーを誘導して、細工されたリンクをクリックさせることで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は影響を受けるインターフェースのコンテキスト内で任意のスクリプトコードを実行したり、ブラウザ上の機密情報にアクセスしたりすることが可能になります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nexus-dashboard-xss-xc5BcgsQ",
+      "date": "2023-03-01",
+      "cvss": 6.1,
+      "kev": false,
+      "epss": 0.00533,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.4)",
+      "id": "CVE-2023-20089",
+      "headline_en": "A vulnerability in the Link Layer Discovery Protocol (LLDP) feature for Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) Mode could allow an unauthenticated, adjacent attacker to cause a memory leak, which could result in an unexpected reload of the device. This vulnerability is due to incorrect error checking when parsing ingress LLDP packets. An attacker could exploit this vulnerability by sending a steady stream of crafted LLDP packets to an affected device. A successful exploit could allow the attacker to cause a memory leak, which could result in a denial of service (DoS) condition when the device unexpectedly reloads. Note: This vulnerability cannot be exploited by transit traffic through the device. The crafted LLDP packet must be targeted to a directly connected interface, and the attacker must be in the same broadcast domain as the affected device (Layer 2 adjacent). In addition, the attack surface for this vulnerability can be reduced by disabling LLDP on interfaces where it is not required.",
+      "headline_ja": "Link Layer Discovery Protocol（LLDP）機能に関する脆弱性が、Cisco Nexus 9000シリーズファブリックスイッチのアプリケーションセントリックインフラストラクチャ（ACI）モードで発見されました。この脆弱性により、認証されていない隣接攻撃者がメモリリークを引き起こし、デバイスが予期せずリロードされる可能性があります。脆弱性の原因は、受信LLDPパケットを解析する際のエラーチェックが不適切であることです。攻撃者は、細工されたLLDPパケットを継続的に送信することでこの脆弱性を悪用でき、メモリリークを発生させ、デバイスが予期せずリロードされることでサービス拒否（DoS）状態を引き起こす可能性があります。\n\n※この脆弱性は、デバイスを通過するトラフィック（トランジットトラフィック）では悪用できません。細工されたLLDPパケットは直接接続されたインターフェースに向けて送信される必要があり、攻撃者は対象デバイスと同じブロードキャストドメイン（レイヤー2隣接）に存在しなければなりません。さらに、必要のないインターフェースでLLDPを無効化することで、攻撃対象領域を縮小できます。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-aci-lldp-dos-ySCNZOpX",
+      "date": "2023-02-23",
+      "cvss": 7.4,
+      "kev": false,
+      "epss": 0.00304,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.3)",
+      "id": "CVE-2023-20012",
+      "headline_en": "A vulnerability in the CLI console login authentication of Cisco Nexus 9300-FX3 Series Fabric Extender (FEX) when used in UCS Fabric Interconnect deployments could allow an unauthenticated attacker with physical access to bypass authentication. This vulnerability is due to the improper implementation of the password validation function. An attacker could exploit this vulnerability by logging in to the console port on an affected device. A successful exploit could allow the attacker to bypass authentication and execute a limited set of commands local to the FEX, which could cause a device reboot and denial of service (DoS) condition.",
+      "headline_ja": "UCS Fabric Interconnect 環境において Cisco Nexus 9300-FX3 シリーズ Fabric Extender (FEX) を使用する場合、CLI コンソールのログイン認証に存在する脆弱性により、物理的なアクセス権を持つ認証されていない攻撃者が認証をバイパスできる可能性があります。この脆弱性は、パスワード検証機能の不適切な実装に起因しています。 攻撃者は、影響を受けるデバイスのコンソールポートにログインすることで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は認証をバイパスし、FEX上で限定的なコマンドを実行できるようになり、その結果、デバイスの再起動やサービス拒否（DoS）状態を引き起こす可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-elyfex-dos-gfvcByx",
+      "date": "2023-02-23",
+      "cvss": 5.3,
+      "kev": false,
+      "epss": 0.00303,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -604,7 +1108,7 @@
       "kev": false,
       "epss": 0.00258,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "Cisco PSIRT (CVSS 4.7)",
@@ -618,7 +1122,7 @@
       "kev": false,
       "epss": 0.00813,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -632,7 +1136,7 @@
       "kev": false,
       "epss": 0.00396,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -646,7 +1150,63 @@
       "kev": false,
       "epss": 0.01157,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.0)",
+      "id": "CVE-2022-20906, CVE-2022-20907, CVE-2022-20908, CVE-2022-20909",
+      "headline_en": "Multiple vulnerabilities in Cisco Nexus Dashboard could allow an authenticated, local attacker to elevate privileges on an affected device. These vulnerabilities are due to insufficient input validation during CLI command execution on an affected device. An attacker could exploit these vulnerabilities by authenticating as the rescue-user and executing vulnerable CLI commands using a malicious payload. A successful exploit could allow the attacker to elevate privileges to root on an affected device.",
+      "headline_ja": "Cisco Nexus Dashboard に複数の脆弱性が存在し、認証済みのローカル攻撃者が、影響を受けるデバイス上で権限を昇格させる可能性がある。これらの脆弱性は、影響を受けるデバイス上で CLI コマンドが実行される際の入力検証が不十分であることに起因する。攻撃者は、「rescue-user」として認証し、悪意のあるペイロードを使用して脆弱性のある CLI コマンドを実行することで、これらの脆弱性を悪用する可能性がある。 攻撃が成功した場合、攻撃者は影響を受けるデバイス上で権限をrootまで昇格させることが可能になります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndb-mprvesc-EMhDgXe5",
+      "date": "2022-07-22",
+      "cvss": 6.0,
+      "kev": false,
+      "epss": 0.0023,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.9)",
+      "id": "CVE-2022-20913",
+      "headline_en": "A vulnerability in Cisco Nexus Dashboard could allow an authenticated, remote attacker to write arbitrary files on an affected device. This vulnerability is due to insufficient input validation in the web-based management interface of Cisco Nexus Dashboard. An attacker with Administrator credentials could exploit this vulnerability by uploading a crafted file. A successful exploit could allow the attacker to overwrite arbitrary files on an affected device.",
+      "headline_ja": "Cisco Nexus Dashboard の脆弱性により、認証されたリモート攻撃者が対象デバイス上に任意のファイルを書き込むことが可能になる場合があります。この脆弱性は、Cisco Nexus Dashboard のウェブベース管理インターフェースにおける入力検証の不備が原因です。管理者権限のクレデンシャルを持つ攻撃者は、細工されたファイルをアップロードすることでこの脆弱性を悪用できます。攻撃が成功すると、攻撃者は対象デバイス上の任意のファイルを上書きすることができるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndb-afw-2MT9tb99",
+      "date": "2022-07-22",
+      "cvss": 4.9,
+      "kev": false,
+      "epss": 0.01141,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 9.8)",
+      "id": "CVE-2022-20857, CVE-2022-20858, CVE-2022-20861",
+      "headline_en": "Multiple vulnerabilities in Cisco Nexus Dashboard could allow an unauthenticated, remote attacker to execute arbitrary commands, read or upload container image files, or perform a cross-site request forgery attack. For more information about these vulnerabilities, see the Details section of this advisory.",
+      "headline_ja": "Cisco Nexus Dashboard に複数の脆弱性が存在し、認証されていないリモートの攻撃者が、任意のコマンドを実行したり、コンテナイメージファイルを読み取ったりアップロードしたり、クロスサイトリクエストフォージェリ攻撃を実行したりする可能性があります。これらの脆弱性に関する詳細については、本アドバイザリの「詳細」セクションを参照してください。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndb-mhcvuln-vpsBPJ9y",
+      "date": "2022-07-21",
+      "cvss": 9.8,
+      "kev": false,
+      "epss": 0.01668,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.4)",
+      "id": "CVE-2022-20860",
+      "headline_en": "A vulnerability in the SSL/TLS implementation of Cisco Nexus Dashboard could allow an unauthenticated, remote attacker to alter communications with associated controllers or view sensitive information. This vulnerability exists because SSL server certificates are not validated when Cisco Nexus Dashboard is establishing a connection to Cisco Application Policy Infrastructure Controller (APIC), Cisco Cloud APIC, or Cisco Nexus Dashboard Fabric Controller, formerly Data Center Network Manager (DCNM) controllers. An attacker could exploit this vulnerability by using man-in-the-middle techniques to intercept the traffic between the affected device and the controllers, and then using a crafted certificate to impersonate the controllers. A successful exploit could allow the attacker to alter communications between devices or view sensitive information, including Administrator credentials for these controllers.",
+      "headline_ja": "Cisco Nexus Dashboard の SSL/TLS 実装に存在する脆弱性により、認証されていない遠隔攻撃者が関連コントローラとの通信を改ざんしたり、機密情報を閲覧したりできる可能性があります。この脆弱性は、Cisco Nexus Dashboard が Cisco Application Policy Infrastructure Controller（APIC）、Cisco Cloud APIC、または旧称 Data Center Network Manager（DCNM）コントローラである Cisco Nexus Dashboard Fabric Controller への接続を確立する際に、SSL サーバー証明書の検証が行われないために発生します。攻撃者は、対象デバイスとコントローラ間のトラフィックを中間者攻撃で傍受し、細工された証明書を用いてコントローラになりすますことでこの脆弱性を悪用できます。攻撃が成功すると、攻撃者はデバイス間の通信を改ざんしたり、これらのコントローラの管理者資格情報を含む機密情報を閲覧したりすることが可能になります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nd-tlsvld-TbAQLp3N",
+      "date": "2022-07-21",
+      "cvss": 7.4,
+      "kev": false,
+      "epss": 0.00567,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -660,7 +1220,7 @@
       "kev": false,
       "epss": 0.1455,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -674,7 +1234,7 @@
       "kev": false,
       "epss": 0.12079,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -688,7 +1248,7 @@
       "kev": false,
       "epss": 0.11859,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -702,7 +1262,7 @@
       "kev": false,
       "epss": 0.0326,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -716,7 +1276,21 @@
       "kev": false,
       "epss": 0.00389,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.3)",
+      "id": "CVE-2021-34765",
+      "headline_en": "A vulnerability in the web UI for Cisco Nexus Insights could allow an authenticated, remote attacker to view and download files related to the web application. The attacker requires valid device credentials. This vulnerability exists because proper role-based access control (RBAC) filters are not applied to file download actions. An attacker could exploit this vulnerability by logging in to the application and then navigating to the directory listing and download functions. A successful exploit could allow the attacker to download sensitive files that should be restricted, which could result in disclosure of sensitive information.",
+      "headline_ja": "Cisco Nexus Insights の Web UI に存在する脆弱性により、認証されたリモート攻撃者が Web アプリケーションに関連するファイルを閲覧およびダウンロードできる可能性があります。攻撃者は有効なデバイス認証情報が必要です。この脆弱性は、ファイルダウンロード操作に対して適切なロールベースアクセス制御（RBAC）フィルタが適用されていないことが原因で発生します。攻撃者はアプリケーションにログインし、ディレクトリ一覧やダウンロード機能へ移動することでこの脆弱性を悪用できます。攻撃が成功すると、本来制限すべき機密ファイルをダウンロードでき、機密情報が漏洩する恐れがあります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-insight-infodis-2By2ZpBB",
+      "date": "2021-09-02",
+      "cvss": 4.3,
+      "kev": false,
+      "epss": 0.00873,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -730,7 +1304,7 @@
       "kev": false,
       "epss": 0.01316,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -744,21 +1318,63 @@
       "kev": false,
       "epss": 0.01628,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
-      "source": "Cisco PSIRT (CVSS 5.8)",
+      "source": "NVD (CVSS 8.6)",
+      "id": "CVE-2021-1586",
+      "headline_en": "A vulnerability in the Multi-Pod or Multi-Site network configurations for Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an unauthenticated, remote attacker to unexpectedly restart the device, resulting in a denial of service (DoS) condition. This vulnerability exists because TCP traffic sent to a specific port on an affected device is not properly sanitized. An attacker could exploit this vulnerability by sending crafted TCP data to a specific port that is listening on a public-facing IP address for the Multi-Pod or Multi-Site configuration. A successful exploit could allow the attacker to cause the device to restart unexpectedly, resulting in a DoS condition.",
+      "headline_ja": "Application Centric Infrastructure (ACI) モードでの Cisco Nexus 9000 シリーズ ファブリックスイッチのマルチポッドまたはマルチサイトネットワーク構成における脆弱性により、認証されていないリモート攻撃者がデバイスを予期せず再起動させ、サービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性は、影響を受けたデバイスの特定ポートへ送信される TCP トラフィックが適切にサニタイズされていないことが原因です。攻撃者は、マルチポッドまたはマルチサイト構成用にパブリック IP アドレス上で待ち受けている特定ポートへ、細工された TCP データを送信することでこの脆弱性を悪用できる可能性があります。攻撃が成功すれば、攻撃者はデバイスを予期せず再起動させ、DoS 状態を引き起こすことができます。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-n9kaci-tcp-dos-YXukt6gM",
+      "date": "2021-08-25",
+      "cvss": 8.6,
+      "kev": false,
+      "epss": 0.02453,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.6)",
+      "id": "CVE-2021-1523",
+      "headline_en": "A vulnerability in Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) Mode could allow an unauthenticated, remote attacker to cause a queue wedge on a leaf switch, which could result in critical control plane traffic to the device being dropped. This could result in one or more leaf switches being removed from the fabric. This vulnerability is due to mishandling of ingress TCP traffic to a specific port. An attacker could exploit this vulnerability by sending a stream of TCP packets to a specific port on a Switched Virtual Interface (SVI) configured on the device. A successful exploit could allow the attacker to cause a specific packet queue to queue network buffers but never process them, leading to an eventual queue wedge. This could cause control plane traffic to be dropped, resulting in a denial of service (DoS) condition where the leaf switches are unavailable. Note: This vulnerability requires a manual intervention to power-cycle the device to recover.",
+      "headline_ja": "Application Centric Infrastructure（ACI）モードのCisco Nexus 9000シリーズファブリックスイッチに存在する脆弱性により、認証されていないリモートの攻撃者がリーフスイッチ上でキューウェッジを引き起こす可能性があり、その結果、デバイスへの重要な制御プレーントラフィックがドロップされる恐れがあります。 これにより、1台または複数のリーフスイッチがファブリックから切り離される可能性があります。この脆弱性は、特定のポートへの着信TCPトラフィックの処理ミスが原因です。攻撃者は、デバイス上で設定されたスイッチド仮想インターフェース（SVI）の特定のポートにTCPパケットのストリームを送信することで、この脆弱性を悪用する可能性があります。 攻撃が成功すると、攻撃者は特定のパケットキューにネットワークバッファを蓄積させつつ、それらを処理させない状態を作り出し、最終的にキューウェッジを引き起こす可能性があります。これにより、制御プレーン・トラフィックがドロップされ、リーフスイッチが利用不能となるサービス拒否（DoS）状態が発生する可能性があります。 注：この脆弱性を解消するには、デバイスの電源を入れ直すという手動による操作が必要です。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-n9kaci-queue-wedge-cLDDEfKF",
+      "date": "2021-08-25",
+      "cvss": 8.6,
+      "kev": false,
+      "epss": 0.01328,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.0)",
+      "id": "CVE-2021-1584",
+      "headline_en": "A vulnerability in Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an authenticated, local attacker to elevate privileges on an affected device. This vulnerability is due to insufficient restrictions during the execution of a specific CLI command. An attacker with administrative privileges could exploit this vulnerability by performing a command injection attack on the vulnerable command. A successful exploit could allow the attacker to access the underlying operating system as root.",
+      "headline_ja": "Application Centric Infrastructure（ACI）モードのCisco Nexus 9000シリーズファブリックスイッチに存在する脆弱性により、認証済みのローカル攻撃者が、影響を受けるデバイス上で権限を昇格させる可能性がある。この脆弱性は、特定のCLIコマンドの実行時に制限が不十分であることに起因する。 管理者権限を持つ攻撃者は、この脆弱性のあるコマンドに対してコマンドインジェクション攻撃を実行することで、この脆弱性を悪用する可能性があります。攻撃が成功した場合、攻撃者はルート権限で基盤となるオペレーティングシステムにアクセスできるようになる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-naci-mdvul-vrKVgNU",
+      "date": "2021-08-25",
+      "cvss": 6.0,
+      "kev": false,
+      "epss": 0.00446,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.8)",
       "id": "CVE-2021-1591",
-      "headline_en": "Cisco Nexus 9500 Series Switches Access Control List Bypass Vulnerability",
-      "headline_ja": "Cisco Nexus 9500 シリーズスイッチのアクセス制御リスト（ACL）バイパス脆弱性",
-      "versions": "(不明)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nexus-acl-vrvQYPVe",
+      "headline_en": "A vulnerability in the EtherChannel port subscription logic of Cisco Nexus 9500 Series Switches could allow an unauthenticated, remote attacker to bypass access control list (ACL) rules that are configured on an affected device. This vulnerability is due to oversubscription of resources that occurs when applying ACLs to port channel interfaces. An attacker could exploit this vulnerability by attempting to access network resources that are protected by the ACL. A successful exploit could allow the attacker to access network resources that would be protected by the ACL that was applied on the port channel interface.",
+      "headline_ja": "Cisco Nexus 9500 シリーズスイッチの EtherChannel ポートサブスクリプションロジックに存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイスに設定されているアクセス制御リスト（ACL）ルールを迂回できる可能性があります。この脆弱性は、ポートチャネルインターフェースに ACL を適用する際に発生するリソースのオーバーサブスクリプションに起因しています。 攻撃者は、ACLによって保護されているネットワークリソースへのアクセスを試みることで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は、ポートチャネルインターフェイスに適用されたACLによって保護されるはずのネットワークリソースにアクセスできるようになる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nexus-acl-vrvQYPVe",
       "date": "2021-08-25",
       "cvss": 5.8,
       "kev": false,
       "epss": 0.00999,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -772,7 +1388,21 @@
       "kev": false,
       "epss": 0.01355,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.4)",
+      "id": "CVE-2021-1583",
+      "headline_en": "A vulnerability in the fabric infrastructure file system access control of Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an authenticated, local attacker to read arbitrary files on an affected system. This vulnerability is due to improper access control. An attacker with Administrator privileges could exploit this vulnerability by executing a specific vulnerable command on an affected device. A successful exploit could allow the attacker to read arbitrary files on the file system of the affected device.",
+      "headline_ja": "Cisco Nexus 9000シリーズファブリックスイッチのApplication Centric Infrastructure（ACI）モードにおけるファブリックインフラストラクチャファイルシステムのアクセス制御に脆弱性があり、認証されたローカル攻撃者が影響を受けたシステム上の任意のファイルを読み取ることができる可能性があります。この脆弱性は不適切なアクセス制御が原因です。管理者権限を持つ攻撃者は、影響を受けたデバイス上で特定の脆弱なコマンドを実行することでこの脆弱性を悪用できます。攻撃が成功すると、攻撃者は影響を受けたデバイスのファイルシステム上の任意のファイルを読み取ることができるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-naci-afr-UtjfO2D7",
+      "date": "2021-08-25",
+      "cvss": 4.4,
+      "kev": false,
+      "epss": 0.00222,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -786,7 +1416,7 @@
       "kev": false,
       "epss": 0.0165,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -800,7 +1430,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -814,7 +1444,21 @@
       "kev": false,
       "epss": 0.01435,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.6)",
+      "id": "CVE-2021-1230",
+      "headline_en": "A vulnerability with the Border Gateway Protocol (BGP) for Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an unauthenticated, remote attacker to cause a routing process to crash, which could lead to a denial of service (DoS) condition. This vulnerability is due to an issue with the installation of routes upon receipt of a BGP update. An attacker could exploit this vulnerability by sending a crafted BGP update to an affected device. A successful exploit could allow the attacker to cause the routing process to crash, which could cause the device to reload. This vulnerability applies to both Internal BGP (IBGP) and External BGP (EBGP). Note: The Cisco implementation of BGP accepts incoming BGP traffic from explicitly configured peers only. To exploit this vulnerability, an attacker would need to send a specific BGP update message over an established TCP connection that appears to come from a trusted BGP peer.",
+      "headline_ja": "Cisco Nexus 9000シリーズ ファブリックスイッチの Application Centric Infrastructure (ACI) モードにおける Border Gateway Protocol (BGP) の脆弱性により、認証されていないリモート攻撃者がルーティングプロセスをクラッシュさせ、サービス拒否 (DoS) 状態を引き起こす可能性があります。この脆弱性は、BGP 更新を受信した際のルートインストールに問題があることが原因です。攻撃者は、細工された BGP 更新を対象デバイスに送信することでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者はルーティングプロセスをクラッシュさせ、デバイスの再起動を引き起こすことがあります。この脆弱性は内部 BGP (IBGP) と外部 BGP (EBGP) の両方に適用されます。注意: Cisco の BGP 実装は、明示的に設定されたピアからの BGP トラフィックのみを受け入れます。この脆弱性を悪用するには、攻撃者は信頼された BGP ピアから来たように見える特定の BGP 更新メッセージを確立された TCP 接続上で送信する必要があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-n9kaci-bgp-De9dPKSK",
+      "date": "2021-02-24",
+      "cvss": 8.6,
+      "kev": false,
+      "epss": 0.01547,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -828,7 +1472,21 @@
       "kev": false,
       "epss": 0.007,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.4)",
+      "id": "CVE-2021-1228",
+      "headline_en": "A vulnerability in the fabric infrastructure VLAN connection establishment of Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) Mode could allow an unauthenticated, adjacent attacker to bypass security validations and connect an unauthorized server to the infrastructure VLAN. This vulnerability is due to insufficient security requirements during the Link Layer Discovery Protocol (LLDP) setup phase of the infrastructure VLAN. An attacker could exploit this vulnerability by sending a crafted LLDP packet on the adjacent subnet to an affected device. A successful exploit could allow the attacker to connect an unauthorized server to the infrastructure VLAN, which is highly privileged. With a connection to the infrastructure VLAN, the attacker can make unauthorized connections to Cisco Application Policy Infrastructure Controller (APIC) services or join other host endpoints.",
+      "headline_ja": "Application Centric Infrastructure（ACI）モードのCisco Nexus 9000シリーズファブリックスイッチにおけるファブリックインフラストラクチャVLANの接続確立に存在する脆弱性により、認証されていない隣接ネットワーク上の攻撃者がセキュリティ検証を迂回し、許可されていないサーバーをインフラストラクチャVLANに接続できる可能性があります。 この脆弱性は、インフラストラクチャVLANのリンク層検出プロトコル（LLDP）設定フェーズにおけるセキュリティ要件の不備に起因しています。攻撃者は、隣接するサブネットから影響を受けるデバイスに対して、細工されたLLDPパケットを送信することで、この脆弱性を悪用する可能性があります。 攻撃が成功した場合、攻撃者は、高度な権限を持つインフラストラクチャVLANに許可されていないサーバーを接続できるようになります。インフラストラクチャVLANへの接続を確立することで、攻撃者はCisco Application Policy Infrastructure Controller（APIC）サービスへの不正な接続を行ったり、他のホストエンドポイントに接続したりすることが可能になります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-n9kaci-unauth-access-5PWzDx2w",
+      "date": "2021-02-24",
+      "cvss": 7.4,
+      "kev": false,
+      "epss": 0.00391,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -842,7 +1500,7 @@
       "kev": false,
       "epss": 0.01442,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -856,7 +1514,7 @@
       "kev": false,
       "epss": 0.0041,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -870,7 +1528,7 @@
       "kev": false,
       "epss": 0.01237,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.1)",
@@ -884,7 +1542,21 @@
       "kev": false,
       "epss": 0.9401,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.4)",
+      "id": "CVE-2020-3597",
+      "headline_en": "A vulnerability in the configuration restore feature of Cisco Nexus Data Broker software could allow an unauthenticated, remote attacker to perform a directory traversal attack on an affected device. The vulnerability is due to insufficient validation of configuration backup files. An attacker could exploit this vulnerability by persuading an administrator to restore a crafted configuration backup file. A successful exploit could allow the attacker to overwrite arbitrary files that are accessible through the affected software on an affected device.",
+      "headline_ja": "Cisco Nexus Data Broker ソフトウェアの構成復元機能にある脆弱性により、認証されていないリモート攻撃者が対象デバイスでディレクトリトラバーサル攻撃を実行できる可能性があります。この脆弱性は、構成バックアップファイルの検証が不十分であることが原因です。攻撃者は、管理者に細工された構成バックアップファイルを復元させることでこの脆弱性を悪用できる可能性があります。攻撃が成功すると、攻撃者は対象デバイス上で影響を受けるソフトウェアを介してアクセス可能な任意のファイルを上書きできるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ndb-path-traversal-wVDyXZPy",
+      "date": "2020-10-08",
+      "cvss": 5.4,
+      "kev": false,
+      "epss": 0.01425,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -898,7 +1570,7 @@
       "kev": false,
       "epss": 0.00848,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -912,7 +1584,7 @@
       "kev": false,
       "epss": 0.01383,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -926,7 +1598,7 @@
       "kev": false,
       "epss": 0.01825,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -940,7 +1612,7 @@
       "kev": false,
       "epss": 0.01812,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -954,7 +1626,7 @@
       "kev": false,
       "epss": 0.00338,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -968,7 +1640,7 @@
       "kev": false,
       "epss": 0.01781,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -982,7 +1654,7 @@
       "kev": false,
       "epss": 0.02584,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -996,7 +1668,7 @@
       "kev": false,
       "epss": 0.01091,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1010,7 +1682,7 @@
       "kev": false,
       "epss": 0.01847,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.6)",
@@ -1024,7 +1696,21 @@
       "kev": false,
       "epss": 0.28537,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 5.6)",
+      "id": "CVE-2019-14905",
+      "headline_en": "A vulnerability was found in Ansible Engine versions 2.9.x before 2.9.3, 2.8.x before 2.8.8, 2.7.x before 2.7.16 and earlier, where in Ansible's nxos_file_copy module can be used to copy files to a flash or bootflash on NXOS devices. Malicious code could craft the filename parameter to perform OS command injections. This could result in a loss of confidentiality of the system among other issues.",
+      "headline_ja": "Ansible Engine のバージョン 2.9.3 以前の 2.9.x、2.8.8 以前の 2.8.x、 2.7.16以前の2.7.xにおいて、脆弱性が発見されました。この脆弱性により、Ansibleのnxos_file_copyモジュールを使用して、NXOSデバイスのフラッシュまたはブートフラッシュにファイルをコピーする際に悪用される可能性があります。悪意のあるコードがファイル名パラメータを細工することで、OSコマンドの注入を行うことが可能です。 これにより、システムの情報機密性の喪失など、さまざまな問題が発生する可能性があります。",
+      "versions": "2.9.3, 2.8.8, 2.7.16",
+      "url": "http://lists.opensuse.org/opensuse-security-announce/2020-04/msg00021.html",
+      "date": "2020-03-31",
+      "cvss": 5.6,
+      "kev": false,
+      "epss": 0.00707,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1038,7 +1724,7 @@
       "kev": false,
       "epss": 0.01894,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1052,7 +1738,7 @@
       "kev": false,
       "epss": 0.01969,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.2)",
@@ -1066,21 +1752,21 @@
       "kev": false,
       "epss": 0.01563,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
-      "source": "Cisco PSIRT (CVSS 7.5)",
+      "source": "NVD (CVSS 7.5)",
       "id": "CVE-2020-3168",
-      "headline_en": "Cisco Nexus 1000V Switch for VMware vSphere Secure Login Enhancements Denial of Service Vulnerability",
-      "headline_ja": "VMware vSphere 向け Cisco Nexus 1000V スイッチのセキュアログイン機能強化に関するサービス拒否（DoS）の脆弱性",
-      "versions": "(不明)",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20200226-nexus-1000v-dos",
+      "headline_en": "A vulnerability in the Secure Login Enhancements capability of Cisco Nexus 1000V Switch for VMware vSphere could allow an unauthenticated, remote attacker to cause an affected Nexus 1000V Virtual Supervisor Module (VSM) to become inaccessible to users through the CLI. The vulnerability is due to improper resource allocation during failed CLI login attempts when login parameters that are part of the Secure Login Enhancements capability are configured on an affected device. An attacker could exploit this vulnerability by performing a high amount of login attempts against the affected device. A successful exploit could cause the affected device to become inaccessible to other users, resulting in a denial of service (DoS) condition requiring a manual power cycle of the VSM to recover.",
+      "headline_ja": "Cisco Nexus 1000V スイッチ（VMware vSphere 用）の Secure Login Enhancements 機能に存在する脆弱性により、認証されていないリモート攻撃者が影響を受けた Nexus 1000V 仮想スーパーバイザモジュール（VSM）を CLI からアクセスできなくする可能性があります。この脆弱性は、Secure Login Enhancements 機能の一部であるログインパラメータがデバイスに設定されている状態で、ログインに失敗した際のリソース割り当てが不適切であることが原因です。攻撃者は、対象デバイスに対して大量のログイン試行を行うことでこの脆弱性を悪用できます。攻撃が成功すると、対象デバイスが他のユーザーからアクセスできなくなり、サービス拒否（DoS）状態となります。この状態から回復するには、VSM の手動での電源サイクルが必要です。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20200226-nexus-1000v-dos",
       "date": "2020-02-26",
       "cvss": 7.5,
       "kev": false,
       "epss": 0.01596,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1094,7 +1780,7 @@
       "kev": false,
       "epss": 0.01744,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -1108,7 +1794,7 @@
       "kev": false,
       "epss": 0.00292,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1122,7 +1808,7 @@
       "kev": false,
       "epss": 0.04784,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1136,7 +1822,7 @@
       "kev": false,
       "epss": 0.01639,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -1150,7 +1836,7 @@
       "kev": false,
       "epss": 0.00327,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1164,7 +1850,7 @@
       "kev": false,
       "epss": 0.00435,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1178,7 +1864,7 @@
       "kev": false,
       "epss": 0.00306,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1192,7 +1878,7 @@
       "kev": false,
       "epss": 0.01768,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1206,7 +1892,21 @@
       "kev": false,
       "epss": 0.01986,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.8)",
+      "id": "CVE-2019-1977",
+      "headline_en": "A vulnerability within the Endpoint Learning feature of Cisco Nexus 9000 Series Switches running in Application Centric Infrastructure (ACI) mode could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition on an endpoint device in certain circumstances. The vulnerability is due to improper endpoint learning when packets are received on a specific port from outside the ACI fabric and destined to an endpoint located on a border leaf when Disable Remote Endpoint Learning has been enabled. This can result in a Remote (XR) entry being created for the impacted endpoint that will become stale if the endpoint migrates to a different port or leaf switch. This results in traffic not reaching the impacted endpoint until the Remote entry can be relearned by another mechanism.",
+      "headline_ja": "アプリケーション・セントリック・インフラストラクチャ（ACI）モードで動作するCisco Nexus 9000シリーズスイッチの「エンドポイント・ラーニング」機能に存在する脆弱性により、特定の状況下で、認証されていないリモートの攻撃者がエンドポイントデバイスに対してサービス拒否（DoS）状態を引き起こす可能性があります。 この脆弱性は、「リモートエンドポイント学習の無効化」が有効になっている状態で、ACIファブリックの外部から特定のポートでパケットを受信し、そのパケットがボーダーリーフ上にあるエンドポイントを宛先としている場合、エンドポイント学習が不適切に行われることに起因しています。 これにより、影響を受けるエンドポイントに対して「リモート（XR）」エントリが作成されますが、エンドポイントが別のポートやリーフスイッチに移動すると、このエントリは古くなってしまいます。その結果、別のメカニズムによってリモートエントリが再学習されるまで、トラフィックは影響を受けるエンドポイントに到達しなくなります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190828-nexus-aci-dos",
+      "date": "2019-08-30",
+      "cvss": 6.8,
+      "kev": false,
+      "epss": 0.01495,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1220,7 +1920,7 @@
       "kev": false,
       "epss": 0.01377,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1234,7 +1934,7 @@
       "kev": false,
       "epss": 0.01986,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1248,7 +1948,7 @@
       "kev": false,
       "epss": 0.01983,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1262,7 +1962,7 @@
       "kev": false,
       "epss": 0.01528,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1276,7 +1976,35 @@
       "kev": false,
       "epss": 0.01647,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.8)",
+      "id": "CVE-2019-1901",
+      "headline_en": "A vulnerability in the Link Layer Discovery Protocol (LLDP) subsystem of Cisco Nexus 9000 Series Application Centric Infrastructure (ACI) Mode Switch Software could allow an adjacent, unauthenticated attacker to cause a denial of service (DoS) condition or execute arbitrary code with root privileges. The vulnerability is due to improper input validation of certain type, length, value (TLV) fields of the LLDP frame header. An attacker could exploit this vulnerability by sending a crafted LLDP packet to the targeted device. A successful exploit may lead to a buffer overflow condition that could either cause a DoS condition or allow the attacker to execute arbitrary code with root privileges. Note: This vulnerability cannot be exploited by transit traffic through the device; the crafted packet must be targeted to a directly connected interface. This vulnerability affects Cisco Nexus 9000 Series Fabric Switches in ACI mode if they are running a Cisco Nexus 9000 Series ACI Mode Switch Software release prior to 13.2(7f) or any 14.x release.",
+      "headline_ja": "Cisco Nexus 9000 シリーズ Application Centric Infrastructure (ACI) モードスイッチソフトウェアの Link Layer Discovery Protocol (LLDP) サブシステムに存在する脆弱性により、隣接する認証されていない攻撃者が、サービス拒否（DoS）状態を引き起こしたり、root 権限で任意のコードを実行したりする可能性があります。 この脆弱性は、LLDPフレームヘッダーの特定のタイプ、長さ、値（TLV）フィールドに対する入力検証が不適切であることに起因します。攻撃者は、標的となるデバイスに細工されたLLDPパケットを送信することで、この脆弱性を悪用する可能性があります。 攻撃が成功すると、バッファオーバーフローが発生し、DoS状態を引き起こすか、攻撃者がルート権限で任意のコードを実行できるようになる可能性があります。注：この脆弱性は、デバイスを通過するトランジットトラフィックによって悪用されることはありません。細工されたパケットは、直接接続されたインターフェースを宛先として送信する必要があります。 この脆弱性は、ACI モードで動作する Cisco Nexus 9000 シリーズ ファブリック スイッチのうち、Cisco Nexus 9000 シリーズ ACI モード スイッチ ソフトウェアの 13.2(7f) 以前のリリース、または 14.x シリーズのいずれかのリリースを実行している場合に影響を受けます。",
+      "versions": "13.2(7f)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190731-nxos-bo",
+      "date": "2019-07-31",
+      "cvss": 8.8,
+      "kev": false,
+      "epss": 0.01073,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.5)",
+      "id": "CVE-2019-1890",
+      "headline_en": "A vulnerability in the fabric infrastructure VLAN connection establishment of the Cisco Nexus 9000 Series Application Centric Infrastructure (ACI) Mode Switch Software could allow an unauthenticated, adjacent attacker to bypass security validations and connect an unauthorized server to the infrastructure VLAN. The vulnerability is due to insufficient security requirements during the Link Layer Discovery Protocol (LLDP) setup phase of the infrastructure VLAN. An attacker could exploit this vulnerability by sending a malicious LLDP packet on the adjacent subnet to the Cisco Nexus 9000 Series Switch in ACI mode. A successful exploit could allow the attacker to connect an unauthorized server to the infrastructure VLAN, which is highly privileged. With a connection to the infrastructure VLAN, the attacker can make unauthorized connections to Cisco Application Policy Infrastructure Controller (APIC) services or join other host endpoints.",
+      "headline_ja": "Cisco Nexus 9000 シリーズ アプリケーション・セントリック・インフラストラクチャ（ACI）モード・スイッチ・ソフトウェアのファブリック・インフラストラクチャ VLAN 接続確立における脆弱性により、認証されていない隣接ネットワーク上の攻撃者がセキュリティ検証を迂回し、許可されていないサーバーをインフラストラクチャ VLAN に接続できる可能性があります。 この脆弱性は、インフラストラクチャ VLAN のリンク層検出プロトコル（LLDP）セットアップ段階におけるセキュリティ要件の不備に起因しています。攻撃者は、隣接するサブネットから ACI モードの Cisco Nexus 9000 シリーズ スイッチに対して悪意のある LLDP パケットを送信することで、この脆弱性を悪用する可能性があります。 攻撃が成功した場合、攻撃者は、高度な権限を持つインフラストラクチャVLANに許可されていないサーバーを接続できるようになります。インフラストラクチャVLANへの接続を確立することで、攻撃者はCisco Application Policy Infrastructure Controller（APIC）サービスへの不正な接続を行ったり、他のホストエンドポイントに接続したりすることが可能になります。",
+      "versions": "(本文から検出できず)",
+      "url": "http://www.securityfocus.com/bid/109052",
+      "date": "2019-07-04",
+      "cvss": 6.5,
+      "kev": false,
+      "epss": 0.00633,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1290,7 +2018,7 @@
       "kev": false,
       "epss": 0.0239,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1304,7 +2032,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1318,7 +2046,7 @@
       "kev": false,
       "epss": 0.00959,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1332,7 +2060,7 @@
       "kev": false,
       "epss": 0.00522,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1346,7 +2074,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1360,7 +2088,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1374,7 +2102,7 @@
       "kev": false,
       "epss": 0.00263,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1388,7 +2116,7 @@
       "kev": false,
       "epss": 0.00181,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1402,7 +2130,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1416,7 +2144,7 @@
       "kev": false,
       "epss": 0.00503,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1430,7 +2158,7 @@
       "kev": false,
       "epss": 0.00463,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1444,7 +2172,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1458,7 +2186,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1472,7 +2200,7 @@
       "kev": false,
       "epss": 0.00463,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1486,7 +2214,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1500,7 +2228,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1514,7 +2242,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1528,7 +2256,7 @@
       "kev": false,
       "epss": 0.00463,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1542,7 +2270,7 @@
       "kev": false,
       "epss": 0.00449,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1556,7 +2284,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1570,7 +2298,7 @@
       "kev": false,
       "epss": 0.00959,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1584,7 +2312,7 @@
       "kev": false,
       "epss": 0.00402,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1598,7 +2326,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1612,7 +2340,7 @@
       "kev": false,
       "epss": 0.00531,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.4)",
@@ -1626,7 +2354,7 @@
       "kev": false,
       "epss": 0.00662,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1640,7 +2368,7 @@
       "kev": false,
       "epss": 0.00229,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1654,7 +2382,7 @@
       "kev": false,
       "epss": 0.00885,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -1668,7 +2396,7 @@
       "kev": false,
       "epss": 0.00185,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -1682,7 +2410,105 @@
       "kev": false,
       "epss": 0.00357,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 9.8)",
+      "id": "CVE-2019-1804",
+      "headline_en": "A vulnerability in the SSH key management for the Cisco Nexus 9000 Series Application Centric Infrastructure (ACI) Mode Switch Software could allow an unauthenticated, remote attacker to connect to the affected system with the privileges of the root user. The vulnerability is due to the presence of a default SSH key pair that is present in all devices. An attacker could exploit this vulnerability by opening an SSH connection via IPv6 to a targeted device using the extracted key materials. An exploit could allow the attacker to access the system with the privileges of the root user. This vulnerability is only exploitable over IPv6; IPv4 is not vulnerable.",
+      "headline_ja": "Cisco Nexus 9000 シリーズ Application Centric Infrastructure (ACI) モードスイッチソフトウェアの SSH 鍵管理における脆弱性により、認証されていないリモートの攻撃者が、root ユーザーの権限で影響を受けるシステムに接続できる可能性があります。この脆弱性は、すべてのデバイスにデフォルトで存在する SSH 鍵ペアに起因しています。 攻撃者は、抽出された鍵情報を用いて、標的となったデバイスに対して IPv6 経由で SSH 接続を確立することで、この脆弱性を悪用する可能性があります。悪用されると、攻撃者は root ユーザーの権限でシステムにアクセスできるようになります。この脆弱性は IPv6 経由でのみ悪用可能であり、IPv4 では影響を受けません。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190501-nexus9k-sshkey",
+      "date": "2019-05-03",
+      "cvss": 9.8,
+      "kev": false,
+      "epss": 0.03451,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 8.1)",
+      "id": "CVE-2019-1590",
+      "headline_en": "A vulnerability in the Transport Layer Security (TLS) certificate validation functionality of Cisco Nexus 9000 Series Application Centric Infrastructure (ACI) Mode Switch Software could allow an unauthenticated, remote attacker to perform insecure TLS client authentication on an affected device. The vulnerability is due to insufficient TLS client certificate validations for certificates sent between the various components of an ACI fabric. An attacker who has possession of a certificate that is trusted by the Cisco Manufacturing CA and the corresponding private key could exploit this vulnerability by presenting a valid certificate while attempting to connect to the targeted device. An exploit could allow the attacker to gain full control of all other components within the ACI fabric of an affected device.",
+      "headline_ja": "Cisco Nexus 9000 シリーズ アプリケーション・セントリック・インフラストラクチャ（ACI）モード・スイッチ・ソフトウェアのトランスポート層セキュリティ（TLS）証明書検証機能に存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイス上で安全でない TLS クライアント認証を実行できる可能性があります。 この脆弱性は、ACIファブリックの各コンポーネント間で送受信される証明書に対するTLSクライアント証明書の検証が不十分であることに起因しています。 Cisco Manufacturing CA によって信頼されている証明書と、それに対応する秘密鍵を所持している攻撃者は、標的となるデバイスへの接続を試みる際に有効な証明書を提示することで、この脆弱性を悪用する可能性があります。この脆弱性が悪用されると、攻撃者は影響を受けるデバイスの ACI ファブリック内の他のすべてのコンポーネントを完全に制御できるようになる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190501-aci-insecure-fabric",
+      "date": "2019-05-03",
+      "cvss": 8.1,
+      "kev": false,
+      "epss": 0.00989,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.8)",
+      "id": "CVE-2019-1592",
+      "headline_en": "A vulnerability in the background operations functionality of Cisco Nexus 9000 Series Application Centric Infrastructure (ACI) Mode Switch Software could allow an authenticated, local attacker to gain elevated privileges as root on an affected device. The vulnerability is due to insufficient validation of user-supplied files on an affected device. An attacker could exploit this vulnerability by logging in to the CLI of the affected device and creating a crafted file in a specific directory on the filesystem. A successful exploit could allow the attacker to execute arbitrary operating system commands as root on an affected device.",
+      "headline_ja": "Cisco Nexus 9000 シリーズ Application Centric Infrastructure (ACI) モードスイッチソフトウェアのバックグラウンド操作機能に存在する脆弱性により、認証済みのローカル攻撃者が、影響を受けるデバイス上で root 権限を取得する可能性があります。この脆弱性は、影響を受けるデバイス上でユーザーが指定したファイルに対する検証が不十分であることに起因しています。 攻撃者は、影響を受けるデバイスのCLIにログインし、ファイルシステム上の特定のディレクトリに細工されたファイルを作成することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は影響を受けるデバイス上でroot権限として任意のオペレーティングシステムコマンドを実行できるようになる可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190501-aci-hw-clock-util",
+      "date": "2019-05-03",
+      "cvss": 7.8,
+      "kev": false,
+      "epss": 0.00363,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 7.1)",
+      "id": "CVE-2019-1836",
+      "headline_en": "A vulnerability in the system shell for Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an authenticated, local attacker to use symbolic links to overwrite system files. These system files may be sensitive and should not be overwritable by non-root users. The attacker would need valid device credentials. The vulnerability is due to incorrect symbolic link verification of directory paths when they are used in the system shell. An attacker could exploit this vulnerability by authenticating to the device and providing crafted user input to specific symbolic link CLI commands. Successful exploitation could allow the attacker to overwrite system files that should be restricted. This vulnerability has been fixed in software version 14.1(1i).",
+      "headline_ja": "Application Centric Infrastructure（ACI）モードのCisco Nexus 9000シリーズ・ファブリック・スイッチのシステムシェルに存在する脆弱性により、認証済みのローカル攻撃者がシンボリックリンクを使用してシステムファイルを上書きできる可能性があります。これらのシステムファイルは機密情報を含む可能性があり、root以外のユーザーが上書きできないようにする必要があります。攻撃者は有効なデバイスの認証情報が必要です。 この脆弱性は、システムシェルでディレクトリパスが使用される際、シンボリックリンクの検証が不適切に行われることに起因しています。攻撃者は、デバイスに認証を行い、特定のシンボリックリンク関連のCLIコマンドに対して細工されたユーザー入力を送信することで、この脆弱性を悪用する可能性があります。 この脆弱性が悪用されると、攻撃者はアクセスが制限されるべきシステムファイルを上書きできてしまう可能性があります。この脆弱性は、ソフトウェアバージョン 14.1(1i) で修正されています。",
+      "versions": "14.1(1i)",
+      "url": "http://www.securityfocus.com/bid/108150",
+      "date": "2019-05-03",
+      "cvss": 7.1,
+      "kev": false,
+      "epss": 0.00438,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 6.7)",
+      "id": "CVE-2019-1803",
+      "headline_en": "A vulnerability in the filesystem management for the Cisco Nexus 9000 Series Application Centric Infrastructure (ACI) Mode Switch Software could allow an authenticated, local attacker with administrator rights to gain elevated privileges as the root user on an affected device. The vulnerability is due to overly permissive file permissions of specific system files. An attacker could exploit this vulnerability by authenticating to an affected device, creating a crafted command string, and writing this crafted string to a specific file location. A successful exploit could allow the attacker to execute arbitrary operating system commands as root on an affected device. The attacker would need to have valid administrator credentials for the device.",
+      "headline_ja": "Cisco Nexus 9000 シリーズ Application Centric Infrastructure (ACI) モードスイッチソフトウェアのファイルシステム管理機能に存在する脆弱性により、管理者権限を持つ認証済みのローカル攻撃者が、影響を受けるデバイス上で root ユーザーとして特権を昇格させる可能性があります。この脆弱性は、特定のシステムファイルのファイル権限が過度に緩いことに起因しています。 攻撃者は、影響を受けるデバイスに認証し、細工されたコマンド文字列を作成して、特定のファイル場所に書き込むことで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者は影響を受けるデバイス上でrootとして任意のオペレーティングシステムコマンドを実行できるようになります。攻撃者は、そのデバイスに対する有効な管理者認証情報を持っている必要があります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190501-nexus9k-rpe",
+      "date": "2019-05-03",
+      "cvss": 6.7,
+      "kev": false,
+      "epss": 0.00318,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.6)",
+      "id": "CVE-2019-1589",
+      "headline_en": "A vulnerability in the Trusted Platform Module (TPM) functionality of software for Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an unauthenticated, local attacker with physical access to view sensitive information on an affected device. The vulnerability is due to a lack of proper data-protection mechanisms for disk encryption keys that are used within the partitions on an affected device hard drive. An attacker could exploit this vulnerability by obtaining physical access to the affected device to view certain cleartext keys. A successful exploit could allow the attacker to execute a custom boot process or conduct further attacks on an affected device.",
+      "headline_ja": "Application Centric Infrastructure（ACI）モードで動作するCisco Nexus 9000シリーズファブリックスイッチ用ソフトウェアのTrusted Platform Module（TPM）機能に存在する脆弱性により、物理的なアクセス権を持つ認証されていないローカル攻撃者が、影響を受けるデバイス上の機密情報を閲覧できる可能性があります。 この脆弱性は、影響を受けるデバイスのハードドライブ上のパーティション内で使用されるディスク暗号化キーに対する適切なデータ保護メカニズムが欠如していることに起因しています。攻撃者は、影響を受けるデバイスへの物理的アクセス権を取得することで、この脆弱性を悪用し、特定の平文キーを閲覧する可能性があります。悪用が成功した場合、攻撃者はカスタムブートプロセスを実行したり、影響を受けるデバイスに対してさらなる攻撃を行ったりする可能性があります。",
+      "versions": "(本文から検出できず)",
+      "url": "http://www.securityfocus.com/bid/108175",
+      "date": "2019-05-03",
+      "cvss": 4.6,
+      "kev": false,
+      "epss": 0.00146,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "NVD (CVSS 4.3)",
+      "id": "CVE-2019-1587",
+      "headline_en": "A vulnerability in Cisco Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode could allow an authenticated, remote attacker to access sensitive information. The vulnerability occurs because the affected software does not properly validate user-supplied input. An attacker could exploit this vulnerability by issuing certain commands with filtered query results on the device. This action may cause returned messages to display confidential system information. A successful exploit could allow the attacker to read sensitive information on the device.",
+      "headline_ja": "Application Centric Infrastructure（ACI）モードのCisco Nexus 9000シリーズファブリックスイッチに存在する脆弱性により、認証済みのリモート攻撃者が機密情報にアクセスできる可能性があります。この脆弱性は、影響を受けるソフトウェアがユーザーから提供された入力を適切に検証していないことに起因します。 攻撃者は、デバイス上でフィルタリングされたクエリ結果を含む特定のコマンドを実行することで、この脆弱性を悪用する可能性があります。この操作により、返されるメッセージに機密性の高いシステム情報が表示される可能性があります。悪用が成功した場合、攻撃者はデバイス上の機密情報を読み取ることができるようになります。",
+      "versions": "(本文から検出できず)",
+      "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190501-aci-filter-query",
+      "date": "2019-05-03",
+      "cvss": 4.3,
+      "kev": false,
+      "epss": 0.0119,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1696,7 +2522,7 @@
       "kev": false,
       "epss": 0.04068,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1710,7 +2536,7 @@
       "kev": false,
       "epss": 0.02437,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1724,7 +2550,7 @@
       "kev": false,
       "epss": 0.00382,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1738,7 +2564,7 @@
       "kev": false,
       "epss": 0.0127,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1752,7 +2578,7 @@
       "kev": false,
       "epss": 0.00246,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1766,7 +2592,7 @@
       "kev": false,
       "epss": 0.00445,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1780,7 +2606,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1794,7 +2620,7 @@
       "kev": false,
       "epss": 0.00468,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 4.2)",
@@ -1808,7 +2634,7 @@
       "kev": false,
       "epss": 0.00457,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1822,7 +2648,7 @@
       "kev": false,
       "epss": 0.00472,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1836,7 +2662,7 @@
       "kev": false,
       "epss": 0.0054,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1850,7 +2676,7 @@
       "kev": false,
       "epss": 0.00424,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1906,7 +2732,7 @@
       "kev": false,
       "epss": 0.0086,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1920,7 +2746,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1934,7 +2760,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2161,20 +2987,6 @@
       "last_seen": "2026-12-16"
     },
     {
-      "source": "NVD (CVSS 7.8)",
-      "id": "CVE-2018-0306",
-      "headline_en": "A vulnerability in the CLI parser of Cisco NX-OS Software could allow an authenticated, local attacker to perform a command-injection attack on an affected device. The vulnerability is due to insufficient input validation of command arguments. An attacker could exploit this vulnerability by injecting malicious command arguments into a vulnerable CLI command. A successful exploit could allow the attacker to execute arbitrary commands with root privileges on the affected device. Note: This vulnerability requires that any feature license is uploaded to the device. The vulnerability does not require that the license be used. This vulnerability affects MDS 9000 Series Multilayer Switches, Nexus 1000V Series Switches, Nexus 1100 Series Cloud Services Platforms, Nexus 2000 Series Fabric Extenders, Nexus 3000 Series Switches, Nexus 3500 Platform Switches, Nexus 3600 Platform Switches, Nexus 5500 Platform Switches, Nexus 5600 Platform Switches, Nexus 6000 Series Switches, Nexus 7000 Series Switches, Nexus 7700 Series Switches, Nexus 9000 Series Switches in standalone NX-OS mode, Nexus 9500 R-Series Line Cards and Fabric Modules. Cisco Bug IDs: CSCve51693, CSCve91634, CSCve91659, CSCve91663.",
-      "headline_ja": "Cisco NX-OS ソフトウェアの CLI パーサーに存在する脆弱性により、認証済みのローカル攻撃者が、影響を受けるデバイスに対してコマンドインジェクション攻撃を実行できる可能性があります。この脆弱性は、コマンド引数に対する入力検証が不十分であることに起因しています。 攻撃者は、この脆弱性を悪用して、脆弱性のある CLI コマンドに悪意のあるコマンド引数を注入することが可能です。攻撃が成功した場合、攻撃者は影響を受けるデバイス上で root 権限を持って任意のコマンドを実行できるようになります。注：この脆弱性が悪用されるには、デバイスに何らかの機能ライセンスがアップロードされている必要があります。 この脆弱性の悪用には、ライセンスが実際に使用されている必要はありません。この脆弱性の影響を受ける製品は、MDS 9000 シリーズ マルチレイヤースイッチ、Nexus 1000V シリーズ スイッチ、Nexus 1100 シリーズ クラウドサービスプラットフォーム、Nexus 2000 シリーズ ファブリックエクステンダー、Nexus 3000 シリーズ スイッチ、 Nexus 3500 プラットフォームスイッチ、Nexus 3600 プラットフォームスイッチ、Nexus 5500 プラットフォームスイッチ、Nexus 5600 プラットフォームスイッチ、Nexus 6000 シリーズスイッチ、Nexus 7000 シリーズスイッチ、Nexus 7700 シリーズスイッチ、 スタンドアロン NX-OS モードの Nexus 9000 シリーズ スイッチ、Nexus 9500 R シリーズ ラインカードおよびファブリックモジュール。Cisco バグ ID：CSCve51693、CSCve91634、CSCve91659、CSCve91663。",
-      "versions": "(本文から検出できず)",
-      "url": "http://www.securitytracker.com/id/1041169",
-      "date": "2018-06-21",
-      "cvss": 7.8,
-      "kev": false,
-      "epss": 0.00541,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
       "source": "NVD (CVSS 7.7)",
       "id": "CVE-2018-0309",
       "headline_en": "A vulnerability in the implementation of a specific CLI command and the associated Simple Network Management Protocol (SNMP) MIB for Cisco NX-OS (in standalone NX-OS mode) on Cisco Nexus 3000 and 9000 Series Switches could allow an authenticated, remote attacker to exhaust system memory on an affected device, resulting in a denial of service (DoS) condition. The vulnerability is due to the incorrect implementation of the CLI command, resulting in a failure to free all allocated memory upon completion. An attacker could exploit this vulnerability by authenticating to the affected device and repeatedly issuing a specific CLI command or sending a specific SNMP poll request for a specific Object Identifier (OID). A successful exploit could allow the attacker to cause the IP routing process to restart or to cause a device reset, resulting in a DoS condition. Cisco Bug IDs: CSCvf23136.",
@@ -2185,20 +2997,6 @@
       "cvss": 7.7,
       "kev": false,
       "epss": 0.01913,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "source": "NVD (CVSS 7.5)",
-      "id": "CVE-2018-0311",
-      "headline_en": "A vulnerability in the Cisco Fabric Services component of Cisco FXOS Software and Cisco NX-OS Software could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition on an affected device. The vulnerability exists because the affected software insufficiently validates Cisco Fabric Services packets when the software processes packet data. An attacker could exploit this vulnerability by sending a maliciously crafted Cisco Fabric Services packet to an affected device. A successful exploit could allow the attacker to cause a buffer overflow condition on the device, which could cause process crashes and result in a DoS condition on the device. This vulnerability affects Firepower 4100 Series Next-Generation Firewalls, Firepower 9300 Security Appliance, MDS 9000 Series Multilayer Switches, Nexus 2000 Series Fabric Extenders, Nexus 3000 Series Switches, Nexus 3500 Platform Switches, Nexus 5500 Platform Switches, Nexus 5600 Platform Switches, Nexus 6000 Series Switches, Nexus 7000 Series Switches, Nexus 7700 Series Switches, Nexus 9000 Series Switches in standalone NX-OS mode, Nexus 9500 R-Series Line Cards and Fabric Modules, UCS 6100 Series Fabric Interconnects, UCS 6200 Series Fabric Interconnects, UCS 6300 Series Fabric Interconnects. Cisco Bug IDs: CSCvd69960, CSCve02463, CSCve04859, CSCve41530, CSCve41537, CSCve41541, CSCve41557.",
-      "headline_ja": "Cisco FXOS ソフトウェアおよび Cisco NX-OS ソフトウェアの Cisco Fabric Services コンポーネントに存在する脆弱性により、認証されていないリモートの攻撃者が、影響を受けるデバイス上でサービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性は、影響を受けるソフトウェアがパケットデータを処理する際に、Cisco Fabric Services パケットの検証が不十分であることに起因しています。 攻撃者は、悪意を持って作成された Cisco Fabric Services パケットを影響を受けるデバイスに送信することで、この脆弱性を悪用する可能性があります。悪用が成功した場合、攻撃者はデバイス上でバッファオーバーフローを引き起こす可能性があり、その結果、プロセスがクラッシュし、デバイス上で DoS 状態が発生する可能性があります。 この脆弱性の影響を受ける製品は、Firepower 4100 シリーズ次世代ファイアウォール、Firepower 9300 セキュリティアプライアンス、MDS 9000 シリーズ多層スイッチ、Nexus 2000 シリーズファブリックエクステンダー、Nexus 3000 シリーズスイッチ、Nexus 3500 プラットフォームスイッチ、 Nexus 5500 プラットフォームスイッチ、Nexus 5600 プラットフォームスイッチ、Nexus 6000 シリーズスイッチ、Nexus 7000 シリーズスイッチ、Nexus 7700 シリーズスイッチ、 スタンドアロン NX-OS モードの Nexus 9000 シリーズ スイッチ、Nexus 9500 R シリーズ ラインカードおよびファブリックモジュール、UCS 6100 シリーズ ファブリックインターコネクト、UCS 6200 シリーズ ファブリックインターコネクト、UCS 6300 シリーズ ファブリックインターコネクト。 Cisco バグ ID：CSCvd69960、CSCve02463、CSCve04859、CSCve41530、CSCve41537、CSCve41541、CSCve41557。",
-      "versions": "(本文から検出できず)",
-      "url": "http://www.securitytracker.com/id/1041169",
-      "date": "2018-06-21",
-      "cvss": 7.5,
-      "kev": false,
-      "epss": 0.0264,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
@@ -2343,32 +3141,74 @@
       "last_seen": "2026-12-16"
     },
     {
-      "source": "NVD (CVSS 7.8)",
-      "id": "CVE-2018-0307",
-      "headline_en": "A vulnerability in the CLI of Cisco NX-OS Software could allow an authenticated, local attacker to perform a command-injection attack on an affected device. The vulnerability is due to insufficient input validation of command arguments. An attacker could exploit this vulnerability by injecting malicious command arguments into a vulnerable CLI command. A successful exploit could allow the attacker, authenticated as a privileged user, to execute arbitrary commands with root privileges. Note: On products that support multiple virtual device contexts (VDC), this vulnerability could allow an attacker to access files from any VDC. This vulnerability affects Nexus 2000 Series Fabric Extenders, Nexus 3000 Series Switches, Nexus 3500 Platform Switches, Nexus 3600 Platform Switches, Nexus 5500 Platform Switches, Nexus 5600 Platform Switches, Nexus 6000 Series Switches, Nexus 7000 Series Switches, Nexus 7700 Series Switches, Nexus 9000 Series Switches in standalone NX-OS mode, Nexus 9500 R-Series Line Cards and Fabric Modules. Cisco Bug IDs: CSCve51704, CSCve91749, CSCve91768.",
-      "headline_ja": "Cisco NX-OS ソフトウェアの CLI に存在する脆弱性により、認証済みのローカル攻撃者が、影響を受けるデバイスに対してコマンドインジェクション攻撃を実行できる可能性があります。この脆弱性は、コマンド引数に対する入力検証が不十分であることに起因しています。 攻撃者は、この脆弱性を悪用して、脆弱性のある CLI コマンドに悪意のあるコマンド引数を注入することが可能です。攻撃が成功した場合、特権ユーザーとして認証された攻撃者が、root 権限で任意のコマンドを実行できるようになる可能性があります。注：複数の仮想デバイスコンテキスト（VDC）をサポートする製品では、この脆弱性により、攻撃者が任意の VDC からファイルにアクセスできる可能性があります。 この脆弱性の影響を受ける製品は、Nexus 2000 シリーズ ファブリックエクステンダー、Nexus 3000 シリーズ スイッチ、Nexus 3500 プラットフォームスイッチ、Nexus 3600 プラットフォームスイッチ、Nexus 5500 プラットフォームスイッチ、Nexus 5600 プラットフォームスイッチ、Nexus 6000 シリーズ スイッチ、 Nexus 7000 シリーズ スイッチ、Nexus 7700 シリーズ スイッチ、スタンドアロン NX-OS モードの Nexus 9000 シリーズ スイッチ、Nexus 9500 R シリーズ ラインカードおよびファブリックモジュールに影響します。 Cisco バグ ID：CSCve51704、CSCve91749、CSCve91768。",
-      "versions": "(本文から検出できず)",
-      "url": "http://www.securitytracker.com/id/1041169",
-      "date": "2018-06-20",
-      "cvss": 7.8,
-      "kev": false,
-      "epss": 0.00557,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "source": "NVD (CVSS 7.5)",
+      "source": "Cisco PSIRT (CVSS 8.6)",
       "id": "CVE-2018-0295",
-      "headline_en": "A vulnerability in the Border Gateway Protocol (BGP) implementation of Cisco NX-OS Software could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition due to the device unexpectedly reloading. The vulnerability is due to incomplete input validation of the BGP update messages. An attacker could exploit this vulnerability by sending a crafted BGP update message to the targeted device. An exploit could allow the attacker to cause the switch to reload unexpectedly. The Cisco implementation of the BGP protocol only accepts incoming BGP traffic from explicitly defined peers. To exploit this vulnerability, an attacker must be able to send the malicious packets over a TCP connection that appears to come from a trusted BGP peer or inject malformed messages into the victim's BGP network. This would require obtaining information about the BGP peers in the affected system's trusted network. The vulnerability may be triggered when the router receives a malformed BGP message from a peer on an existing BGP session. At least one BGP neighbor session must be established for a router to be vulnerable. This vulnerability affects Nexus 2000 Series Switches, Nexus 3000 Series Switches, Nexus 3500 Platform Switches, Nexus 3600 Platform Switches, Nexus 5500 Platform Switches, Nexus 5600 Platform Switches, Nexus 6000 Series Switches, Nexus 7000 Series Switches, Nexus 7700 Series Switches, Nexus 9000 Series Fabric Switches in Application Centric Infrastructure (ACI) mode, Nexus 9000 Series Switches in standalone NX-OS mode, Nexus 9500 R-Series Line Cards and Fabric Modules. Cisco Bug IDs: CSCve79599, CSCve87784, CSCve91371, CSCve91387.",
-      "headline_ja": "Cisco NX-OS ソフトウェアのボーダーゲートウェイプロトコル（BGP）実装に存在する脆弱性により、認証されていないリモートの攻撃者が、デバイスが予期せず再起動することを引き起こし、サービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性は、BGP 更新メッセージの入力検証が不完全であることに起因しています。 攻撃者は、標的となるデバイスに細工されたBGP更新メッセージを送信することで、この脆弱性を悪用する可能性があります。悪用されると、攻撃者はスイッチを予期せず再起動させることが可能になります。CiscoのBGPプロトコル実装では、明示的に定義されたピアからの受信BGPトラフィックのみを受け入れます。 この脆弱性を悪用するには、攻撃者は、信頼されたBGPピアからのものに見えるTCP接続を介して悪意のあるパケットを送信するか、被害者のBGPネットワークに不正な形式のメッセージを注入できる必要があります。これには、影響を受けるシステムの信頼済みネットワーク内にあるBGPピアに関する情報を入手することが必要となります。 この脆弱性は、ルーターが既存のBGPセッション上のピアから不正な形式のBGPメッセージを受信した際に発生する可能性があります。ルーターがこの脆弱性の影響を受けるには、少なくとも1つのBGPネイバーセッションが確立されている必要があります。 この脆弱性の影響を受ける製品は、Nexus 2000 シリーズスイッチ、Nexus 3000 シリーズスイッチ、Nexus 3500 プラットフォームスイッチ、Nexus 3600 プラットフォームスイッチ、Nexus 5500 プラットフォームスイッチ、Nexus 5600 プラットフォームスイッチ、Nexus 6000 シリーズスイッチ、 Nexus 7000 シリーズ スイッチ、Nexus 7700 シリーズ スイッチ、Application Centric Infrastructure (ACI) モードの Nexus 9000 シリーズ ファブリック スイッチ、スタンドアロン NX-OS モードの Nexus 9000 シリーズ スイッチ、Nexus 9500 R シリーズ ラインカードおよびファブリック モジュールに影響します。 Cisco バグ ID：CSCve79599、CSCve87784、CSCve91371、CSCve91387。",
-      "versions": "(本文から検出できず)",
-      "url": "http://www.securitytracker.com/id/1041169",
+      "headline_en": "Cisco NX-OS Software Border Gateway Protocol Denial of Service Vulnerability",
+      "headline_ja": "Cisco NX-OS ソフトウェアのボーダーゲートウェイプロトコル（BGP）におけるサービス拒否（DoS）の脆弱性",
+      "versions": "(不明)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-nxosbgp",
       "date": "2018-06-20",
-      "cvss": 7.5,
+      "cvss": 8.6,
       "kev": false,
       "epss": 0.02372,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "Cisco PSIRT (CVSS 8.6)",
+      "id": "CVE-2018-0311",
+      "headline_en": "Cisco FXOS and NX-OS Software Cisco Fabric Services Denial of Service Vulnerability",
+      "headline_ja": "Cisco FXOS および NX-OS ソフトウェアの Cisco Fabric Services におけるサービス拒否（DoS）の脆弱性",
+      "versions": "(不明)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-nx-os-fabric-services-dos",
+      "date": "2018-06-20",
+      "cvss": 8.6,
+      "kev": false,
+      "epss": 0.0264,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "Cisco PSIRT (CVSS 8.2)",
+      "id": "CVE-2018-0307",
+      "headline_en": "Cisco NX-OS Software CLI Arbitrary Command Injection Vulnerability",
+      "headline_ja": "Cisco NX-OS ソフトウェアの CLI における任意のコマンド注入の脆弱性",
+      "versions": "(不明)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-nx-os-cli-injection",
+      "date": "2018-06-20",
+      "cvss": 8.2,
+      "kev": false,
+      "epss": 0.00557,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "Cisco PSIRT (CVSS 7.8)",
+      "id": "CVE-2018-0306",
+      "headline_en": "Cisco NX-OS Software CLI Arbitrary Command Execution Vulnerability",
+      "headline_ja": "Cisco NX-OS ソフトウェアの CLI における任意のコマンド実行の脆弱性",
+      "versions": "(不明)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-nx-os-cli-execution",
+      "date": "2018-06-20",
+      "cvss": 7.8,
+      "kev": false,
+      "epss": 0.00541,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "source": "Cisco PSIRT (CVSS 7.7)",
+      "id": "CVE-2018-0291",
+      "headline_en": "Cisco NX-OS Software Authenticated Simple Network Management Protocol Denial of Service Vulnerability",
+      "headline_ja": "Cisco NX-OS ソフトウェアにおける、認証済みシンプル・ネットワーク管理プロトコル（SNMP）のサービス拒否（DoS）脆弱性",
+      "versions": "(不明)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-nxossnmp",
+      "date": "2018-06-20",
+      "cvss": 7.7,
+      "kev": false,
+      "epss": 0.0197,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2381,20 +3221,6 @@
       "cvss": 6.7,
       "kev": false,
       "epss": 0.00424,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "source": "NVD (CVSS 6.5)",
-      "id": "CVE-2018-0291",
-      "headline_en": "A vulnerability in the Simple Network Management Protocol (SNMP) input packet processor of Cisco NX-OS Software could allow an authenticated, remote attacker to cause the SNMP application on an affected device to restart unexpectedly. The vulnerability is due to improper validation of SNMP protocol data units (PDUs) in SNMP packets. An attacker could exploit this vulnerability by sending a crafted SNMP packet to an affected device. A successful exploit could allow the attacker to cause the SNMP application to restart multiple times, leading to a system-level restart and a denial of service (DoS) condition. This vulnerability affects Nexus 2000 Series Switches, Nexus 3000 Series Switches, Nexus 3500 Platform Switches, Nexus 3600 Platform Switches, Nexus 5500 Platform Switches, Nexus 5600 Platform Switches, Nexus 6000 Series Switches, Nexus 7000 Series Switches, Nexus 7700 Series Switches, Nexus 9000 Series Switches in standalone NX-OS mode, Nexus 9500 R-Series Line Cards and Fabric Modules, UCS 6100 Series Fabric Interconnects, UCS 6200 Series Fabric Interconnects, UCS 6300 Series Fabric Interconnects. Cisco Bug IDs: CSCuw99630, CSCvg71290, CSCvj67977.",
-      "headline_ja": "Cisco NX-OS ソフトウェアの Simple Network Management Protocol (SNMP) 入力パケットプロセッサに存在する脆弱性により、認証済みのリモート攻撃者が、影響を受けるデバイス上の SNMP アプリケーションを予期せず再起動させる可能性があります。 この脆弱性は、SNMPパケット内のSNMPプロトコルデータユニット（PDU）に対する不適切な検証に起因しています。攻撃者は、細工されたSNMPパケットを影響を受けるデバイスに送信することで、この脆弱性を悪用する可能性があります。 攻撃が成功した場合、攻撃者はSNMPアプリケーションを複数回再起動させることができ、その結果、システムレベルの再起動やサービス拒否（DoS）状態を引き起こす可能性があります。この脆弱性の影響を受けるのは、Nexus 2000シリーズスイッチ、Nexus 3000シリーズスイッチ、Nexus 3500プラットフォームスイッチ、 Nexus 3600プラットフォームスイッチ、Nexus 5500プラットフォームスイッチ、Nexus 5600プラットフォームスイッチ、Nexus 6000シリーズスイッチ、Nexus 7000シリーズスイッチ、Nexus 7700シリーズスイッチ、 スタンドアロン NX-OS モードの Nexus 9000 シリーズ スイッチ、Nexus 9500 R シリーズ ラインカードおよびファブリックモジュール、UCS 6100 シリーズ ファブリックインターコネクト、UCS 6200 シリーズ ファブリックインターコネクト、UCS 6300 シリーズ ファブリックインターコネクト。 Cisco バグ ID：CSCuw99630、CSCvg71290、CSCvj67977。",
-      "versions": "(本文から検出できず)",
-      "url": "http://www.securitytracker.com/id/1041169",
-      "date": "2018-06-20",
-      "cvss": 6.5,
-      "kev": false,
-      "epss": 0.0197,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
@@ -2833,18 +3659,18 @@
       "last_seen": "2026-12-16"
     },
     {
-      "source": "NVD (CVSS 7.5)",
+      "source": "Cisco PSIRT (CVSS 5.8)",
       "id": "CVE-2016-1409",
-      "headline_en": "The Neighbor Discovery (ND) protocol implementation in the IPv6 stack in Cisco IOS XE 2.1 through 3.17S, IOS XR 2.0.0 through 5.3.2, and NX-OS allows remote attackers to cause a denial of service (packet-processing outage) via crafted ND messages, aka Bug ID CSCuz66542, as exploited in the wild in May 2016.",
-      "headline_ja": "Cisco IOS XE 2.1 から 3.17S、 IOS XR 2.0.0 から 5.3.2 まで、および NX-OS において、リモートの攻撃者が細工された ND メッセージを介してサービス拒否（パケット処理の中断）を引き起こす可能性があります。これは Bug ID CSCuz66542 として知られており、2016年5月に実環境で悪用されました。",
-      "versions": "2.0.0, 5.3.2",
-      "url": "http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160525-ipv6",
-      "date": "2016-05-29",
-      "cvss": 7.5,
+      "headline_en": "Cisco Products IPv6 Neighbor Discovery Crafted Packet Denial of Service Vulnerability",
+      "headline_ja": "シスコ製品におけるIPv6ネイバーディスカバリの細工されたパケットによるサービス拒否（DoS）の脆弱性",
+      "versions": "(不明)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160525-ipv6",
+      "date": "2016-05-25",
+      "cvss": 5.8,
       "kev": false,
       "epss": 0.03897,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "source": "NVD (CVSS 7.5)",
