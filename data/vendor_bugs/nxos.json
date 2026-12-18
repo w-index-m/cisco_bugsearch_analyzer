@@ -1,6 +1,6 @@
 {
   "label": "Cisco NX-OS (Nexus)",
-  "generated_at": "2026-12-17T04:40:40+00:00",
+  "generated_at": "2026-12-18T04:17:48+00:00",
   "count": 263,
   "retention_days": 365,
   "rows": [
@@ -16,7 +16,7 @@
       "kev": false,
       "epss": 0.4884,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.4)",
@@ -30,7 +30,7 @@
       "kev": true,
       "epss": 0.99998,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -44,7 +44,7 @@
       "kev": false,
       "epss": 0.00522,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -58,7 +58,7 @@
       "kev": false,
       "epss": 0.0054,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -72,7 +72,7 @@
       "kev": false,
       "epss": 0.00486,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -86,7 +86,7 @@
       "kev": false,
       "epss": 0.00586,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -100,7 +100,7 @@
       "kev": false,
       "epss": 0.00326,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -114,7 +114,7 @@
       "kev": false,
       "epss": 0.04007,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -128,7 +128,7 @@
       "kev": false,
       "epss": 0.00356,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -142,7 +142,7 @@
       "kev": false,
       "epss": 0.00295,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -156,7 +156,7 @@
       "kev": false,
       "epss": 0.00295,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -170,7 +170,7 @@
       "kev": false,
       "epss": 0.00295,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -184,7 +184,7 @@
       "kev": false,
       "epss": 0.00373,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -198,7 +198,7 @@
       "kev": false,
       "epss": 0.00301,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -212,7 +212,7 @@
       "kev": false,
       "epss": 0.00108,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS -)",
@@ -226,7 +226,7 @@
       "kev": false,
       "epss": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.9)",
@@ -240,7 +240,7 @@
       "kev": false,
       "epss": 0.0034,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.9)",
@@ -254,7 +254,7 @@
       "kev": false,
       "epss": 0.00274,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -268,7 +268,7 @@
       "kev": false,
       "epss": 0.00387,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -282,7 +282,7 @@
       "kev": false,
       "epss": 0.00497,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -296,7 +296,7 @@
       "kev": false,
       "epss": 0.00315,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -310,7 +310,7 @@
       "kev": false,
       "epss": 0.00282,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -324,7 +324,7 @@
       "kev": false,
       "epss": 0.00558,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -336,9 +336,9 @@
       "date": "2026-05-20",
       "cvss": 6.8,
       "kev": false,
-      "epss": 0.00467,
+      "epss": 0.00475,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -352,7 +352,7 @@
       "kev": false,
       "epss": 0.00327,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -366,7 +366,7 @@
       "kev": false,
       "epss": 0.00289,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -380,7 +380,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -394,7 +394,7 @@
       "kev": false,
       "epss": 0.00352,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -408,7 +408,7 @@
       "kev": false,
       "epss": 0.00177,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -422,7 +422,7 @@
       "kev": false,
       "epss": 0.00177,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -436,7 +436,7 @@
       "kev": false,
       "epss": 0.0019,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -450,7 +450,7 @@
       "kev": false,
       "epss": 0.00113,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -464,7 +464,7 @@
       "kev": false,
       "epss": 0.00291,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -478,7 +478,7 @@
       "kev": false,
       "epss": 0.00692,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -492,7 +492,7 @@
       "kev": false,
       "epss": 0.00155,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -506,7 +506,7 @@
       "kev": false,
       "epss": 0.00351,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.0)",
@@ -520,7 +520,7 @@
       "kev": false,
       "epss": 0.00422,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -534,7 +534,7 @@
       "kev": false,
       "epss": 0.01837,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -548,7 +548,7 @@
       "kev": false,
       "epss": 0.00439,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -562,7 +562,7 @@
       "kev": false,
       "epss": 0.00248,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -576,7 +576,7 @@
       "kev": false,
       "epss": 0.00542,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -590,7 +590,7 @@
       "kev": false,
       "epss": 0.00319,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -604,7 +604,7 @@
       "kev": false,
       "epss": 0.00466,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.2)",
@@ -618,7 +618,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -632,7 +632,7 @@
       "kev": false,
       "epss": 0.00767,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -646,7 +646,7 @@
       "kev": false,
       "epss": 0.00458,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.9)",
@@ -660,7 +660,7 @@
       "kev": false,
       "epss": 0.01133,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -674,7 +674,7 @@
       "kev": false,
       "epss": 0.00938,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.3)",
@@ -688,7 +688,7 @@
       "kev": false,
       "epss": 0.00286,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.3)",
@@ -702,7 +702,7 @@
       "kev": false,
       "epss": 0.00286,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.3)",
@@ -716,7 +716,7 @@
       "kev": false,
       "epss": 0.0012,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -730,7 +730,7 @@
       "kev": false,
       "epss": 0.003,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -744,7 +744,7 @@
       "kev": false,
       "epss": 0.00755,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -758,7 +758,7 @@
       "kev": false,
       "epss": 0.00362,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -772,7 +772,7 @@
       "kev": false,
       "epss": 0.00799,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -786,7 +786,7 @@
       "kev": false,
       "epss": 0.00149,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -800,7 +800,7 @@
       "kev": false,
       "epss": 0.0016,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -814,7 +814,7 @@
       "kev": false,
       "epss": 0.00194,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -828,7 +828,7 @@
       "kev": false,
       "epss": 0.0047,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -842,7 +842,7 @@
       "kev": true,
       "epss": 0.04306,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -856,7 +856,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -870,7 +870,7 @@
       "kev": false,
       "epss": 0.0026,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -884,7 +884,7 @@
       "kev": false,
       "epss": 0.00168,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -898,7 +898,7 @@
       "kev": false,
       "epss": 0.00383,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -912,7 +912,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -926,7 +926,7 @@
       "kev": false,
       "epss": 0.00709,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -940,7 +940,7 @@
       "kev": false,
       "epss": 0.00926,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.6)",
@@ -954,7 +954,7 @@
       "kev": false,
       "epss": 0.00318,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -968,7 +968,7 @@
       "kev": false,
       "epss": 0.0089,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.5)",
@@ -982,7 +982,7 @@
       "kev": true,
       "epss": 0.99999,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -996,7 +996,7 @@
       "kev": false,
       "epss": 0.00326,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -1010,7 +1010,7 @@
       "kev": false,
       "epss": 0.00237,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1024,7 +1024,7 @@
       "kev": false,
       "epss": 0.00579,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1038,7 +1038,7 @@
       "kev": false,
       "epss": 0.00343,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1050,9 +1050,9 @@
       "date": "2023-03-01",
       "cvss": 7.5,
       "kev": false,
-      "epss": 0.00979,
+      "epss": 0.01015,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -1064,9 +1064,9 @@
       "date": "2023-03-01",
       "cvss": 6.1,
       "kev": false,
-      "epss": 0.00533,
+      "epss": 0.00553,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1080,7 +1080,7 @@
       "kev": false,
       "epss": 0.00304,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1094,7 +1094,7 @@
       "kev": false,
       "epss": 0.00303,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -1108,7 +1108,7 @@
       "kev": false,
       "epss": 0.00258,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 4.7)",
@@ -1122,7 +1122,7 @@
       "kev": false,
       "epss": 0.00813,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1136,7 +1136,7 @@
       "kev": false,
       "epss": 0.00396,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1150,7 +1150,7 @@
       "kev": false,
       "epss": 0.01157,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1164,7 +1164,7 @@
       "kev": false,
       "epss": 0.0023,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -1178,7 +1178,7 @@
       "kev": false,
       "epss": 0.01141,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -1192,7 +1192,7 @@
       "kev": false,
       "epss": 0.01668,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1206,7 +1206,7 @@
       "kev": false,
       "epss": 0.00567,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1220,7 +1220,7 @@
       "kev": false,
       "epss": 0.1455,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1234,7 +1234,7 @@
       "kev": false,
       "epss": 0.12079,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1248,7 +1248,7 @@
       "kev": false,
       "epss": 0.11859,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1262,7 +1262,7 @@
       "kev": false,
       "epss": 0.0326,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1276,7 +1276,7 @@
       "kev": false,
       "epss": 0.00389,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1290,7 +1290,7 @@
       "kev": false,
       "epss": 0.00873,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1304,7 +1304,7 @@
       "kev": false,
       "epss": 0.01316,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1318,7 +1318,7 @@
       "kev": false,
       "epss": 0.01628,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1332,7 +1332,7 @@
       "kev": false,
       "epss": 0.02453,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1346,7 +1346,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1360,7 +1360,7 @@
       "kev": false,
       "epss": 0.00446,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -1374,7 +1374,7 @@
       "kev": false,
       "epss": 0.00999,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1388,7 +1388,7 @@
       "kev": false,
       "epss": 0.01355,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -1402,7 +1402,7 @@
       "kev": false,
       "epss": 0.00222,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -1416,7 +1416,7 @@
       "kev": false,
       "epss": 0.0165,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1430,7 +1430,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1444,7 +1444,7 @@
       "kev": false,
       "epss": 0.01435,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1458,7 +1458,7 @@
       "kev": false,
       "epss": 0.01547,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -1472,7 +1472,7 @@
       "kev": false,
       "epss": 0.007,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1486,7 +1486,7 @@
       "kev": false,
       "epss": 0.00391,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -1500,7 +1500,7 @@
       "kev": false,
       "epss": 0.01442,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1514,7 +1514,7 @@
       "kev": false,
       "epss": 0.0041,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -1528,7 +1528,7 @@
       "kev": false,
       "epss": 0.01237,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.1)",
@@ -1542,7 +1542,7 @@
       "kev": false,
       "epss": 0.9401,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1556,7 +1556,7 @@
       "kev": false,
       "epss": 0.01425,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1570,7 +1570,7 @@
       "kev": false,
       "epss": 0.00848,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1584,7 +1584,7 @@
       "kev": false,
       "epss": 0.01383,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1598,7 +1598,7 @@
       "kev": false,
       "epss": 0.01825,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1612,7 +1612,7 @@
       "kev": false,
       "epss": 0.01812,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1626,7 +1626,7 @@
       "kev": false,
       "epss": 0.00338,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1640,7 +1640,7 @@
       "kev": false,
       "epss": 0.01781,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -1654,7 +1654,7 @@
       "kev": false,
       "epss": 0.02584,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1668,7 +1668,7 @@
       "kev": false,
       "epss": 0.01091,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1682,7 +1682,7 @@
       "kev": false,
       "epss": 0.01847,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.6)",
@@ -1696,7 +1696,7 @@
       "kev": false,
       "epss": 0.28537,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.6)",
@@ -1710,7 +1710,7 @@
       "kev": false,
       "epss": 0.00707,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1724,7 +1724,7 @@
       "kev": false,
       "epss": 0.01894,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1738,7 +1738,7 @@
       "kev": false,
       "epss": 0.01969,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.2)",
@@ -1752,7 +1752,7 @@
       "kev": false,
       "epss": 0.01563,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1766,7 +1766,7 @@
       "kev": false,
       "epss": 0.01596,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1780,7 +1780,7 @@
       "kev": false,
       "epss": 0.01744,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -1794,7 +1794,7 @@
       "kev": false,
       "epss": 0.00292,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1808,7 +1808,7 @@
       "kev": false,
       "epss": 0.04784,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1822,7 +1822,7 @@
       "kev": false,
       "epss": 0.01639,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -1836,7 +1836,7 @@
       "kev": false,
       "epss": 0.00327,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1850,7 +1850,7 @@
       "kev": false,
       "epss": 0.00435,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1864,7 +1864,7 @@
       "kev": false,
       "epss": 0.00306,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1878,7 +1878,7 @@
       "kev": false,
       "epss": 0.01768,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1892,7 +1892,7 @@
       "kev": false,
       "epss": 0.01986,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -1906,7 +1906,7 @@
       "kev": false,
       "epss": 0.01495,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1920,7 +1920,7 @@
       "kev": false,
       "epss": 0.01377,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1934,7 +1934,7 @@
       "kev": false,
       "epss": 0.01986,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1948,7 +1948,7 @@
       "kev": false,
       "epss": 0.01983,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1962,7 +1962,7 @@
       "kev": false,
       "epss": 0.01528,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1976,7 +1976,7 @@
       "kev": false,
       "epss": 0.01647,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1990,7 +1990,7 @@
       "kev": false,
       "epss": 0.01073,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2004,7 +2004,7 @@
       "kev": false,
       "epss": 0.00633,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2018,7 +2018,7 @@
       "kev": false,
       "epss": 0.0239,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2032,7 +2032,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2046,7 +2046,7 @@
       "kev": false,
       "epss": 0.00959,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2060,7 +2060,7 @@
       "kev": false,
       "epss": 0.00522,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2074,7 +2074,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2088,7 +2088,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2102,7 +2102,7 @@
       "kev": false,
       "epss": 0.00263,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2116,7 +2116,7 @@
       "kev": false,
       "epss": 0.00181,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2130,7 +2130,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2144,7 +2144,7 @@
       "kev": false,
       "epss": 0.00503,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2158,7 +2158,7 @@
       "kev": false,
       "epss": 0.00463,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2172,7 +2172,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2186,7 +2186,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2200,7 +2200,7 @@
       "kev": false,
       "epss": 0.00463,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2214,7 +2214,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2228,7 +2228,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2242,7 +2242,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2256,7 +2256,7 @@
       "kev": false,
       "epss": 0.00463,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2270,7 +2270,7 @@
       "kev": false,
       "epss": 0.00449,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2284,7 +2284,7 @@
       "kev": false,
       "epss": 0.00477,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2298,7 +2298,7 @@
       "kev": false,
       "epss": 0.00959,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2312,7 +2312,7 @@
       "kev": false,
       "epss": 0.00402,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2326,7 +2326,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2340,7 +2340,7 @@
       "kev": false,
       "epss": 0.00531,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.4)",
@@ -2354,7 +2354,7 @@
       "kev": false,
       "epss": 0.00662,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -2368,7 +2368,7 @@
       "kev": false,
       "epss": 0.00229,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -2382,7 +2382,7 @@
       "kev": false,
       "epss": 0.00885,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2396,7 +2396,7 @@
       "kev": false,
       "epss": 0.00185,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2410,7 +2410,7 @@
       "kev": false,
       "epss": 0.00357,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -2424,7 +2424,7 @@
       "kev": false,
       "epss": 0.03451,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -2438,7 +2438,7 @@
       "kev": false,
       "epss": 0.00989,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2452,7 +2452,7 @@
       "kev": false,
       "epss": 0.00363,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -2466,7 +2466,7 @@
       "kev": false,
       "epss": 0.00438,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2480,7 +2480,7 @@
       "kev": false,
       "epss": 0.00318,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.6)",
@@ -2494,7 +2494,7 @@
       "kev": false,
       "epss": 0.00146,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -2508,7 +2508,7 @@
       "kev": false,
       "epss": 0.0119,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -2522,7 +2522,7 @@
       "kev": false,
       "epss": 0.04068,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2536,7 +2536,7 @@
       "kev": false,
       "epss": 0.02437,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2550,7 +2550,7 @@
       "kev": false,
       "epss": 0.00382,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2564,7 +2564,7 @@
       "kev": false,
       "epss": 0.0127,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2578,7 +2578,7 @@
       "kev": false,
       "epss": 0.00246,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2592,7 +2592,7 @@
       "kev": false,
       "epss": 0.00445,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2606,7 +2606,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2620,7 +2620,7 @@
       "kev": false,
       "epss": 0.00468,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 4.2)",
@@ -2634,7 +2634,7 @@
       "kev": false,
       "epss": 0.00457,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2648,7 +2648,7 @@
       "kev": false,
       "epss": 0.00472,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2662,7 +2662,7 @@
       "kev": false,
       "epss": 0.0054,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2676,7 +2676,7 @@
       "kev": false,
       "epss": 0.00424,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2732,7 +2732,7 @@
       "kev": false,
       "epss": 0.0086,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2746,7 +2746,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2760,7 +2760,7 @@
       "kev": false,
       "epss": 0.0045,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3152,7 +3152,7 @@
       "kev": false,
       "epss": 0.02372,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.6)",
@@ -3166,7 +3166,7 @@
       "kev": false,
       "epss": 0.0264,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.2)",
@@ -3180,7 +3180,7 @@
       "kev": false,
       "epss": 0.00557,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.8)",
@@ -3194,7 +3194,7 @@
       "kev": false,
       "epss": 0.00541,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.7)",
@@ -3208,7 +3208,7 @@
       "kev": false,
       "epss": 0.0197,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3670,7 +3670,7 @@
       "kev": false,
       "epss": 0.03897,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "NVD (CVSS 7.5)",
