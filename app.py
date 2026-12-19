@@ -1184,10 +1184,10 @@ st.caption(
 )
 # NX-OSリリースノート（CSCの一般バグ）の収集元セレクトと、ライブ検索時の読み込み量。
 # 全ページ（約36ページ・1100件超）を毎回読んで翻訳すると遅いため、ライブ検索では
-# 各トレインの新しい2版だけを読み、新しい順に50件まで表示する（全体は日次収集のキャッシュ）
+# 各トレインの新しい2版だけを読み、新しい順に30件まで表示する（全体は日次収集のキャッシュ）
 _NXOS_SOURCE_MAP = {"両方": "both", "NVDのみ": "nvd", "NX-OSリリースノートのみ": "release_notes"}
 NXOS_LIVE_RN_PAGES_PER_TRAIN = 2
-NXOS_LIVE_RN_LIMIT = 50
+NXOS_LIVE_RN_LIMIT = 30
 
 _COMBO_LABELS = {
     "f5": "F5 BIG-IP", "paloalto": "Palo Alto (PAN-OS)", "fortigate": "FortiGate (FortiOS)",
