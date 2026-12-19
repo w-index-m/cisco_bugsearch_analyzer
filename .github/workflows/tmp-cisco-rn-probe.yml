@@ -5,31 +5,27 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - run: pip install -q -r requirements.txt
       - run: |
-          python - <<'PY'
-          import time, collections, analyzer as a
-          from urllib.request import urlopen
-          idx = a._fetch_cisco_doc_html(a.NXOS_RN_INDEX_URL)
-          pages = a.parse_nxos_release_note_index(idx)
-          print("PAGES", len(pages), collections.Counter(p[0] for p in pages))
-          for tr, rel, url in pages:
-              h = a._fetch_cisco_doc_html(url); b = a.parse_nxos_release_note_html(h)
-              print("PG", rel, a._nxos_release_date(h), "open", sum(1 for x in b if x[2]=="open"), "resolved", sum(1 for x in b if x[2]=="resolved"))
-              time.sleep(0.5)
-          t = time.time(); rows = a.fetch_nxos_release_note_rows()
-          print("FULL", len(rows), f"{time.time()-t:.0f}s")
-          print("STATUS", collections.Counter("open" if "未修正" in r["versions"] else "resolved" for r in rows))
-          print("NODATE", sum(1 for r in rows if not r["date"]))
-          for r in rows[:5] + rows[-2:]: print("ROW", r["date"], r["id"], r["versions"][:110], "|", r["headline_en"][:70])
-          t = time.time(); live = a.fetch_nxos_release_note_rows(max_pages_per_train=2)
-          print("LIVE2", len(live), f"{time.time()-t:.0f}s")
-          t = time.time(); one = a.collect_nxos_release_note_rows(target_version="10.4(3)F", max_pages_per_train=2)
-          print("TARGET104", len(one), f"{time.time()-t:.0f}s")
+          python3 - <<'PY'
+          import re, analyzer_stub
+          PY
+        continue-on-error: true
+      - run: |
+          python3 - <<'PY'
+          import re, urllib.request
+          B="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/"
+          for pth in ["104x/release-notes/cisco-nexus-9000-nxos-release-notes-1048.html", "103x/release-notes/cisco-nexus-9000-nxos-release-notes-10311.html"]:
+              with urllib.request.urlopen(B+pth, timeout=30) as r: p=r.read().decode("utf-8","replace")
+              ids=set(re.findall(r"CSC[a-z]{2}\d{5}", p))
+              print("#### PAGE", pth, len(p), "CSC ids", len(ids))
+              for kw in ["Open Issues","Resolved Issues","Known Issues","Bug Search","bugsearch","Caveat"]:
+                  print("KW", kw, [m.start() for m in re.finditer(kw, p)][:6])
+              i=p.find("CSC"); 
+              if i>0: print("CTX", re.sub(r"\s+"," ",p[max(0,i-1500):i+600]))
+              txt=re.sub(r"\s+"," ",re.sub("<[^>]+>"," ",p))
+              j=txt.find("Open Issues", txt.find("Open Issues")+20)
+              print("TXT", txt[j-200:j+900] if j>0 else txt[:0])
           PY
