@@ -86,7 +86,8 @@ TARGETS = [
         "key": "catalyst9300",
         "label": "Catalyst 9300",
         # NVD（CVE）+ Cisco PSIRT に加え、Catalyst 9300 のリリースノート（IOS XE 17.x系）の
-        # Open / Resolved Caveats（CVEにならない一般バグ CSCxxNNNNN）も集める（全系統で200件強）
+        # Open / Resolved Caveats（CVEにならない一般バグ CSCxxNNNNN）も集める（未修正は全件、
+        # 修正済みは直近1年に修正版が出たもの。全系統では600件超）
         "collect": lambda keys: analyzer.search_iosxe_bugs(
             nvd_keyword='"Catalyst 9300"', source="both", translate_engine="groq",
             nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
@@ -94,6 +95,7 @@ TARGETS = [
             results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,
             psirt_product="Cisco Catalyst 9300",
             cisco_psirt_client_id=keys["psirt_client_id"], cisco_psirt_client_secret=keys["psirt_client_secret"],
+            release_notes_resolved_within_days=365,
         ),
     },
     {
@@ -107,6 +109,7 @@ TARGETS = [
             results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,
             psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
             cisco_psirt_client_id=keys["psirt_client_id"], cisco_psirt_client_secret=keys["psirt_client_secret"],
+            release_notes_resolved_within_days=365,
         ),
     },
     {
@@ -326,8 +329,10 @@ def main():
                         known_translations[en] = ja
             except Exception as e:
                 print(f"  -> 前回キャッシュの読み込みに失敗（無視して続行）: {e}", file=sys.stderr)
-        analyzer.set_known_translations(known_translations)
-        print(f"  -> 前回訳文の再利用可能件数: {len(known_translations)}", file=sys.stderr)
+        # 機種ごとに作り直さず積み上げる（IOS XEリリースノートのバグは Catalyst 9300 と
+        # IOS XE の両方に入るなど、同じ見出しが他の機種で訳済みのことがあるため）
+        analyzer.set_known_translations({**analyzer._KNOWN_TRANSLATIONS, **known_translations})
+        print(f"  -> 前回訳文の再利用可能件数: {len(analyzer._KNOWN_TRANSLATIONS)}", file=sys.stderr)
 
         try:
             rows = target["collect"](keys)

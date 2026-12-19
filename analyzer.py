@@ -428,6 +428,9 @@ def translate_headline(text, engine='google', deepl_api_key=None, nvidia_api_key
             func, key = engines[name]
             result = _try_engine(name, func, text, key)
         if result:
+            # 同じ見出しが同じ実行内で複数の機種に出る（例: IOS XEリリースノートのバグは
+            # Catalyst 9300 と IOS XE の両方に入る）ため、訳せた文は覚えておき二重に訳さない
+            _KNOWN_TRANSLATIONS[text] = result
             return result
 
     return text
@@ -3863,12 +3866,15 @@ def fetch_iosxe_release_note_rows(trains=None, max_trains=None, timeout=30, dela
     return sort_bug_rows_by_date_desc(rows)
 
 
-def collect_iosxe_release_note_rows(target_version=None, max_trains=None, limit=None,
+def collect_iosxe_release_note_rows(target_version=None, max_trains=None, limit=None, resolved_within_days=None,
                                      translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
                                      groq_api_key=None, open_router_api_key=None):
     """
     fetch_iosxe_release_note_rows() の結果を、対象バージョン指定時はその系統
     （例: 17.12.4 → 17.12系）に絞り、新しい順に limit 件まで翻訳して返す。
+    resolved_within_days を指定すると、修正済みのバグは修正版のリリース日がその日数以内の
+    ものだけ残す（未修正は全て残す。古い系統のページには日付が無く、その修正済みバグは
+    外れる）。全系統では600件を超えるため、日次収集ではこれで件数を抑える。
     """
     trains = None
     if target_version:
@@ -3876,6 +3882,9 @@ def collect_iosxe_release_note_rows(target_version=None, max_trains=None, limit=
         if m:
             trains = (f"{m.group(1)}.{m.group(2)}",)
     rows = fetch_iosxe_release_note_rows(trains=trains, max_trains=None if trains else max_trains)
+    if resolved_within_days:
+        cutoff = (_date.today() - timedelta(days=resolved_within_days)).isoformat()
+        rows = [r for r in rows if "未修正" in r["versions"] or (r.get("date") or "") >= cutoff]
     if limit:
         rows = rows[:limit]
     if translate_engine:
@@ -3896,7 +3905,8 @@ def search_iosxe_bugs(nvd_keyword='"IOS XE"', source="both", version_extractor=_
                       nvd_api_key=None, target_version=None, results_limit=20, fetch_limit=2000,
                       include_kev_epss=True, psirt_os_type=None, psirt_product=None,
                       cisco_psirt_client_id=None, cisco_psirt_client_secret=None,
-                      release_notes_max_trains=None, release_notes_limit=None):
+                      release_notes_max_trains=None, release_notes_limit=None,
+                      release_notes_resolved_within_days=None):
     """
     Cisco IOS XE / Catalyst 9300 のバグを、NVD（CVE）+ Cisco PSIRT / IOS XEリリースノート
     （Catalyst 9300 の Open / Resolved Caveats、CSCの一般バグ）の指定した組み合わせで集め、
@@ -3923,6 +3933,7 @@ def search_iosxe_bugs(nvd_keyword='"IOS XE"', source="both", version_extractor=_
     if source in ("both", "release_notes"):
         all_rows += collect_iosxe_release_note_rows(
             target_version=target_version, max_trains=release_notes_max_trains, limit=release_notes_limit,
+            resolved_within_days=release_notes_resolved_within_days,
             translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
             groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
         )

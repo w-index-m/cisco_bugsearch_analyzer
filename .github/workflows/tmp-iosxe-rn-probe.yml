@@ -19,6 +19,8 @@ jobs:
         run: |
           python - <<'PY'
           import os, time, collections, analyzer as a
+          f=a.collect_iosxe_release_note_rows(resolved_within_days=365)
+          print("FILTERED", len(f), collections.Counter("open" if "未修正" in r["versions"] else "resolved" for r in f), "nodate", sum(1 for r in f if not r["date"]))
           t=time.time(); rows=a.fetch_iosxe_release_note_rows()
           print("FULL", len(rows), f"{time.time()-t:.0f}s", "nodate", sum(1 for r in rows if not r["date"]))
           print("STATUS", collections.Counter("open" if "未修正" in r["versions"] else "resolved" for r in rows))
@@ -27,7 +29,7 @@ jobs:
           print("LIVE4", len(live), f"{time.time()-t:.0f}s")
           t=time.time(); one=a.collect_iosxe_release_note_rows(target_version="17.3.4")
           print("TARGET173", len(one), f"{time.time()-t:.0f}s")
-          kw=dict(nvd_api_key=os.environ["NVD_API_KEY"], results_limit=200, include_kev_epss=False,
+          kw=dict(nvd_api_key=os.environ["NVD_API_KEY"], results_limit=200, include_kev_epss=False, release_notes_resolved_within_days=365,
                   cisco_psirt_client_id=os.environ["PSIRT_CLIENT_ID"], cisco_psirt_client_secret=os.environ["PSIRT_CLIENT_SECRET"])
           for name, k in (("cat9300", dict(nvd_keyword='"Catalyst 9300"', psirt_product="Cisco Catalyst 9300")),
                           ("iosxe", dict(nvd_keyword='"IOS XE"', psirt_os_type="iosxe", psirt_product="Cisco IOS XE"))):
