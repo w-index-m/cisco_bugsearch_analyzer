@@ -85,8 +85,10 @@ TARGETS = [
     {
         "key": "catalyst9300",
         "label": "Catalyst 9300",
-        "collect": lambda keys: analyzer.search_vendor_bugs_with_psirt(
-            nvd_keyword='"Catalyst 9300"', translate_engine="groq",
+        # NVD（CVE）+ Cisco PSIRT に加え、Catalyst 9300 のリリースノート（IOS XE 17.x系）の
+        # Open / Resolved Caveats（CVEにならない一般バグ CSCxxNNNNN）も集める（全系統で200件強）
+        "collect": lambda keys: analyzer.search_iosxe_bugs(
+            nvd_keyword='"Catalyst 9300"', source="both", translate_engine="groq",
             nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
             groq_api_key=keys["groq"], open_router_api_key=keys["openrouter"],
             results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,
@@ -97,8 +99,9 @@ TARGETS = [
     {
         "key": "iosxe",
         "label": "Cisco IOS XE",
-        "collect": lambda keys: analyzer.search_vendor_bugs_with_psirt(
-            nvd_keyword='"IOS XE"', translate_engine="groq",
+        # Catalyst 9300 と同じリリースノートの Open / Resolved Caveats も合流させる
+        "collect": lambda keys: analyzer.search_iosxe_bugs(
+            nvd_keyword='"IOS XE"', source="both", translate_engine="groq",
             nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
             groq_api_key=keys["groq"], open_router_api_key=keys["openrouter"],
             results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,

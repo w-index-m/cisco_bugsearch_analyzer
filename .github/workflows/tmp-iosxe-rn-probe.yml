@@ -5,23 +5,33 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
-      - run: |
-          python3 - <<'PY'
-          import urllib.request, re
-          t2 = lambda h: re.sub(r"\s+"," ",re.sub("<[^>]+>"," ",h)).strip()
-          for v in (18, 3):
-              u=f"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-{v}/release_notes/ol-17-{v}-9300.html"
-              with urllib.request.urlopen(u, timeout=30) as r: p=r.read().decode("utf-8","replace")
-              print("#### 17.%d" % v)
-              print("META", re.findall(r'<meta name="date"[^>]*>', p)[:2])
-              for m in re.finditer(r'>\s*((?:Open|Resolved) Caveats[^<]{0,80})<', p):
-                  print("SEC", m.start(), m.group(1).strip())
-              for m in re.finditer(r'(?i)(release date|first published|released on|available on)', p):
-                  print("DT", t2(p[max(0,m.start()-200):m.start()+300])[:300]); 
-              tabs=[t2(m.group(1))[:200] for m in re.finditer(r'<tr[^>]*>(.*?)</tr>', p, re.S) if re.search(r'(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, 20\d\d', m.group(1))]
-              print("DATEROWS", len(tabs)); [print("DR", x) for x in tabs[:6]]
-              rows=[m for m in re.finditer(r'<tr[^>]*>(.*?)</tr>', p, re.S) if "CSC" in m.group(1)]
-              print("ROWPOS", [m.start() for m in rows][:12])
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          PSIRT_CLIENT_ID: ${{ secrets.PSIRT_CLIENT_ID }}
+          PSIRT_CLIENT_SECRET: ${{ secrets.PSIRT_CLIENT_SECRET }}
+        run: |
+          python - <<'PY'
+          import os, time, collections, analyzer as a
+          t=time.time(); rows=a.fetch_iosxe_release_note_rows()
+          print("FULL", len(rows), f"{time.time()-t:.0f}s", "nodate", sum(1 for r in rows if not r["date"]))
+          print("STATUS", collections.Counter("open" if "未修正" in r["versions"] else "resolved" for r in rows))
+          for r in rows[:4]+rows[-2:]: print("ROW", r["date"], r["id"], r["versions"][:90], "|", r["headline_en"][:60])
+          t=time.time(); live=a.collect_iosxe_release_note_rows(max_trains=4, limit=30)
+          print("LIVE4", len(live), f"{time.time()-t:.0f}s")
+          t=time.time(); one=a.collect_iosxe_release_note_rows(target_version="17.3.4")
+          print("TARGET173", len(one), f"{time.time()-t:.0f}s")
+          kw=dict(nvd_api_key=os.environ["NVD_API_KEY"], results_limit=200, include_kev_epss=False,
+                  cisco_psirt_client_id=os.environ["PSIRT_CLIENT_ID"], cisco_psirt_client_secret=os.environ["PSIRT_CLIENT_SECRET"])
+          for name, k in (("cat9300", dict(nvd_keyword='"Catalyst 9300"', psirt_product="Cisco Catalyst 9300")),
+                          ("iosxe", dict(nvd_keyword='"IOS XE"', psirt_os_type="iosxe", psirt_product="Cisco IOS XE"))):
+              t=time.time(); r=a.search_iosxe_bugs(source="both", **k, **kw)
+              print("CACHE", name, len(r) if isinstance(r, list) else r, f"{time.time()-t:.0f}s",
+                    collections.Counter(x["source"].split(" ")[0] for x in r) if isinstance(r, list) else "")
           PY
