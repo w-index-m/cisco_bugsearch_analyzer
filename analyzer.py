@@ -18,6 +18,7 @@ from html import unescape
 from datetime import datetime, date as _date
 from functools import wraps
 from urllib.parse import quote
+import urllib.request
 
 import pandas as pd
 import requests
@@ -3485,6 +3486,248 @@ def collect_panos_known_issue_rows(target_version=None, trains=PANOS_TRACKED_TRA
                 groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
             )
     return rows
+
+
+# ==================== Cisco NX-OS リリースノート（Open / Resolved Issues） ====================
+#
+# CVEにならないCiscoの一般バグ（CSCxxNNNNN）は、本来は保守契約が必要なBug APIでしか
+# 取れないが、Nexus 9000 の各リリースノート（cisco.com の公開HTML）には、その版の
+# 「Open Issues（未修正）」「Resolved Issues（修正済み）」がバグIDと見出しの表で
+# 載っている。ここから集めることで、契約なしでも一般バグを一覧に出せる。
+#
+# cisco.com はブラウザを装ったUser-Agentや独自のUser-Agentを403で弾く一方、
+# Python標準（urllib）のUser-Agentのままなら取得できることをGitHub Actionsで
+# 確認したため、ここでは urllib を素のまま使う（ヘッダーを足さないこと）。
+# 取得できなくなった場合も例外にせず空リストを返し、CVE側の収集には影響させない。
+NXOS_RN_INDEX_URL = (
+    "https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/"
+    "products-release-notes-list.html"
+)
+NXOS_RN_BASE = "https://www.cisco.com"
+# 追跡するNX-OSトレイン（10.3系以降。古いトレインは外し、新トレインは追加する）
+NXOS_TRACKED_TRAINS = ("10.3", "10.4", "10.5", "10.6", "10.7")
+
+_NXOS_RN_LINK_RE = re.compile(
+    r'<a[^>]+href="(/c/en/us/td/docs/dcn/nx-os/nexus9000/\d+x/release-notes/[^"]+\.html)"[^>]*>(.*?)</a>', re.S
+)
+_NXOS_RN_RELEASE_RE = re.compile(r'Release\s+((\d+)\.(\d+)\(([^)]+)\)\s*[A-Za-z]?)')
+_NXOS_RN_SECTION_RE = re.compile(r'>\s*(Open Issues|Resolved Issues|Known Issues)\s*<', re.I)
+_NXOS_RN_TR_RE = re.compile(r'<tr[^>]*>(.*?)</tr>', re.S)
+_NXOS_RN_TD_RE = re.compile(r'<t[dh][^>]*>(.*?)</t[dh]>', re.S)
+_NXOS_RN_BUG_ID_RE = re.compile(r'^CSC[a-z]{2}\d{5}$')
+_NXOS_RN_META_DATE_RE = re.compile(r'<meta name="date" content="[A-Za-z]{3} ([A-Za-z]{3}) (\d{1,2}) [\d:]+ \w+ (\d{4})"')
+
+
+def _nxos_release_sort_key(release):
+    """'10.4(7)M' -> (10, 4, 7, 'M') のような並べ替え用キー"""
+    m = re.match(r'(\d+)\.(\d+)\((\d+)([a-z]*)\)\s*([A-Za-z]?)', release or "")
+    if not m:
+        return (0, 0, 0, "", "")
+    return (int(m.group(1)), int(m.group(2)), int(m.group(3)), m.group(4), m.group(5))
+
+
+def parse_nxos_release_note_index(html, trains=NXOS_TRACKED_TRAINS):
+    """リリースノート一覧ページから [(トレイン '10.4', 版 '10.4(7)M', URL), ...] を返す"""
+    pages = {}
+    for href, text in _NXOS_RN_LINK_RE.findall(html):
+        m = _NXOS_RN_RELEASE_RE.search(_html_fragment_to_text(text))
+        if not m:
+            continue
+        train = f"{m.group(2)}.{m.group(3)}"
+        if train not in trains:
+            continue
+        release = re.sub(r'\s+', '', m.group(1))
+        pages.setdefault(release, (train, release, NXOS_RN_BASE + href))
+    return sorted(pages.values(), key=lambda p: _nxos_release_sort_key(p[1]))
+
+
+def _nxos_release_date(html):
+    """「Release X became available.」の行の日付（無ければページのmeta date）を YYYY-MM-DD で返す"""
+    candidates = []
+    for tr in _NXOS_RN_TR_RE.findall(html):
+        if "became available" in tr:
+            cells = _NXOS_RN_TD_RE.findall(tr)
+            if cells:
+                candidates.append(_html_fragment_to_text(cells[0]))
+            break
+    meta = _NXOS_RN_META_DATE_RE.search(html)
+    if meta:
+        candidates.append(f"{meta.group(1)} {meta.group(2)}, {meta.group(3)}")
+    for text in candidates:
+        for fmt in ("%B %d, %Y", "%b %d, %Y"):
+            try:
+                return datetime.strptime(text.strip(), fmt).strftime("%Y-%m-%d")
+            except ValueError:
+                continue
+    return None
+
+
+def parse_nxos_release_note_html(html):
+    """
+    1つのリリースノートのHTMLから [(バグID, 見出し, 'open' | 'resolved'), ...] を返す。
+    表は「バグID / 見出し」の2列。どの節の表かは、その行より前にある最後の
+    「Open Issues」「Resolved Issues」見出しで判定する（目次の同名リンクは本文より前に
+    あるため、最後の見出しを使えば本文側の節になる）。
+    """
+    sections = [(m.start(), m.group(1).lower()) for m in _NXOS_RN_SECTION_RE.finditer(html)]
+    bugs = []
+    for m in _NXOS_RN_TR_RE.finditer(html):
+        cells = _NXOS_RN_TD_RE.findall(m.group(1))
+        if len(cells) < 2:
+            continue
+        bug_id = _html_fragment_to_text(cells[0])
+        if not _NXOS_RN_BUG_ID_RE.match(bug_id):
+            continue
+        headline = _html_fragment_to_text(cells[1])
+        if not headline:
+            continue
+        preceding = [name for pos, name in sections if pos < m.start()]
+        section = "resolved" if preceding and preceding[-1].startswith("resolved") else "open"
+        bugs.append((bug_id, headline, section))
+    return bugs
+
+
+def _fetch_cisco_doc_html(url, timeout=30):
+    """cisco.com のドキュメントを取得する（上記の理由で urllib を素のまま使う）"""
+    with urllib.request.urlopen(url, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def fetch_nxos_release_note_rows(trains=NXOS_TRACKED_TRAINS, max_pages_per_train=None, timeout=30, delay=1.0):
+    """
+    Nexus 9000 のリリースノートから、追跡トレインの Open / Resolved Issues を集め、
+    バグIDごとに1行へまとめて返す。同じバグが複数の版・トレインに載る場合は、
+    トレインごとに「修正済み: 修正された版」または「未修正（最新の確認版）」を並べる。
+    日付は、修正済みなら修正された版、未修正なら最初に載った版のリリース日。
+    max_pages_per_train を指定すると、各トレインの新しい版から指定数のページだけを読む
+    （ライブ検索で待ち時間を抑えるため。日次収集では全ページを読む）。
+    """
+    try:
+        index_html = _fetch_cisco_doc_html(NXOS_RN_INDEX_URL, timeout=timeout)
+    except Exception:
+        return []
+    pages = parse_nxos_release_note_index(index_html, trains=trains)
+    if max_pages_per_train:
+        by_train = {}
+        for p in pages:
+            by_train.setdefault(p[0], []).append(p)
+        pages = sorted(
+            [p for ps in by_train.values() for p in ps[-max_pages_per_train:]],
+            key=lambda p: _nxos_release_sort_key(p[1]),
+        )
+
+    bugs = {}
+    for i, (train, release, url) in enumerate(pages):
+        if i > 0:
+            time.sleep(delay)
+        try:
+            html = _fetch_cisco_doc_html(url, timeout=timeout)
+        except Exception:
+            continue
+        date = _nxos_release_date(html)
+        for bug_id, headline, section in parse_nxos_release_note_html(html):
+            b = bugs.setdefault(bug_id, {"headline": headline, "trains": {}, "url": url,
+                                         "open_date": None, "resolved_date": None})
+            t = b["trains"].setdefault(train, {"open": [], "resolved": []})
+            t[section].append(release)
+            if section == "resolved":
+                b["headline"], b["url"] = headline, url
+                b["resolved_date"] = max(filter(None, [b["resolved_date"], date]), default=None)
+            elif b["open_date"] is None:
+                b["open_date"] = date
+                if not b["trains"][train]["resolved"]:
+                    b["url"] = url
+
+    rows = []
+    for bug_id, b in bugs.items():
+        parts = []
+        any_open = False
+        for train in sorted(b["trains"], key=lambda t: tuple(int(x) for x in t.split("."))):
+            t = b["trains"][train]
+            if t["resolved"]:
+                parts.append(f"NX-OS {train}系 / 修正済み: {', '.join(dict.fromkeys(t['resolved']))}")
+            else:
+                any_open = True
+                parts.append(f"NX-OS {train}系 / 未修正（{t['open'][-1]} 時点）")
+        rows.append({
+            "source": "NX-OS リリースノート",
+            "id": bug_id,
+            "headline_en": b["headline"],
+            "headline_ja": "",
+            "versions": " | ".join(parts),
+            "product": "NX-OS",
+            "url": b["url"],
+            "date": (b["open_date"] if any_open else None) or b["resolved_date"] or b["open_date"],
+            "cvss": None,
+            "kev": None,
+            "epss": None,
+        })
+    return sort_bug_rows_by_date_desc(rows)
+
+
+def collect_nxos_release_note_rows(target_version=None, trains=NXOS_TRACKED_TRAINS, max_pages_per_train=None,
+                                    limit=None, translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
+                                    groq_api_key=None, open_router_api_key=None):
+    """
+    fetch_nxos_release_note_rows() の結果を、対象バージョン指定時はそのトレイン
+    （例: 10.4(3)F → 10.4系）に絞り、新しい順に limit 件まで翻訳して返す。
+    """
+    if target_version:
+        m = re.match(r'\s*(\d+)\.(\d+)', target_version)
+        if m:
+            trains = (f"{m.group(1)}.{m.group(2)}",)
+    rows = fetch_nxos_release_note_rows(trains=trains, max_pages_per_train=max_pages_per_train)
+    if limit:
+        rows = rows[:limit]
+    if translate_engine:
+        for i, r in enumerate(rows):
+            if i > 0:
+                time.sleep(0.3)
+            r["headline_ja"] = translate_headline(
+                r["headline_en"], engine=translate_engine,
+                deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+            )
+    return rows
+
+
+def search_nxos_bugs(nvd_keyword='NX-OS NXOS "Cisco Nexus"', source="both",
+                     translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
+                     groq_api_key=None, open_router_api_key=None,
+                     nvd_api_key=None, target_version=None, results_limit=20, fetch_limit=2000,
+                     include_kev_epss=True, cisco_psirt_client_id=None, cisco_psirt_client_secret=None,
+                     release_notes_pages_per_train=None, release_notes_limit=None):
+    """
+    Cisco NX-OS のバグを、NVD（CVE）+ Cisco PSIRT / NX-OSリリースノート（CSCの一般バグ）
+    の指定した組み合わせで集め、日付の新しい順に返す。
+
+    Args:
+        source: "both" | "nvd" | "release_notes"
+    """
+    all_rows = []
+    if source in ("both", "nvd"):
+        rows = search_vendor_bugs_with_psirt(
+            nvd_keyword, version_extractor=_extract_nxos_versions,
+            translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+            groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+            nvd_api_key=nvd_api_key, target_version=target_version, results_limit=results_limit,
+            fetch_limit=fetch_limit, include_kev_epss=include_kev_epss,
+            psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
+            cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
+        )
+        if isinstance(rows, dict) and "error" in rows:
+            # 日次収集はこのエラーを見てcvelistV5での補完に切り替えるため、
+            # PAN-OSと同じくNVD側の失敗はそのまま返す
+            return rows
+        all_rows += rows
+    if source in ("both", "release_notes"):
+        all_rows += collect_nxos_release_note_rows(
+            target_version=target_version, max_pages_per_train=release_notes_pages_per_train,
+            limit=release_notes_limit,
+            translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+            groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
+        )
+    return sort_bug_rows_by_date_desc(all_rows)
 
 
 def search_paloalto_bugs(nvd_keyword='"Palo Alto" PAN-OS', source="both",

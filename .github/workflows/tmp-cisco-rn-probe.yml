@@ -5,31 +5,31 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
       - run: |
-          python3 - <<'PY'
-          import urllib.request, re, time
-          B="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/"
-          pages=["104x/release-notes/cisco-nexus-9000-nxos-release-notes-1047.html",
-                 "106x/release-notes/cisco-nexus-9000-nxos-release-notes-1064M.html",
-                 "107x/release-notes/cisco-n9000-series-nxos-release-notes-1071F.html",
-                 "102x/release-notes/cisco-nexus-9000-nxos-release-notes-1029.html"]
-          for pth in pages:
-              with urllib.request.urlopen(B+pth, timeout=30) as r: p=r.read().decode("utf-8","replace")
-              print("#### PAGE", pth, len(p))
-              heads=[(m.start(), re.sub(r"\s+"," ",re.sub("<[^>]+>","",m.group(1))).strip()) for m in re.finditer(r'<h[1-6][^>]*>(.*?)</h[1-6]>', p, re.S)]
-              for pos,t in heads:
-                  if re.search(r"issue|bug|caveat|defect", t, re.I): print("HEAD", pos, t[:80])
-              shown=0
-              for m in re.finditer(r'<tr[^>]*>(.*?)</tr>', p, re.S):
-                  tr=m.group(1)
-                  if "bugsearch/bug/CSC" not in tr or "Added the defect" in tr: continue
-                  cells=re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)
-                  sec=[t for pos,t in heads if pos<m.start()][-1:] 
-                  if shown<4 or shown%25==0:
-                      print("ROW", sec, "|", " || ".join(re.sub(r"\s+"," ",re.sub("<[^>]+>"," ",c)).strip()[:160] for c in cells))
-                  shown+=1
-              print("ROWS total", shown)
-              time.sleep(1)
+          python - <<'PY'
+          import time, collections, analyzer as a
+          from urllib.request import urlopen
+          idx = a._fetch_cisco_doc_html(a.NXOS_RN_INDEX_URL)
+          pages = a.parse_nxos_release_note_index(idx)
+          print("PAGES", len(pages), collections.Counter(p[0] for p in pages))
+          for tr, rel, url in pages:
+              h = a._fetch_cisco_doc_html(url); b = a.parse_nxos_release_note_html(h)
+              print("PG", rel, a._nxos_release_date(h), "open", sum(1 for x in b if x[2]=="open"), "resolved", sum(1 for x in b if x[2]=="resolved"))
+              time.sleep(0.5)
+          t = time.time(); rows = a.fetch_nxos_release_note_rows()
+          print("FULL", len(rows), f"{time.time()-t:.0f}s")
+          print("STATUS", collections.Counter("open" if "未修正" in r["versions"] else "resolved" for r in rows))
+          print("NODATE", sum(1 for r in rows if not r["date"]))
+          for r in rows[:5] + rows[-2:]: print("ROW", r["date"], r["id"], r["versions"][:110], "|", r["headline_en"][:70])
+          t = time.time(); live = a.fetch_nxos_release_note_rows(max_pages_per_train=2)
+          print("LIVE2", len(live), f"{time.time()-t:.0f}s")
+          t = time.time(); one = a.collect_nxos_release_note_rows(target_version="10.4(3)F", max_pages_per_train=2)
+          print("TARGET104", len(one), f"{time.time()-t:.0f}s")
           PY
