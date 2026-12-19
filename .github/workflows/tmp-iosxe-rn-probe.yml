@@ -1,0 +1,27 @@
+name: tmp iosxe release notes probe
+on:
+  push:
+    branches: [claude/test-uaolb3]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import urllib.request, re
+          t2 = lambda h: re.sub(r"\s+"," ",re.sub("<[^>]+>"," ",h)).strip()
+          for v in (18, 3):
+              u=f"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-{v}/release_notes/ol-17-{v}-9300.html"
+              with urllib.request.urlopen(u, timeout=30) as r: p=r.read().decode("utf-8","replace")
+              print("#### 17.%d" % v)
+              print("META", re.findall(r'<meta name="date"[^>]*>', p)[:2])
+              for m in re.finditer(r'>\s*((?:Open|Resolved) Caveats[^<]{0,80})<', p):
+                  print("SEC", m.start(), m.group(1).strip())
+              for m in re.finditer(r'(?i)(release date|first published|released on|available on)', p):
+                  print("DT", t2(p[max(0,m.start()-200):m.start()+300])[:300]); 
+              tabs=[t2(m.group(1))[:200] for m in re.finditer(r'<tr[^>]*>(.*?)</tr>', p, re.S) if re.search(r'(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, 20\d\d', m.group(1))]
+              print("DATEROWS", len(tabs)); [print("DR", x) for x in tabs[:6]]
+              rows=[m for m in re.finditer(r'<tr[^>]*>(.*?)</tr>', p, re.S) if "CSC" in m.group(1)]
+              print("ROWPOS", [m.start() for m in rows][:12])
+          PY
