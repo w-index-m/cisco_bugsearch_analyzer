@@ -23,6 +23,7 @@ Cisco のバグ情報（CSV/Excel）だけでなく、F5 BIG-IP / Palo Alto (PAN
 - 🔥 **Palo Alto (PAN-OS)** / 🛡️ **FortiGate (FortiOS)** / 🔀 **Catalyst 9300** / 🖥️ **Cisco IOS XE** / 🗄️ **Cisco NX-OS（Nexus）** バグ検索 - NVDキーワード検索（スペース区切りでOR、ダブルクォートでAND句）。対象バージョンを指定すると影響有無を判定
 - 🔥 **PAN-OS Known Issues（リリースノート）** - Palo Alto はNVDのCVEに加え、公式リリースノートの Known Issues（CVEにならない一般不具合 PAN-XXXXXX）をサポート中の各トレイン（10.2 / 11.1 / 11.2 / 12.1 / 12.2）から自動収集し、未修正/修正済みバージョン付きで合流表示
 - 🗄️ **NX-OS Open / Resolved Issues（リリースノート）** - Cisco NX-OS はNVD・Cisco PSIRTに加え、Nexus 9000 の公式リリースノート（10.3〜10.7系）の Open / Resolved Issues（CVEにならない一般バグ CSCxxNNNNN）を自動収集し、系統ごとの未修正/修正済みの版付きで合流表示（日次収集では未修正は全件、修正済みは直近1年に修正版が出たもの）
+- 🖥️ **IOS XE Open / Resolved Caveats（リリースノート）** - Cisco IOS XE / Catalyst 9300 はNVD・Cisco PSIRTに加え、Catalyst 9300 の公式リリースノート（IOS XE 17.x系）の Open / Resolved Caveats（CVEにならない一般バグ CSCxxNNNNN）を自動収集し、系統ごとの未修正/修正済みの版付きで合流表示（最近の系統は数件ずつ、17.9〜17.14系は掲載なし）
 - ⚡ **6機種まとめて検索（並列実行）** - F5 / Palo Alto / FortiGate / Catalyst 9300 / Cisco IOS XE / Cisco NX-OS を並列でNVD検索し、待ち時間を短縮
 - 🛡️ **KEV / EPSS 表示** - CISA KEV（実際に悪用が確認された既知の脆弱性）と FIRST EPSS（悪用予測確率スコア）を各CVE行に自動付与し、CVSSだけに頼らない優先度判断が可能
 - 📇 **Cisco PSIRT openVuln API 連携（任意）** - `PSIRT_CLIENT_ID` / `PSIRT_CLIENT_SECRET` を設定すると、Catalyst 9300 / Cisco IOS XE / Cisco NX-OS の検索でCisco公式セキュリティアドバイザリ（NVDより早く出ることが多い）もNVD結果に自動合流表示
