@@ -5,27 +5,33 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          python3 - <<'PY'
-          import re, analyzer_stub
-          PY
-        continue-on-error: true
-      - run: |
-          python3 - <<'PY'
-          import re, urllib.request
-          B="https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/"
-          for pth in ["104x/release-notes/cisco-nexus-9000-nxos-release-notes-1048.html", "103x/release-notes/cisco-nexus-9000-nxos-release-notes-10311.html"]:
-              with urllib.request.urlopen(B+pth, timeout=30) as r: p=r.read().decode("utf-8","replace")
-              ids=set(re.findall(r"CSC[a-z]{2}\d{5}", p))
-              print("#### PAGE", pth, len(p), "CSC ids", len(ids))
-              for kw in ["Open Issues","Resolved Issues","Known Issues","Bug Search","bugsearch","Caveat"]:
-                  print("KW", kw, [m.start() for m in re.finditer(kw, p)][:6])
-              i=p.find("CSC"); 
-              if i>0: print("CTX", re.sub(r"\s+"," ",p[max(0,i-1500):i+600]))
-              txt=re.sub(r"\s+"," ",re.sub("<[^>]+>"," ",p))
-              j=txt.find("Open Issues", txt.find("Open Issues")+20)
-              print("TXT", txt[j-200:j+900] if j>0 else txt[:0])
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PSIRT_CLIENT_ID: ${{ secrets.PSIRT_CLIENT_ID }}
+          PSIRT_CLIENT_SECRET: ${{ secrets.PSIRT_CLIENT_SECRET }}
+        run: |
+          python - <<'PY'
+          import os, time, collections, analyzer as a
+          t=time.time()
+          live=a.search_nxos_bugs(source="release_notes", translate_engine="groq", groq_api_key=os.environ["GROQ_API_KEY"],
+              release_notes_pages_per_train=2, release_notes_limit=50)
+          print("LIVE_RN", len(live), f"{time.time()-t:.0f}s", "translated", sum(1 for r in live if r["headline_ja"] and r["headline_ja"]!=r["headline_en"]))
+          for r in live[:3]: print("ROW", r["date"], r["id"], r["versions"][:80], "|", r["headline_ja"][:50])
+          t=time.time()
+          both=a.search_nxos_bugs(source="both", nvd_api_key=os.environ["NVD_API_KEY"], results_limit=200,
+              cisco_psirt_client_id=os.environ["PSIRT_CLIENT_ID"], cisco_psirt_client_secret=os.environ["PSIRT_CLIENT_SECRET"],
+              release_notes_resolved_within_days=365, include_kev_epss=False)
+          print("CACHE_BOTH", len(both) if isinstance(both, list) else both, f"{time.time()-t:.0f}s")
+          if isinstance(both, list):
+              print("BY_SOURCE", collections.Counter(r["source"].split(" ")[0] for r in both))
+              rn=[r for r in both if r["source"].startswith("NX-OS")]
+              print("RN_STATUS", collections.Counter("open" if "未修正" in r["versions"] else "resolved" for r in rn))
           PY

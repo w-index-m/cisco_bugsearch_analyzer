@@ -15,7 +15,7 @@ import zipfile
 import concurrent.futures
 import xml.etree.ElementTree as ET
 from html import unescape
-from datetime import datetime, date as _date
+from datetime import datetime, timedelta, date as _date
 from functools import wraps
 from urllib.parse import quote
 import urllib.request
@@ -3578,7 +3578,8 @@ def parse_nxos_release_note_html(html):
         bug_id = _html_fragment_to_text(cells[0])
         if not _NXOS_RN_BUG_ID_RE.match(bug_id):
             continue
-        headline = _html_fragment_to_text(cells[1])
+        # 古い版のページは見出しに「Headline:」が付いていることがある
+        headline = re.sub(r'^Headline:\s*', '', _html_fragment_to_text(cells[1]), flags=re.I)
         if not headline:
             continue
         preceding = [name for pos, name in sections if pos < m.start()]
@@ -3666,17 +3667,24 @@ def fetch_nxos_release_note_rows(trains=NXOS_TRACKED_TRAINS, max_pages_per_train
 
 
 def collect_nxos_release_note_rows(target_version=None, trains=NXOS_TRACKED_TRAINS, max_pages_per_train=None,
-                                    limit=None, translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
+                                    limit=None, resolved_within_days=None,
+                                    translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
                                     groq_api_key=None, open_router_api_key=None):
     """
     fetch_nxos_release_note_rows() の結果を、対象バージョン指定時はそのトレイン
     （例: 10.4(3)F → 10.4系）に絞り、新しい順に limit 件まで翻訳して返す。
+    resolved_within_days を指定すると、修正済みのバグはその日数以内に修正版が出たものだけ
+    残す（未修正のバグは全て残す）。全トレインでは1100件を超え、翻訳の無料枠を
+    一度に使い切ってしまうため、日次収集ではこれで件数を抑える。
     """
     if target_version:
         m = re.match(r'\s*(\d+)\.(\d+)', target_version)
         if m:
             trains = (f"{m.group(1)}.{m.group(2)}",)
     rows = fetch_nxos_release_note_rows(trains=trains, max_pages_per_train=max_pages_per_train)
+    if resolved_within_days:
+        cutoff = (_date.today() - timedelta(days=resolved_within_days)).isoformat()
+        rows = [r for r in rows if "未修正" in r["versions"] or (r.get("date") or "") >= cutoff]
     if limit:
         rows = rows[:limit]
     if translate_engine:
@@ -3696,7 +3704,8 @@ def search_nxos_bugs(nvd_keyword='NX-OS NXOS "Cisco Nexus"', source="both",
                      groq_api_key=None, open_router_api_key=None,
                      nvd_api_key=None, target_version=None, results_limit=20, fetch_limit=2000,
                      include_kev_epss=True, cisco_psirt_client_id=None, cisco_psirt_client_secret=None,
-                     release_notes_pages_per_train=None, release_notes_limit=None):
+                     release_notes_pages_per_train=None, release_notes_limit=None,
+                     release_notes_resolved_within_days=None):
     """
     Cisco NX-OS のバグを、NVD（CVE）+ Cisco PSIRT / NX-OSリリースノート（CSCの一般バグ）
     の指定した組み合わせで集め、日付の新しい順に返す。
@@ -3723,7 +3732,7 @@ def search_nxos_bugs(nvd_keyword='NX-OS NXOS "Cisco Nexus"', source="both",
     if source in ("both", "release_notes"):
         all_rows += collect_nxos_release_note_rows(
             target_version=target_version, max_pages_per_train=release_notes_pages_per_train,
-            limit=release_notes_limit,
+            limit=release_notes_limit, resolved_within_days=release_notes_resolved_within_days,
             translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
             groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
         )

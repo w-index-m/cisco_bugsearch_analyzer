@@ -1182,6 +1182,13 @@ st.caption(
     "比べ、待ち時間が『6件の合計』ではなく『一番遅い1件』に近くなります。"
     "各セクションの検索キーワード・対象バージョンの入力欄はそのまま使われます。"
 )
+# NX-OSリリースノート（CSCの一般バグ）の収集元セレクトと、ライブ検索時の読み込み量。
+# 全ページ（約36ページ・1100件超）を毎回読んで翻訳すると遅いため、ライブ検索では
+# 各トレインの新しい2版だけを読み、新しい順に50件まで表示する（全体は日次収集のキャッシュ）
+_NXOS_SOURCE_MAP = {"両方": "both", "NVDのみ": "nvd", "NX-OSリリースノートのみ": "release_notes"}
+NXOS_LIVE_RN_PAGES_PER_TRAIN = 2
+NXOS_LIVE_RN_LIMIT = 50
+
 _COMBO_LABELS = {
     "f5": "F5 BIG-IP", "paloalto": "Palo Alto (PAN-OS)", "fortigate": "FortiGate (FortiOS)",
     "catalyst9300": "Catalyst 9300", "iosxe": "Cisco IOS XE", "nxos": "Cisco NX-OS",
@@ -1279,15 +1286,16 @@ if st.button("🚀 6機種をまとめて検索（並列実行）", key="combo_v
                 psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
                 cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
             )),
-            "nxos": (analyzer.search_vendor_bugs_with_psirt, dict(
+            "nxos": (analyzer.search_nxos_bugs, dict(
                 nvd_keyword=st.session_state.get("nxos_keyword", "NX-OS NXOS \"Cisco Nexus\""),
-                version_extractor=analyzer._extract_nxos_versions,
+                source=_NXOS_SOURCE_MAP[st.session_state.get("nxos_source", "両方")],
+                release_notes_pages_per_train=NXOS_LIVE_RN_PAGES_PER_TRAIN,
+                release_notes_limit=NXOS_LIVE_RN_LIMIT,
                 translate_engine=translation_engine_key,
                 deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
                 groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                 nvd_api_key=get_secret("NVD_API_KEY") or st.session_state.get("nxos_nvd_api_key_input") or None,
                 target_version=st.session_state.get("nxos_target_version") or None,
-                psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
                 cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
             )),
         }, on_done=lambda k, r, d, t: _combo_on_done(k, r, d, t, _combo_progress, _combo_started, _combo_done_area))
@@ -1382,7 +1390,8 @@ st.markdown("---")
 
 def render_vendor_bug_search(title, icon, session_key, default_keyword, version_placeholder="例: 11.1.2",
                               official_links=None, psirt_os_type=None, psirt_product=None, fortiguard=False,
-                              panos_release_notes=False, extra_note=None, version_extractor=None):
+                              panos_release_notes=False, extra_note=None, version_extractor=None,
+                              nxos_release_notes=False):
     """
     Palo Alto / FortiGate 等、F5のような個別バグIDページの公開トラッカーが
     確認できていないベンダー向けの、NVDベースのバグ検索UIを描画する共通関数。
@@ -1402,6 +1411,9 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
         本文に"FortiGate"/"FortiOS"を含むものを合流させる収集元セレクトを表示する。
     panos_release_notes: Trueにすると、NVD検索結果にPAN-OSリリースノートの
         Known Issues（CVEではない一般不具合 PAN-XXXXXX、修正済みバージョン付き）を
+        合流させる収集元セレクトを表示する。
+    nxos_release_notes: Trueにすると、NVD・Cisco PSIRTの結果に、Nexus 9000 の
+        リリースノートの Open / Resolved Issues（CVEではない一般バグ CSCxxNNNNN）を
         合流させる収集元セレクトを表示する。
     extra_note: 指定すると、official_linksの案内ボックスの後に追加のst.info()を
         表示する（このベンダー固有の注意事項がある場合に使う）。
@@ -1429,6 +1441,14 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
             "合流表示します。各項目には未修正/修正済みバージョンが付きます。リリース日の"
             "情報が無いため、表では日付「不明」として末尾に並びます（表の絞り込み欄に"
             "「PAN-」や「未修正」と入れると、この項目だけに絞り込めます）。"
+        )
+    if nxos_release_notes:
+        st.caption(
+            "🔗 Nexus 9000 のリリースノート（cisco.com）にある Open Issues / Resolved Issues "
+            "（CVEではない一般バグ CSCxxNNNNN）も合流表示します。各項目には系統ごとの"
+            "未修正/修正済みの版が付き、日付は修正版（未修正なら最初に載った版）のリリース日です。"
+            "ライブ検索では各系統の新しい2版だけを読み込みます（全体は毎日の自動収集分に入ります）。"
+            "表の絞り込み欄に「CSC」や「未修正」と入れると、この項目だけに絞り込めます。"
         )
     if official_links:
         links_md = "\n".join(f"- {label}: {url}" for label, url in official_links)
@@ -1462,6 +1482,10 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
         source = st.selectbox(
             "収集元", options=["両方", "NVDのみ", "PAN-OSリリースノートのみ"], key=f"{session_key}_source"
         )
+    elif nxos_release_notes:
+        source = st.selectbox(
+            "収集元", options=list(_NXOS_SOURCE_MAP), key=f"{session_key}_source"
+        )
 
     nvd_api_key = get_secret("NVD_API_KEY") or st.text_input(
         "NVD API キー（任意、無くても検索可・レート制限が緩和される）",
@@ -1491,6 +1515,18 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
                     groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
                     nvd_api_key=nvd_api_key or None,
                     target_version=target_version or None,
+                )
+            elif nxos_release_notes:
+                results = analyzer.search_nxos_bugs(
+                    nvd_keyword=keyword, source=_NXOS_SOURCE_MAP[source],
+                    release_notes_pages_per_train=NXOS_LIVE_RN_PAGES_PER_TRAIN,
+                    release_notes_limit=NXOS_LIVE_RN_LIMIT,
+                    translate_engine=translation_engine_key,
+                    deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
+                    groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
+                    nvd_api_key=nvd_api_key or None,
+                    target_version=target_version or None,
+                    cisco_psirt_client_id=cisco_psirt_client_id, cisco_psirt_client_secret=cisco_psirt_client_secret,
                 )
             else:
                 results = analyzer.search_vendor_bugs_with_psirt(
@@ -1561,9 +1597,11 @@ render_vendor_bug_search(
     "Cisco NX-OS（Nexus）バグ検索", "🗄️", "nxos", "NX-OS NXOS \"Cisco Nexus\"", version_placeholder="例: 10.4(3)F",
     official_links=[
         ("Cisco NX-OS Software セキュリティアドバイザリ", "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"),
+        ("Nexus 9000 シリーズ リリースノート（Open / Resolved Issues、バージョン別）", analyzer.NXOS_RN_INDEX_URL),
     ],
     psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
     version_extractor=analyzer._extract_nxos_versions,
+    nxos_release_notes=True,
 )
 
 st.markdown("**一般的な既知の問題を貼り付けて分析**")

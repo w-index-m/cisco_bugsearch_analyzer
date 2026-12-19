@@ -109,13 +109,16 @@ TARGETS = [
     {
         "key": "nxos",
         "label": "Cisco NX-OS (Nexus)",
-        "collect": lambda keys: analyzer.search_vendor_bugs_with_psirt(
-            nvd_keyword='NX-OS NXOS "Cisco Nexus"', version_extractor=analyzer._extract_nxos_versions, translate_engine="groq",
+        # NVD（CVE）+ Cisco PSIRT に加え、NX-OSリリースノートのOpen/Resolved Issues
+        # （CVEにならない一般バグ CSCxxNNNNN）も集める。修正済みは直近1年に修正版が
+        # 出たものだけ（未修正は全件）
+        "collect": lambda keys: analyzer.search_nxos_bugs(
+            nvd_keyword='NX-OS NXOS "Cisco Nexus"', source="both", translate_engine="groq",
             nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
             groq_api_key=keys["groq"], open_router_api_key=keys["openrouter"],
             results_limit=CACHE_RESULTS_LIMIT, fetch_limit=CACHE_FETCH_LIMIT,
-            psirt_os_type="nxos", psirt_product="Cisco NX-OS Software",
             cisco_psirt_client_id=keys["psirt_client_id"], cisco_psirt_client_secret=keys["psirt_client_secret"],
+            release_notes_resolved_within_days=365,
         ),
     },
 ]
