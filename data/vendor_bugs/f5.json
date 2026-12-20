@@ -1,6 +1,6 @@
 {
   "label": "F5 BIG-IP",
-  "generated_at": "2026-12-19T04:04:54+00:00",
+  "generated_at": "2026-12-20T03:55:57+00:00",
   "count": 402,
   "retention_days": 365,
   "rows": [
@@ -14,7 +14,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2780761.html",
       "date": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -26,7 +26,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2570453.html",
       "date": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -38,7 +38,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2752161.html",
       "date": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -50,7 +50,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2752129.html",
       "date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -62,7 +62,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736849.html",
       "date": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -74,7 +74,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707961.html",
       "date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -86,7 +86,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2773789.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -98,7 +98,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2773353.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -110,7 +110,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2773245.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -122,7 +122,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2771185.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -134,7 +134,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2759325.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -146,7 +146,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2759133.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -158,7 +158,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2752293.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -170,7 +170,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2750837.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -182,7 +182,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736341.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -194,7 +194,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2735793.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -206,7 +206,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2735021.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -218,7 +218,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2719829.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -230,7 +230,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2714565.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -242,7 +242,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707665.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -254,7 +254,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2695521.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -266,7 +266,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2692429.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -278,7 +278,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2691045.html",
       "date": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -302,7 +302,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2780897.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -314,7 +314,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2780725.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -326,7 +326,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2772585.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -338,7 +338,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2772493.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -350,7 +350,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2772473.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -362,7 +362,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2771745.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -374,7 +374,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2771581.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -386,7 +386,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2770321.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -398,7 +398,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2769657.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -410,7 +410,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2768921.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -422,7 +422,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2763337.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -434,7 +434,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2759569.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -446,7 +446,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2758433.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -458,7 +458,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2754429.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -470,7 +470,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2752797.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -482,7 +482,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2751713.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -494,7 +494,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2750949.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -506,7 +506,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2737397.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -518,7 +518,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2737305.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -530,7 +530,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2737261.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -542,7 +542,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736833.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -554,7 +554,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736517.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -566,7 +566,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736013.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -578,7 +578,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2734693.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -590,7 +590,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2734413.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -602,7 +602,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2734357.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -614,7 +614,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2734337.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -626,7 +626,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2734229.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -638,7 +638,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2733837.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -650,7 +650,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2733801.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -662,7 +662,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2733785.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -674,7 +674,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2732801.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -686,7 +686,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2723805.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -698,7 +698,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2719613.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -710,7 +710,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2715389.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -722,7 +722,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707765.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -734,7 +734,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707293.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -746,7 +746,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2695965.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -758,7 +758,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2694281.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -770,7 +770,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2694249.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -782,7 +782,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690865.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -794,7 +794,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690857.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -806,7 +806,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690757.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -818,7 +818,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2568437.html",
       "date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -842,9 +842,9 @@
       "date": "2026-12-09",
       "cvss": 9.8,
       "kev": true,
-      "epss": 0.1246,
+      "epss": 0.13865,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -856,7 +856,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2770357.html",
       "date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -868,7 +868,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2735165.html",
       "date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -892,7 +892,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2736453.html",
       "date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -904,7 +904,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2727501.html",
       "date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -916,7 +916,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2719645.html",
       "date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -928,7 +928,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2769097.html",
       "date": "2026-12-02",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -964,7 +964,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2719641.html",
       "date": "2026-11-19",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -978,7 +978,7 @@
       "kev": false,
       "epss": 0.00848,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -992,7 +992,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -1006,7 +1006,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -1020,7 +1020,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -1034,7 +1034,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -1048,7 +1048,7 @@
       "kev": false,
       "epss": 0.00765,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -1062,7 +1062,7 @@
       "kev": false,
       "epss": 0.00391,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1076,7 +1076,7 @@
       "kev": false,
       "epss": 0.00485,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1090,7 +1090,7 @@
       "kev": false,
       "epss": 0.00448,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1104,7 +1104,7 @@
       "kev": false,
       "epss": 0.00513,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -1118,7 +1118,7 @@
       "kev": false,
       "epss": 0.00513,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1130,7 +1130,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707865.html",
       "date": "2026-11-06",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1142,7 +1142,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2707837.html",
       "date": "2026-11-06",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1154,7 +1154,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2695537.html",
       "date": "2026-10-30",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1166,7 +1166,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2687717.html",
       "date": "2026-10-28",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1178,7 +1178,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690333.html",
       "date": "2026-10-23",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1202,7 +1202,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2693653.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1214,7 +1214,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2693549.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1226,7 +1226,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690677.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1238,7 +1238,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690389.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1250,7 +1250,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690357.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1262,7 +1262,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2690329.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1274,7 +1274,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2687781.html",
       "date": "2026-10-22",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1286,7 +1286,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2687673.html",
       "date": "2026-10-22",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1310,7 +1310,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2621657.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1322,7 +1322,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2602601.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1334,7 +1334,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2599241.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1346,7 +1346,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2570477.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1358,7 +1358,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567485.html",
       "date": "2026-10-21",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1394,7 +1394,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567693.html",
       "date": "2026-10-20",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1442,7 +1442,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2589617.html",
       "date": "2026-10-14",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1466,7 +1466,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2570321.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1478,7 +1478,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2568665.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1490,7 +1490,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2568469.html",
       "date": "2026-10-13",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1682,7 +1682,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567745.html",
       "date": "2026-10-10",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1694,7 +1694,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567669.html",
       "date": "2026-10-10",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -1790,7 +1790,7 @@
       "url": "https://cdn.f5.com/product/bugtracker/ID2567377.html",
       "date": "2026-10-09",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -2404,7 +2404,7 @@
       "kev": true,
       "epss": 0.66638,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "F5 Bug Tracker",
@@ -2478,7 +2478,7 @@
       "kev": false,
       "epss": 0.0028,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.1)",
@@ -2492,7 +2492,7 @@
       "kev": false,
       "epss": 0.00186,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2506,7 +2506,7 @@
       "kev": false,
       "epss": 0.00496,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -2520,7 +2520,7 @@
       "kev": false,
       "epss": 0.00533,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2534,7 +2534,7 @@
       "kev": false,
       "epss": 0.00499,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2548,7 +2548,7 @@
       "kev": false,
       "epss": 0.00156,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2562,7 +2562,7 @@
       "kev": false,
       "epss": 0.00258,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2576,7 +2576,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2590,7 +2590,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2604,7 +2604,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2618,7 +2618,7 @@
       "kev": false,
       "epss": 0.00162,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.9)",
@@ -2632,7 +2632,7 @@
       "kev": false,
       "epss": 0.00111,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2646,7 +2646,7 @@
       "kev": false,
       "epss": 0.00273,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2660,7 +2660,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2674,7 +2674,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2688,7 +2688,7 @@
       "kev": false,
       "epss": 0.00337,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2702,7 +2702,7 @@
       "kev": false,
       "epss": 0.00273,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2716,7 +2716,7 @@
       "kev": false,
       "epss": 0.00312,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2730,7 +2730,7 @@
       "kev": false,
       "epss": 0.00299,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2744,7 +2744,7 @@
       "kev": false,
       "epss": 0.00211,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2758,7 +2758,7 @@
       "kev": false,
       "epss": 0.00211,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2772,7 +2772,7 @@
       "kev": false,
       "epss": 0.00287,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -2786,7 +2786,7 @@
       "kev": false,
       "epss": 0.00108,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -2800,7 +2800,7 @@
       "kev": false,
       "epss": 0.0092,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2814,7 +2814,7 @@
       "kev": false,
       "epss": 0.00086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2828,7 +2828,7 @@
       "kev": false,
       "epss": 0.00086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -2842,7 +2842,7 @@
       "kev": false,
       "epss": 0.00194,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2856,7 +2856,7 @@
       "kev": false,
       "epss": 0.00335,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -2870,7 +2870,7 @@
       "kev": false,
       "epss": 0.00215,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -2884,7 +2884,7 @@
       "kev": false,
       "epss": 0.00366,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.3)",
@@ -2898,7 +2898,7 @@
       "kev": false,
       "epss": 0.00119,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.1)",
@@ -2912,7 +2912,7 @@
       "kev": false,
       "epss": 0.00187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -2926,7 +2926,7 @@
       "kev": true,
       "epss": 0.0231,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2940,7 +2940,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -2954,7 +2954,7 @@
       "kev": false,
       "epss": 0.00408,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2968,7 +2968,7 @@
       "kev": false,
       "epss": 0.00388,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2982,7 +2982,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2996,7 +2996,7 @@
       "kev": false,
       "epss": 0.00368,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3010,7 +3010,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3024,7 +3024,7 @@
       "kev": false,
       "epss": 0.00386,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3038,7 +3038,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3052,7 +3052,7 @@
       "kev": false,
       "epss": 0.00406,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3066,7 +3066,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3080,7 +3080,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3094,7 +3094,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3108,7 +3108,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3122,7 +3122,7 @@
       "kev": false,
       "epss": 0.00365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3134,9 +3134,9 @@
       "date": "2025-10-15",
       "cvss": 6.5,
       "kev": false,
-      "epss": 0.00313,
+      "epss": 0.00328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3148,9 +3148,9 @@
       "date": "2025-10-15",
       "cvss": 6.5,
       "kev": false,
-      "epss": 0.00401,
+      "epss": 0.0042,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -3164,7 +3164,7 @@
       "kev": false,
       "epss": 0.00212,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -3178,7 +3178,7 @@
       "kev": false,
       "epss": 0.00292,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3192,7 +3192,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3206,7 +3206,7 @@
       "kev": false,
       "epss": 0.0041,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3220,7 +3220,7 @@
       "kev": false,
       "epss": 0.00258,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3234,7 +3234,7 @@
       "kev": false,
       "epss": 0.00393,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3248,7 +3248,7 @@
       "kev": false,
       "epss": 0.00393,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -3262,7 +3262,7 @@
       "kev": false,
       "epss": 0.24304,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3276,7 +3276,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3290,7 +3290,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3304,7 +3304,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3318,7 +3318,7 @@
       "kev": false,
       "epss": 0.00454,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -3332,7 +3332,7 @@
       "kev": false,
       "epss": 0.07103,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.0)",
@@ -3346,7 +3346,7 @@
       "kev": false,
       "epss": 0.00447,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3360,7 +3360,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3374,7 +3374,7 @@
       "kev": false,
       "epss": 0.00418,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3388,7 +3388,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3402,7 +3402,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3416,7 +3416,7 @@
       "kev": false,
       "epss": 0.00449,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3430,7 +3430,7 @@
       "kev": false,
       "epss": 0.00425,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3444,7 +3444,7 @@
       "kev": false,
       "epss": 0.00406,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3458,7 +3458,7 @@
       "kev": false,
       "epss": 0.00161,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.1)",
@@ -3472,7 +3472,7 @@
       "kev": false,
       "epss": 0.00143,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3486,7 +3486,7 @@
       "kev": false,
       "epss": 0.10644,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3500,7 +3500,7 @@
       "kev": false,
       "epss": 0.00481,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3514,7 +3514,7 @@
       "kev": false,
       "epss": 0.00481,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3528,7 +3528,7 @@
       "kev": false,
       "epss": 0.00448,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -3542,7 +3542,7 @@
       "kev": false,
       "epss": 0.00301,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.2)",
@@ -3556,7 +3556,7 @@
       "kev": false,
       "epss": 0.00154,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.0)",
@@ -3570,7 +3570,7 @@
       "kev": false,
       "epss": 0.00582,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3584,7 +3584,7 @@
       "kev": false,
       "epss": 0.07163,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3598,7 +3598,7 @@
       "kev": false,
       "epss": 0.00524,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3612,7 +3612,7 @@
       "kev": false,
       "epss": 0.07086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3626,7 +3626,7 @@
       "kev": false,
       "epss": 0.00548,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3640,7 +3640,7 @@
       "kev": false,
       "epss": 0.00205,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3654,7 +3654,7 @@
       "kev": false,
       "epss": 0.00233,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -3668,7 +3668,7 @@
       "kev": false,
       "epss": 0.00461,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -3682,7 +3682,7 @@
       "kev": false,
       "epss": 0.00314,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -3696,7 +3696,7 @@
       "kev": false,
       "epss": 0.00272,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3710,7 +3710,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3724,7 +3724,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3738,7 +3738,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3752,7 +3752,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3766,7 +3766,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3780,7 +3780,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3794,7 +3794,7 @@
       "kev": false,
       "epss": 0.00515,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3808,7 +3808,7 @@
       "kev": false,
       "epss": 0.00497,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -3822,7 +3822,7 @@
       "kev": false,
       "epss": 0.00153,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3836,7 +3836,7 @@
       "kev": false,
       "epss": 0.00178,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -3850,7 +3850,7 @@
       "kev": false,
       "epss": 0.00167,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.8)",
@@ -3864,7 +3864,7 @@
       "kev": false,
       "epss": 0.00302,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -3878,7 +3878,7 @@
       "kev": true,
       "epss": 0.96715,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -3892,7 +3892,7 @@
       "kev": true,
       "epss": 0.04262,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 9.9)",
@@ -3906,7 +3906,7 @@
       "kev": false,
       "epss": 0.0229,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -3920,7 +3920,7 @@
       "kev": false,
       "epss": 0.00533,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -3934,7 +3934,7 @@
       "kev": false,
       "epss": 0.00547,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3948,7 +3948,7 @@
       "kev": false,
       "epss": 0.00157,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3962,7 +3962,7 @@
       "kev": false,
       "epss": 0.00456,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.3)",
@@ -3976,7 +3976,7 @@
       "kev": false,
       "epss": 0.00154,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3990,7 +3990,7 @@
       "kev": false,
       "epss": 0.00652,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -4004,7 +4004,7 @@
       "kev": false,
       "epss": 0.00184,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -4018,7 +4018,7 @@
       "kev": false,
       "epss": 0.00184,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -4032,7 +4032,7 @@
       "kev": false,
       "epss": 0.00188,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -4046,7 +4046,7 @@
       "kev": false,
       "epss": 0.00188,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -4060,7 +4060,7 @@
       "kev": false,
       "epss": 0.00298,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -4074,7 +4074,7 @@
       "kev": false,
       "epss": 0.00279,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -4088,7 +4088,7 @@
       "kev": false,
       "epss": 0.00172,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -4102,7 +4102,7 @@
       "kev": false,
       "epss": 0.00145,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4116,7 +4116,7 @@
       "kev": false,
       "epss": 0.00387,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.1)",
@@ -4130,7 +4130,7 @@
       "kev": false,
       "epss": 0.00135,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -4144,7 +4144,7 @@
       "kev": false,
       "epss": 0.00176,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -4158,7 +4158,7 @@
       "kev": false,
       "epss": 0.00341,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4172,7 +4172,7 @@
       "kev": false,
       "epss": 0.00387,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -4186,7 +4186,7 @@
       "kev": false,
       "epss": 0.00286,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -4200,7 +4200,7 @@
       "kev": false,
       "epss": 0.00219,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -4214,7 +4214,7 @@
       "kev": false,
       "epss": 0.01187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.5)",
@@ -4228,7 +4228,7 @@
       "kev": false,
       "epss": 0.70782,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -4242,7 +4242,7 @@
       "kev": false,
       "epss": 0.00223,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4256,7 +4256,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4270,7 +4270,7 @@
       "kev": false,
       "epss": 0.01647,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4284,7 +4284,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4298,7 +4298,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4312,7 +4312,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4326,7 +4326,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4340,7 +4340,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4354,7 +4354,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4368,7 +4368,7 @@
       "kev": false,
       "epss": 0.00668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -4382,7 +4382,7 @@
       "kev": false,
       "epss": 0.00203,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -4396,7 +4396,7 @@
       "kev": false,
       "epss": 0.00371,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -4410,7 +4410,7 @@
       "kev": false,
       "epss": 0.00565,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -4424,7 +4424,7 @@
       "kev": false,
       "epss": 0.00555,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -4438,7 +4438,7 @@
       "kev": false,
       "epss": 0.92668,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -4452,7 +4452,7 @@
       "kev": false,
       "epss": 0.76023,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4466,7 +4466,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4480,7 +4480,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4494,7 +4494,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4508,7 +4508,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4522,7 +4522,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4536,7 +4536,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -4550,7 +4550,7 @@
       "kev": false,
       "epss": 0.01474,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -4564,7 +4564,7 @@
       "kev": false,
       "epss": 0.00736,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -4578,7 +4578,7 @@
       "kev": false,
       "epss": 0.00736,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -4592,7 +4592,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.9)",
@@ -4606,7 +4606,7 @@
       "kev": false,
       "epss": 0.00736,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.7)",
@@ -4620,7 +4620,7 @@
       "kev": false,
       "epss": 0.00319,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -4634,7 +4634,7 @@
       "kev": false,
       "epss": 0.00757,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -4648,7 +4648,7 @@
       "kev": false,
       "epss": 0.00707,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4662,7 +4662,7 @@
       "kev": false,
       "epss": 0.00493,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4676,7 +4676,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4690,7 +4690,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4704,7 +4704,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4718,7 +4718,7 @@
       "kev": false,
       "epss": 0.01278,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4732,7 +4732,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4746,7 +4746,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4760,7 +4760,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4774,7 +4774,7 @@
       "kev": false,
       "epss": 0.00534,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -4788,7 +4788,7 @@
       "kev": false,
       "epss": 0.00934,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -4802,7 +4802,7 @@
       "kev": false,
       "epss": 0.02129,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -4816,7 +4816,7 @@
       "kev": false,
       "epss": 0.00198,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -4830,7 +4830,7 @@
       "kev": false,
       "epss": 0.00755,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -4844,7 +4844,7 @@
       "kev": false,
       "epss": 0.00738,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.8)",
@@ -4858,7 +4858,7 @@
       "kev": false,
       "epss": 0.00457,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -4872,7 +4872,7 @@
       "kev": false,
       "epss": 0.00776,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 3.7)",
@@ -4886,7 +4886,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 8.7)",
@@ -4914,7 +4914,7 @@
       "kev": false,
       "epss": 0.00636,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -4928,7 +4928,7 @@
       "kev": false,
       "epss": 0.00208,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4942,7 +4942,7 @@
       "kev": false,
       "epss": 0.0093,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4956,7 +4956,7 @@
       "kev": false,
       "epss": 0.00762,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4970,7 +4970,7 @@
       "kev": false,
       "epss": 0.0093,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -4984,7 +4984,7 @@
       "kev": false,
       "epss": 0.0093,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -5054,7 +5054,7 @@
       "kev": false,
       "epss": 0.003,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -5096,7 +5096,7 @@
       "kev": false,
       "epss": 0.00771,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -5124,7 +5124,7 @@
       "kev": false,
       "epss": 0.00819,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -5138,7 +5138,7 @@
       "kev": false,
       "epss": 0.00816,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.9)",
@@ -5152,7 +5152,7 @@
       "kev": false,
       "epss": 0.00819,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -5180,7 +5180,7 @@
       "kev": false,
       "epss": 0.00915,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -5194,7 +5194,7 @@
       "kev": false,
       "epss": 0.00915,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -5236,7 +5236,7 @@
       "kev": false,
       "epss": 0.01574,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "source": "NVD (CVSS 4.3)",
