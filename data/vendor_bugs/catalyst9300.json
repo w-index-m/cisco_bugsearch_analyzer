@@ -1,7 +1,7 @@
 {
   "label": "Catalyst 9300",
-  "generated_at": "2026-12-22T05:49:32+00:00",
-  "count": 101,
+  "generated_at": "2026-12-23T04:58:41+00:00",
+  "count": 105,
   "retention_days": 365,
   "rows": [
     {
@@ -12,12 +12,87 @@
       "versions": "IOS XE 17.15系 / 未修正（17.15.x の Open Caveats） | IOS XE 17.16系 / 未修正（17.16.x の Open Caveats） | IOS XE 17.17系 / 未修正（17.17.x の Open Caveats） | IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
       "product": "IOS XE",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/release_notes/ol-17-15-9300.html",
-      "date": "2026-12-04",
+      "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwt35478",
+      "headline_en": "Catalyst 9300X-48TX Connected to HP Ethernet 10Gb 2-port 530T Adapter has packet loss at 10G",
+      "headline_ja": "Catalyst 9300X-48TX を HP Ethernet 10Gb 2ポート 530T アダプタに接続した場合、10G 接続でパケットロスが発生する",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwv66569",
+      "headline_en": "Cat9k stack member loses interface config in V-Mismatch state (and even after recovery)",
+      "headline_ja": "Cat9kスタックメンバーがV‑Mismatch状態でインターフェース設定を失う（復旧後でも）。",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCww06348",
+      "headline_en": "Vendor revision on transceiver QSFP-40G-LR4 generate XML error using a gNMi request",
+      "headline_ja": "ベンダーリビジョンのトランシーバー QSFP-40G-LR4 が gNMi リクエストを使用すると XML エラーが発生する",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCww32300",
+      "headline_en": "PoE budget discrepancy on a standalone C9300-48UN",
+      "headline_ja": "スタンドアロン C9300-48UN の PoE 予算不一致",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwx36185",
+      "headline_en": "C9300X: IOS support to program corrected SBC settings on shipped units",
+      "headline_ja": "C9300X：出荷済みユニットにおける修正済みSBC設定をプログラムするためのIOSサポート",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -32,7 +107,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -47,7 +122,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -62,7 +137,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -77,7 +152,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -92,7 +167,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -107,7 +182,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -122,7 +197,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -137,7 +212,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -152,7 +227,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -167,7 +242,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -182,7 +257,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -197,7 +272,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -212,7 +287,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -227,7 +302,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -242,7 +317,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -257,22 +332,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCwt35478",
-      "headline_en": "Catalyst 9300X-48TX Connected to HP Ethernet 10Gb 2-port 530T Adapter has packet loss at 10G",
-      "headline_ja": "Catalyst 9300X-48TX を HP Ethernet 10Gb 2ポート 530T アダプタに接続した場合、10G 接続でパケットロスが発生する",
-      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
-      "date": "2026-10-14",
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -287,7 +347,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -302,7 +362,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -317,7 +377,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -332,7 +392,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -347,7 +407,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -362,7 +422,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -377,7 +437,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -391,7 +451,7 @@
       "kev": false,
       "epss": 0.00375,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -405,7 +465,7 @@
       "kev": false,
       "epss": 0.00251,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -420,7 +480,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -435,7 +495,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -450,7 +510,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -465,7 +525,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -480,7 +540,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -495,7 +555,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -510,7 +570,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -525,7 +585,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -540,7 +600,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -555,7 +615,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -570,7 +630,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -585,7 +645,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -600,7 +660,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -615,7 +675,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -630,7 +690,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -645,7 +705,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -660,7 +720,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -675,7 +735,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -690,7 +750,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -705,7 +765,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -720,7 +780,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -735,7 +795,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -750,7 +810,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -765,7 +825,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -780,7 +840,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -795,7 +855,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -810,7 +870,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -825,7 +885,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -840,7 +900,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -855,7 +915,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -870,7 +930,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -885,7 +945,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -900,7 +960,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -915,7 +975,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -930,7 +990,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -945,7 +1005,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -960,7 +1020,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -975,7 +1035,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -990,7 +1050,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1005,7 +1065,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1020,7 +1080,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1035,7 +1095,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1050,7 +1110,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1065,7 +1125,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1080,7 +1140,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1095,7 +1155,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1110,7 +1170,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1125,7 +1185,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1140,7 +1200,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1155,7 +1215,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1170,7 +1230,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1185,7 +1245,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1200,7 +1260,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1215,7 +1275,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1230,7 +1290,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1245,7 +1305,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1260,7 +1320,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1275,7 +1335,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1290,7 +1350,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1305,7 +1365,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1320,7 +1380,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1335,7 +1395,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1350,7 +1410,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1365,7 +1425,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1380,7 +1440,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1395,7 +1455,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1410,7 +1470,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1425,7 +1485,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1440,7 +1500,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1455,7 +1515,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1470,7 +1530,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1485,7 +1545,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1500,7 +1560,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1515,7 +1575,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     }
   ]
 }
