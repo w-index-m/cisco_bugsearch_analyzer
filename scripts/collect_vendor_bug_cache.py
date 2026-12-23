@@ -101,7 +101,7 @@ TARGETS = [
     {
         "key": "iosxe",
         "label": "Cisco IOS XE",
-        # Catalyst 9300 / 9200 / 9500 のリリースノートの Open / Resolved Caveats も合流させる
+        # Catalyst 9300 / 9200 / 9400 / 9500 のリリースノートの Open / Resolved Caveats も合流させる
         "collect": lambda keys: analyzer.search_iosxe_bugs(
             nvd_keyword='"IOS XE"', source="both", translate_engine="groq",
             nvd_api_key=keys["nvd"], deepl_api_key=keys["deepl"],
