@@ -3751,9 +3751,9 @@ def search_nxos_bugs(nvd_keyword='NX-OS NXOS "Cisco Nexus"', source="both",
 # リリース日を日付にする（古いページには無いので日付不明になる）。
 # 取得方法（urllibを素のまま使う）はNX-OSと同じ理由。
 # なお 17.9〜17.14系のページにはバグの表自体が無く、最近の系統も数件ずつしか載らない。
-# Catalyst 9200 / 9500 のリリースノートも同じ形式のため、機種を指定して読めるようにしている
+# Catalyst 9200 / 9400 / 9500 のリリースノートも同じ形式のため、機種を指定して読めるようにしている
 # （Catalyst 9000 共通のバグが多く、半分以上は機種間で重複する。重複は1行にまとめ、載っている機種を併記する）。
-IOSXE_RN_MODELS = ("9300", "9200", "9500")
+IOSXE_RN_MODELS = ("9300", "9200", "9400", "9500")
 # サポートが終わった 16.x 系は読まない（9200/9500 の一覧には 16.x 系も載っている）
 IOSXE_RN_MIN_MAJOR = 17
 
@@ -3822,7 +3822,7 @@ def parse_iosxe_release_note_html(html):
 
 def fetch_iosxe_release_note_rows(trains=None, max_trains=None, models=("9300",), timeout=30, delay=1.0):
     """
-    Catalyst（9300 / 9200 / 9500）のリリースノート（IOS XE 17.x系以降）から
+    Catalyst（9300 / 9200 / 9400 / 9500）のリリースノート（IOS XE 17.x系以降）から
     Open / Resolved Caveats を集め、バグIDごとに1行へまとめて返す。trains で系統
     （'17.18' 等）を絞れる。max_trains を指定すると機種ごとに新しい系統から指定数だけ
     読む（ライブ検索用）。一覧の取得に失敗した機種は飛ばす。
