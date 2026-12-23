@@ -3751,11 +3751,19 @@ def search_nxos_bugs(nvd_keyword='NX-OS NXOS "Cisco Nexus"', source="both",
 # リリース日を日付にする（古いページには無いので日付不明になる）。
 # 取得方法（urllibを素のまま使う）はNX-OSと同じ理由。
 # なお 17.9〜17.14系のページにはバグの表自体が無く、最近の系統も数件ずつしか載らない。
-IOSXE_RN_INDEX_URL = (
-    "https://www.cisco.com/c/en/us/support/switches/catalyst-9300-series-switches/"
-    "products-release-notes-list.html"
-)
-_IOSXE_RN_LINK_RE = re.compile(r'<a[^>]+href="([^"]*/catalyst9300/[^"]*release_notes/[^"]+\.html)"[^>]*>(.*?)</a>', re.S)
+# Catalyst 9200 / 9500 のリリースノートも同じ形式のため、機種を指定して読めるようにしている
+# （Catalyst 9000 共通のバグが多く、半分以上は機種間で重複する。重複は1行にまとめ、載っている機種を併記する）。
+IOSXE_RN_MODELS = ("9300", "9200", "9500")
+# サポートが終わった 16.x 系は読まない（9200/9500 の一覧には 16.x 系も載っている）
+IOSXE_RN_MIN_MAJOR = 17
+
+
+def iosxe_rn_index_url(model):
+    return (f"https://www.cisco.com/c/en/us/support/switches/catalyst-{model}-series-switches/"
+            "products-release-notes-list.html")
+
+
+IOSXE_RN_INDEX_URL = iosxe_rn_index_url("9300")
 _IOSXE_RN_TRAIN_RE = re.compile(r'IOS XE (?:[A-Za-z]+ )?(\d+)\.(\d+)\.x')
 _IOSXE_RN_SECTION_RE = re.compile(r'>\s*(Open|Resolved) Caveats in Cisco IOS XE (?:[A-Za-z]+ )?([\d.]+[a-z]?x?)\s*<')
 _IOSXE_RN_DATE_ROW_RE = re.compile(
@@ -3764,12 +3772,15 @@ _IOSXE_RN_DATE_ROW_RE = re.compile(
 )
 
 
-def parse_iosxe_release_note_index(html):
-    """リリースノート一覧ページから [(系統 '17.18', URL), ...] を古い順に返す"""
+def parse_iosxe_release_note_index(html, model="9300"):
+    """リリースノート一覧ページから [(系統 '17.18', URL), ...] を古い順に返す（16.x 系は除く）"""
+    link_re = re.compile(
+        rf'<a[^>]+href="([^"]*/catalyst{re.escape(model)}/[^"]*release_notes/[^"]+\.html)"[^>]*>(.*?)</a>', re.S
+    )
     pages = {}
-    for href, text in _IOSXE_RN_LINK_RE.findall(html):
+    for href, text in link_re.findall(html):
         m = _IOSXE_RN_TRAIN_RE.search(_html_fragment_to_text(text))
-        if not m:
+        if not m or int(m.group(1)) < IOSXE_RN_MIN_MAJOR:
             continue
         train = f"{m.group(1)}.{m.group(2)}"
         pages.setdefault(train, href if href.startswith("http") else NXOS_RN_BASE + href)
@@ -3809,24 +3820,28 @@ def parse_iosxe_release_note_html(html):
     return bugs, dates
 
 
-def fetch_iosxe_release_note_rows(trains=None, max_trains=None, timeout=30, delay=1.0):
+def fetch_iosxe_release_note_rows(trains=None, max_trains=None, models=("9300",), timeout=30, delay=1.0):
     """
-    Catalyst 9300 のリリースノート（IOS XE 17.x系）から Open / Resolved Caveats を集め、
-    バグIDごとに1行へまとめて返す。trains で系統（'17.18' 等）を絞れる。
-    max_trains を指定すると新しい系統から指定数だけ読む（ライブ検索用）。
+    Catalyst（9300 / 9200 / 9500）のリリースノート（IOS XE 17.x系以降）から
+    Open / Resolved Caveats を集め、バグIDごとに1行へまとめて返す。trains で系統
+    （'17.18' 等）を絞れる。max_trains を指定すると機種ごとに新しい系統から指定数だけ
+    読む（ライブ検索用）。一覧の取得に失敗した機種は飛ばす。
     """
-    try:
-        index_html = _fetch_cisco_doc_html(IOSXE_RN_INDEX_URL, timeout=timeout)
-    except Exception:
-        return []
-    pages = parse_iosxe_release_note_index(index_html)
-    if trains:
-        pages = [p for p in pages if p[0] in trains]
-    if max_trains:
-        pages = pages[-max_trains:]
+    pages = []
+    for model in models:
+        try:
+            index_html = _fetch_cisco_doc_html(iosxe_rn_index_url(model), timeout=timeout)
+        except Exception:
+            continue
+        model_pages = parse_iosxe_release_note_index(index_html, model=model)
+        if trains:
+            model_pages = [p for p in model_pages if p[0] in trains]
+        if max_trains:
+            model_pages = model_pages[-max_trains:]
+        pages += [(model, train, url) for train, url in model_pages]
 
     bugs = {}
-    for i, (train, url) in enumerate(pages):
+    for i, (model, train, url) in enumerate(pages):
         if i > 0:
             time.sleep(delay)
         try:
@@ -3836,7 +3851,9 @@ def fetch_iosxe_release_note_rows(trains=None, max_trains=None, timeout=30, dela
         page_bugs, dates = parse_iosxe_release_note_html(html)
         latest_date = max(dates.values()) if dates else None
         for bug_id, headline, fixed_in in page_bugs:
-            b = bugs.setdefault(bug_id, {"headline": headline, "url": url, "trains": {}, "dates": []})
+            b = bugs.setdefault(bug_id, {"headline": headline, "url": url, "trains": {}, "dates": [], "models": []})
+            if model not in b["models"]:
+                b["models"].append(model)
             t = b["trains"].setdefault(train, [])
             if fixed_in and fixed_in not in t:
                 t.append(fixed_in)
@@ -3850,13 +3867,14 @@ def fetch_iosxe_release_note_rows(trains=None, max_trains=None, timeout=30, dela
             parts.append(f"IOS XE {train}系 / 修正済み: {', '.join(fixed)}" if fixed
                          else f"IOS XE {train}系 / 未修正（{train}.x の Open Caveats）")
         known_dates = [d for d in b["dates"] if d]
+        model_label = ", ".join(sorted(b["models"]))
         rows.append({
-            "source": "IOS XE リリースノート (Catalyst 9300)",
+            "source": f"IOS XE リリースノート (Catalyst {model_label})",
             "id": bug_id,
             "headline_en": b["headline"],
             "headline_ja": "",
             "versions": " | ".join(parts),
-            "product": "IOS XE",
+            "product": f"IOS XE（Catalyst {model_label}）" if models != ("9300",) else "IOS XE",
             "url": b["url"],
             "date": max(known_dates) if known_dates else None,
             "cvss": None,
@@ -3867,7 +3885,7 @@ def fetch_iosxe_release_note_rows(trains=None, max_trains=None, timeout=30, dela
 
 
 def collect_iosxe_release_note_rows(target_version=None, max_trains=None, limit=None, resolved_within_days=None,
-                                     translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
+                                     models=("9300",), translate_engine=None, deepl_api_key=None, nvidia_api_key=None,
                                      groq_api_key=None, open_router_api_key=None):
     """
     fetch_iosxe_release_note_rows() の結果を、対象バージョン指定時はその系統
@@ -3881,7 +3899,8 @@ def collect_iosxe_release_note_rows(target_version=None, max_trains=None, limit=
         m = re.match(r'\s*(\d+)\.(\d+)', target_version)
         if m:
             trains = (f"{m.group(1)}.{m.group(2)}",)
-    rows = fetch_iosxe_release_note_rows(trains=trains, max_trains=None if trains else max_trains)
+    rows = fetch_iosxe_release_note_rows(trains=trains, max_trains=None if trains else max_trains,
+                                         models=tuple(models))
     if resolved_within_days:
         cutoff = (_date.today() - timedelta(days=resolved_within_days)).isoformat()
         rows = [r for r in rows if "未修正" in r["versions"] or (r.get("date") or "") >= cutoff]
@@ -3906,8 +3925,10 @@ def search_iosxe_bugs(nvd_keyword='"IOS XE"', source="both", version_extractor=_
                       include_kev_epss=True, psirt_os_type=None, psirt_product=None,
                       cisco_psirt_client_id=None, cisco_psirt_client_secret=None,
                       release_notes_max_trains=None, release_notes_limit=None,
-                      release_notes_resolved_within_days=None):
+                      release_notes_resolved_within_days=None, release_notes_models=("9300",)):
     """
+    release_notes_models: リリースノートを読む Catalyst の機種（例: ("9300", "9200", "9500")）。
+
     Cisco IOS XE / Catalyst 9300 のバグを、NVD（CVE）+ Cisco PSIRT / IOS XEリリースノート
     （Catalyst 9300 の Open / Resolved Caveats、CSCの一般バグ）の指定した組み合わせで集め、
     日付の新しい順に返す。
@@ -3933,7 +3954,7 @@ def search_iosxe_bugs(nvd_keyword='"IOS XE"', source="both", version_extractor=_
     if source in ("both", "release_notes"):
         all_rows += collect_iosxe_release_note_rows(
             target_version=target_version, max_trains=release_notes_max_trains, limit=release_notes_limit,
-            resolved_within_days=release_notes_resolved_within_days,
+            resolved_within_days=release_notes_resolved_within_days, models=release_notes_models,
             translate_engine=translate_engine, deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
             groq_api_key=groq_api_key, open_router_api_key=open_router_api_key,
         )

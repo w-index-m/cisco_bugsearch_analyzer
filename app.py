@@ -1286,6 +1286,7 @@ if st.button("🚀 6機種をまとめて検索（並列実行）", key="combo_v
             )),
             "iosxe": (analyzer.search_iosxe_bugs, dict(
                 nvd_keyword=st.session_state.get("iosxe_keyword", "\"IOS XE\""),
+                release_notes_models=analyzer.IOSXE_RN_MODELS,
                 source=_IOSXE_SOURCE_MAP[st.session_state.get("iosxe_source", "両方")],
                 release_notes_max_trains=IOSXE_LIVE_RN_MAX_TRAINS,
                 release_notes_limit=IOSXE_LIVE_RN_LIMIT,
@@ -1402,7 +1403,7 @@ st.markdown("---")
 def render_vendor_bug_search(title, icon, session_key, default_keyword, version_placeholder="例: 11.1.2",
                               official_links=None, psirt_os_type=None, psirt_product=None, fortiguard=False,
                               panos_release_notes=False, extra_note=None, version_extractor=None,
-                              nxos_release_notes=False, iosxe_release_notes=False):
+                              nxos_release_notes=False, iosxe_release_notes=False, iosxe_rn_models=("9300",)):
     """
     Palo Alto / FortiGate 等、F5のような個別バグIDページの公開トラッカーが
     確認できていないベンダー向けの、NVDベースのバグ検索UIを描画する共通関数。
@@ -1429,6 +1430,7 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
     iosxe_release_notes: Trueにすると、NVD・Cisco PSIRTの結果に、Catalyst 9300 の
         リリースノート（IOS XE 17.x系）の Open / Resolved Caveats（CSCの一般バグ）を
         合流させる収集元セレクトを表示する。
+    iosxe_rn_models: iosxe_release_notes で読む Catalyst の機種（例: ("9300", "9200", "9500")）。
     extra_note: 指定すると、official_linksの案内ボックスの後に追加のst.info()を
         表示する（このベンダー固有の注意事項がある場合に使う）。
     """
@@ -1466,11 +1468,13 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
         )
     if iosxe_release_notes:
         st.caption(
-            "🔗 Catalyst 9300 のリリースノート（cisco.com、IOS XE 17.x系）にある Open / Resolved Caveats"
+            f"🔗 Catalyst {' / '.join(iosxe_rn_models)} のリリースノート（cisco.com、IOS XE 17.x系以降）にある Open / Resolved Caveats"
             "（CVEではない一般バグ CSCxxNNNNN）も合流表示します。各項目には系統ごとの未修正/修正済みの版が"
             "付きます。最近の系統は数件ずつしか載っておらず（17.9〜17.14系は表自体が無し）、古い系統の"
             "ページには日付が無いため、その項目は日付「不明」になります。ライブ検索では新しい4系統だけを"
             "読み込みます（全体は毎日の自動収集分に入ります）。"
+            + ("複数機種に載っているバグは1行にまとめ、「対象製品」欄に載っている機種を表示します。"
+               if len(iosxe_rn_models) > 1 else "")
         )
     if official_links:
         links_md = "\n".join(f"- {label}: {url}" for label, url in official_links)
@@ -1560,6 +1564,7 @@ def render_vendor_bug_search(title, icon, session_key, default_keyword, version_
                     version_extractor=version_extractor or analyzer._extract_generic_versions,
                     release_notes_max_trains=IOSXE_LIVE_RN_MAX_TRAINS,
                     release_notes_limit=IOSXE_LIVE_RN_LIMIT,
+                    release_notes_models=iosxe_rn_models,
                     translate_engine=translation_engine_key,
                     deepl_api_key=deepl_api_key, nvidia_api_key=nvidia_api_key,
                     groq_api_key=translation_groq_api_key, open_router_api_key=translation_open_router_api_key,
@@ -1634,6 +1639,7 @@ render_vendor_bug_search(
     ],
     psirt_os_type="iosxe", psirt_product="Cisco IOS XE",
     iosxe_release_notes=True,
+    iosxe_rn_models=analyzer.IOSXE_RN_MODELS,
 )
 render_vendor_bug_search(
     "Cisco NX-OS（Nexus）バグ検索", "🗄️", "nxos", "NX-OS NXOS \"Cisco Nexus\"", version_placeholder="例: 10.4(3)F",
