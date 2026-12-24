@@ -1,23 +1,23 @@
 {
   "label": "Cisco IOS XE",
-  "generated_at": "2026-12-23T05:03:43+00:00",
-  "count": 296,
+  "generated_at": "2026-12-24T05:07:40+00:00",
+  "count": 361,
   "retention_days": 365,
   "rows": [
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCvu14870",
       "headline_en": "Cat9k / Archive command causing 'bulk sync failure' and reloading Standby",
       "headline_ja": "Cat9k / アーカイブコマンドが「bulk sync failure」を引き起こし、スタンバイをリロード。",
       "versions": "IOS XE 17.15系 / 未修正（17.15.x の Open Caveats） | IOS XE 17.16系 / 未修正（17.16.x の Open Caveats） | IOS XE 17.17系 / 未修正（17.17.x の Open Caveats） | IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/release_notes/ol-17-15-9300.html",
       "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -25,14 +25,14 @@
       "headline_en": "Catalyst 9300X-48TX Connected to HP Ethernet 10Gb 2-port 530T Adapter has packet loss at 10G",
       "headline_ja": "Catalyst 9300X-48TX を HP Ethernet 10Gb 2ポート 530T アダプタに接続した場合、10G 接続でパケットロスが発生する",
       "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -40,14 +40,14 @@
       "headline_en": "Cat9k stack member loses interface config in V-Mismatch state (and even after recovery)",
       "headline_ja": "Cat9kスタックメンバーがV‑Mismatch状態でインターフェース設定を失う（復旧後でも）。",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -55,14 +55,14 @@
       "headline_en": "Vendor revision on transceiver QSFP-40G-LR4 generate XML error using a gNMi request",
       "headline_ja": "ベンダーリビジョンのトランシーバー QSFP-40G-LR4 が gNMi リクエストを使用すると XML エラーが発生する",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -70,14 +70,14 @@
       "headline_en": "PoE budget discrepancy on a standalone C9300-48UN",
       "headline_ja": "スタンドアロン C9300-48UN の PoE 予算不一致",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -85,254 +85,689 @@
       "headline_en": "C9300X: IOS support to program corrected SBC settings on shipped units",
       "headline_ja": "C9300X：出荷済みユニットにおける修正済みSBC設定をプログラムするためのIOSサポート",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.6",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-12-21",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCwt95273",
+      "headline_en": "Switch Crash upon SNMPv3 Polling with Type 6 Encryption Containing Special Characters",
+      "headline_ja": "特殊文字を含むタイプ6暗号化を使用したSNMPv3ポーリング時にスイッチがクラッシュする",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats） | IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwx53884",
+      "headline_en": "C9400 - Interface remains in UP/UP state with no cable connected",
+      "headline_ja": "C9400 - インターフェースがケーブル未接続でもUP/UP状態のままです",
+      "versions": "IOS XE 17.15系 / 修正済み: 17.15.7 | IOS XE 17.18系 / 修正済み: 17.18.6 | IOS XE 26.1系 / 未修正（26.1.x の Open Caveats） | IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-15/release_notes/ol-17-15-9400.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwo86036",
+      "headline_en": "GrantsTW traffic drops with GLC-TE @ 10Mbps, increment/random byte & jumbo frame",
+      "headline_ja": "GrantsTW のトラフィックが GLC‑TE（10 Mbps）でドロップし、インクリメント／ランダムバイトおよびジャンボフレームが使用されます。",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwo86046",
+      "headline_en": "GrantsTW traffic drops with GLC-GE-100FX @ 100Mbps, increment/random byte & jumbo frame.",
+      "headline_ja": "GrantsTW のトラフィックは、GLC‑GE‑100FX を使用して 100 Mbps 時に、インクリメント／ランダムバイトおよびジャンボフレームでドロップします。",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwx81756",
+      "headline_en": "9400-SUP1: BUM traffic corrupted on egress sup uplink with macsec",
+      "headline_ja": "9400-SUP1: macsecを使用した送信側supアップリンクでBUMトラフィックが破損しました",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats） | IOS XE 26.2系 / 未修正（26.2.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwy46553",
+      "headline_en": "C9407R: Line Card in Slot 1 stays in state “other” after every reload/power loss",
+      "headline_ja": "C9407R：スロット1のラインカードは、リロード／電源喪失のたびに「other」状態のままです。",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCwt63942",
+      "headline_en": "C9500",
+      "headline_ja": "C9500",
+      "versions": "IOS XE 17.18系 / 未修正（17.18.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-18/release_notes/ol-17-18-9500.html",
+      "date": "2026-12-21",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwu12293",
+      "headline_en": "C9200-48PXG switch unexpectedly reloaded due to PMAN while running 17.12.5",
+      "headline_ja": "C9200-48PXG スイッチが、バージョン 17.12.5 を実行中に PMAN により予期せずリロードされました。",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/26-2/release_notes/ol-26-2-x-9200.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwv52702",
+      "headline_en": "IOSXE crash when upgrading to 17.15.5 with telemetry transform trustSecCounterDelta",
+      "headline_ja": "IOSXEがテレメトリ変換 trustSecCounterDelta を使用して 17.15.5 にアップグレードするとクラッシュする",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/26-2/release_notes/ol-26-2-x-9200.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCww91324",
+      "headline_en": "Cat9200: PoE \"consumed-system-power\" YANG leaves return incorrect value via NETCONF",
+      "headline_ja": "Cat9200: PoE「consumed-system-power」YANGリーフがNETCONF経由で誤った値を返す",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/26-2/release_notes/ol-26-2-x-9200.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwx55227",
+      "headline_en": "C9200 Stack (5 or More Members) with Large number of IBNS1.0 SANET-Enabled Ports may Crash",
+      "headline_ja": "C9200スタック（5台以上のメンバー）で、IBNS1.0 SANET対応ポートが多数ある場合、クラッシュする可能性があります。",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/26-2/release_notes/ol-26-2-x-9200.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwx26379",
+      "headline_en": "Link flap when forcing a Fast Retrain from certain access points to C9400-LC-48HM",
+      "headline_ja": "特定のアクセスポイントからC9400-LC-48HMに対して「Fast Retrain」を強制実行した際のリンクフラップ",
+      "versions": "IOS XE 26.2系 / 未修正（26.2.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-2/release_notes/ol-26-2-x-9400.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCww27933",
+      "headline_en": "NIF SerDes [USXGMII] fails to link up intermittently on random ports/line cards",
+      "headline_ja": "NIF SerDes [USXGMII] が、ランダムなポートやラインカードで断続的にリンクに失敗する",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-2/release_notes/ol-26-2-x-9400.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwx08880",
+      "headline_en": "9400: Traffic is not received on random ports in C9400-LC-48HM after a firmware reload or power cycle when connected to a 1G Ixia",
+      "headline_ja": "9400: ファームウェアのリロードまたは電源サイクル後、1G Ixia に接続された C9400‑LC‑48HM のランダムポートでトラフィックが受信されません",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.2",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-2/release_notes/ol-26-2-x-9400.html",
+      "date": "2026-12-17",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300, 9400)",
       "id": "CSCwp21442",
       "headline_en": "%SELINUX-1-VIOLATION: R0/0: audispd: type=AVC msg=audit(1747930284.552:115): avc: denied",
       "headline_ja": "%SELINUX-1-違反: R0/0: audispd: type=AVC msg=audit(1747930284.552:115): avc: 拒否されました",
       "versions": "IOS XE 17.15系 / 未修正（17.15.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300, 9400）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/release_notes/ol-17-15-9300.html",
       "date": "2026-12-04",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwk27064",
+      "headline_en": "%SFF8472-3-READ_ERROR: Gi2/1/1: Error reading DOM data from transceiver",
+      "headline_ja": "%SFF8472-3-READ_ERROR: Gi2/1/1: トランシーバーからのDOMデータの読み取り中にエラーが発生しました",
+      "versions": "IOS XE 17.15系 / 修正済み: 17.15.2 | IOS XE 17.16系 / 修正済み: 17.16.1",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/release_notes/ol-17-15-9200.html",
+      "date": "2026-12-04",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwq22169",
+      "headline_en": "C9200L switch unexpectedly reloads with FED crash due to memory corruption in the Stealth Watch Cloud (SWC) timer infra.",
+      "headline_ja": "Stealth Watch Cloud（SWC）のタイマーインフラにおけるメモリ破損により、FEDのクラッシュが発生し、C9200Lスイッチが予期せず再起動する。",
+      "versions": "IOS XE 17.15系 / 修正済み: 17.15.5 | IOS XE 17.18系 / 修正済み: 17.18.2 | IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/release_notes/ol-17-15-9200.html",
+      "date": "2026-12-04",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwv27344",
+      "headline_en": "Catalyst 9200L switches may experience unexpected FED process crashes and reloads when a invalid multicast adjacency handling",
+      "headline_ja": "Catalyst 9200L スイッチは、無効なマルチキャスト隣接処理が行われた場合、予期しない FED プロセスのクラッシュやリロードが発生する可能性があります。",
+      "versions": "IOS XE 17.15系 / 未修正（17.15.x の Open Caveats） | IOS XE 17.18系 / 修正済み: 17.18.5",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/release_notes/ol-17-15-9200.html",
+      "date": "2026-12-04",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwt05119",
+      "headline_en": "Post upgrade the links with SFP-H25G-CU3M on the C9400-SUP-1XL-Y supervisor module does not come up.",
+      "headline_ja": "アップグレード後、C9400-SUP-1XL-Y スーパーバイザモジュール上の SFP-H25G-CU3M へのリンクが確立されません。",
+      "versions": "IOS XE 17.15系 / 未修正（17.15.x の Open Caveats） | IOS XE 17.18系 / 修正済み: 17.18.3 | IOS XE 26.1系 / 修正済み: 26.1.2 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-15/release_notes/ol-17-15-9400.html",
+      "date": "2026-12-04",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCuv03769",
       "headline_en": "MOTD generates error - Log packet overrun, PC 0x12D60814",
       "headline_ja": "MOTDがエラーを生成しました - ログパケットのオーバーラン、PC 0x12D60814",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwn80721",
       "headline_en": "Unexpected Reboot in Process Sessmgrd",
       "headline_ja": "プロセス Sessmgrd の予期しない再起動",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwr77437",
       "headline_en": "Seg Fault in HTTP CORE potentially due to SDAVC-related Corruption",
       "headline_ja": "HTTP CORE のセグフォルトは、SDAVC 関連の破損が原因の可能性があります。",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCws80808",
       "headline_en": "Loopback interface in Mgmt-intf VRF becomes unreachable via Management interface",
       "headline_ja": "Mgmt‑intf VRF のループバックインターフェースが管理インターフェース経由で到達不能になる",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt00058",
       "headline_en": "Processes 'confd_mgrd' and 'ncsshd' crashed when enabling NETCONF",
       "headline_ja": "NETCONF を有効にしたときに、プロセス「confd_mgrd」と「ncsshd」がクラッシュしました。",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt07061",
       "headline_en": "High CPU utilization caused by the DNS SRV-1 process",
       "headline_ja": "DNS SRV-1 プロセスによるCPU使用率の高騰",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt09028",
       "headline_en": "Netconf-yang sync failing due to illegal reference at exceed-set-dscp-transmit-table",
       "headline_ja": "Netconf-yang の同期が、exceed-set-dscp-transmit-table の不正な参照のために失敗しています。",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt10857",
       "headline_en": "Integer underflow in evconfd causing subsequent subscriptions to not send data",
       "headline_ja": "整数アンダーフローが evconfd で発生し、その結果、後続のサブスクリプションがデータを送信しなくなります",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt47516",
       "headline_en": "WLC crash due to corrupted length field during AAA processing",
       "headline_ja": "AAA処理中の長さフィールドの破損によるWLCのクラッシュ",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt71091",
       "headline_en": "Memory leak in pubd process during CNDP connection retry loops with successful SSL/TLS handshake",
       "headline_ja": "SSL/TLS ハンドシェイクが成功した状態で、CNDP 接続のリトライループ中に pubd プロセスでメモリリークが発生。",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt76906",
       "headline_en": "C9K: Continuous increase in holding memory for CTS CORE",
       "headline_ja": "C9K：CTS COREのホールドメモリの継続的な増設",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwt87294",
       "headline_en": "mDNS Cache-Flush behavior not consistent",
       "headline_ja": "mDNSキャッシュフラッシュの動作が一貫していない",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCwt95273",
-      "headline_en": "Switch Crash upon SNMPv3 Polling with Type 6 Encryption Containing Special Characters",
-      "headline_ja": "特殊文字を含むタイプ6暗号化を使用したSNMPv3ポーリング時にスイッチがクラッシュする",
-      "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
-      "date": "2026-11-23",
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwu19389",
       "headline_en": "%DBAL-4-LONG_EXEC_BATCH: Switch 1 R0/0: pubd: Long exec",
       "headline_ja": "%DBAL-4-LONG_EXEC_BATCH: スイッチ 1 R0/0: pubd: 長時間実行",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
       "id": "CSCwu58859",
       "headline_en": "IOSXE crash upon upgrade when CTS configurations are present and no DNA-advantage license is configured",
       "headline_ja": "CTS設定が存在し、かつDNA-advantageライセンスが設定されていない場合、アップグレード時にIOSXEがクラッシュする",
       "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/26-x/release_notes/ol-26-1-x-9300.html",
       "date": "2026-11-23",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwt88239",
+      "headline_en": "C9400-LC-24XS (HW rev:3.1 or higher): duplicate sensor entries in \"show env\"",
+      "headline_ja": "C9400-LC-24XS（ハードウェアリビジョン:3.1 以上）： \"show env\" における重複したセンサーエントリ",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5 | IOS XE 26.1系 / 修正済み: 26.1.3 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-11-23",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwt95696",
+      "headline_en": "C9400-LC-48HN: Incorrect Temperature Readings After Hot Swap Between Chassis Slots",
+      "headline_ja": "C9400-LC-48HN：シャーシスロット間のホットスワップ後に温度測定値が不正確になる",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5 | IOS XE 26.1系 / 修正済み: 26.1.3 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-11-23",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwu31342",
+      "headline_en": "Link up, no receive traffic on C9400-LC-24XS/48XS when used with some 1G SFPs",
+      "headline_ja": "一部の1G SFPと併用した場合、C9400-LC-24XS/48XSで接続はできるが、トラフィックを受信できない",
+      "versions": "IOS XE 26.1系 / 未修正（26.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-11-23",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwu68328",
+      "headline_en": "C9400 Sup2 needs to be power cycled during software reboot process in response to CP_RESET_CPU_GOT_RESET_IERR",
+      "headline_ja": "C9400 Sup2 は、CP_RESET_CPU_GOT_RESET_IERR に対する応答として、ソフトウェア再起動プロセス中に電源サイクルが必要です。",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.3 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-11-23",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwt28875",
+      "headline_en": "C9410 not powering down after \"%CMRP_ENVMON-3-TEMP_SYS_SHUTDOWN_NOW\" is observed",
+      "headline_ja": "「%CMRP_ENVMON-3-TEMP_SYS_SHUTDOWN_NOW」が検出された後、C9410が電源を落とさない",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5 | IOS XE 26.1系 / 修正済み: 26.1.2",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-10-14",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwt32132",
+      "headline_en": "Switch Ports showing blinking amber after Power is restored on switch.",
+      "headline_ja": "スイッチの電源が復旧した後、スイッチのポートが点滅するオレンジ色になっている。",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5 | IOS XE 26.1系 / 修正済み: 26.1.2 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-10-14",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwt44802",
+      "headline_en": "Constant flood of Msgs seen on console \"Could not get EEE Status response\" with telemetry enabled",
+      "headline_ja": "テレメトリ有効時に、コンソールに「EEEステータスの応答が取得できませんでした」というメッセージが大量に表示され続ける。",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-10-14",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwu37196",
+      "headline_en": "10G link flaps or becomes suspended on C9400-LC-24XS/48XS with SFP-10G optics",
+      "headline_ja": "SFP-10G モジュールを搭載した C9400-LC-24XS/48XS において、10G リンクがフラップしたり、サスペンド状態になったりする場合",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-10-14",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCww25527",
+      "headline_en": "Prevent C9400-SUP-1/1XL Boot Failure During SSD Hardware Faults",
+      "headline_ja": "SSDのハードウェア障害発生時のC9400-SUP-1/1XLの起動失敗を防ぐ",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.5",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-10-14",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCws01065",
+      "headline_en": "Catalyst 9400 Series: Packet Loss May Occur With Intel I219-LM Hosts At 1G",
+      "headline_ja": "Catalyst 9400 シリーズ：1 Gbps 環境で Intel I219‑LM ホストにパケットロスが発生する可能性があります。",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.3 | IOS XE 26.1系 / 修正済み: 26.1.1 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-09-28",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCws83145",
+      "headline_en": "Datapath stuck at the PHY layer inside Bell LC after SWO",
+      "headline_ja": "SWO実行後、Bell LC内部のPHY層でデータパスがスタックした",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.3 | IOS XE 26.1系 / 修正済み: 26.1.1 | IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-18/release_notes/ol-17-18-9400.html",
+      "date": "2026-09-28",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCwu77294",
+      "headline_en": "C9500X",
+      "headline_ja": "C9500X",
+      "versions": "IOS XE 26.2系 / 修正済み: 26.2.1",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/26-2/release_notes/ol-26-2-x-9500.html",
+      "date": "2026-09-28",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -346,7 +781,7 @@
       "kev": false,
       "epss": 0.00408,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 9.0)",
@@ -360,7 +795,7 @@
       "kev": false,
       "epss": 0.0026,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -374,7 +809,7 @@
       "kev": false,
       "epss": 0.00327,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -388,7 +823,7 @@
       "kev": false,
       "epss": 0.00277,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -402,7 +837,7 @@
       "kev": false,
       "epss": 0.00277,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -416,7 +851,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -430,7 +865,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -444,7 +879,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -458,7 +893,7 @@
       "kev": false,
       "epss": 0.00328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -472,7 +907,7 @@
       "kev": false,
       "epss": 0.00353,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.3)",
@@ -486,7 +921,7 @@
       "kev": false,
       "epss": 0.00158,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -500,7 +935,22 @@
       "kev": false,
       "epss": 0.0032,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCwi47390, CSCwi62000, CSCwk10769, CSCwm88713, CSCwo07961",
+      "headline_en": "C9500X",
+      "headline_ja": "C9500X",
+      "versions": "IOS XE 17.15系 / 修正済み: 17.15.6",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-15/release_notes/ol-17-15-9500.html",
+      "date": "2026-08-05",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS -)",
@@ -514,7 +964,7 @@
       "kev": false,
       "epss": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -522,14 +972,14 @@
       "headline_en": "Faulty/Flapping Gigabit SFP Causes Unexpected Reboot on Catalyst 9k Switch",
       "headline_ja": "不良/フラッピングするギガビットSFPがCatalyst 9kスイッチで予期せぬ再起動を引き起こす。",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-04-15",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -537,14 +987,14 @@
       "headline_en": "C9300X-24HX-A System FCS Error on port1 and port3 when no Network Module is inserted.",
       "headline_ja": "C9300X-24HX-A システム：ネットワークモジュールが挿入されていない場合、ポート1およびポート3でFCSエラーが発生する。",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-04-15",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -552,14 +1002,14 @@
       "headline_en": "9350 - ARP and DHCP fail to be copied to switch control plane on multi-asic switches",
       "headline_ja": "9350 - マルチASICスイッチにおいて、ARPおよびDHCPがスイッチのコントロールプレーンにコピーされない",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-04-15",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -567,14 +1017,14 @@
       "headline_en": "C9300 // Configuration of stack member interfaces defaulted after stack reload",
       "headline_ja": "C9300 // スタックメンバー インターフェイスの設定がスタック リロード後にデフォルトに戻されました",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-04-15",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -582,14 +1032,14 @@
       "headline_en": "C9350-48T on 17.18.01: Per Port DHCP doesn't assign static IP's",
       "headline_ja": "C9350-48T（17.18.01）：ポートごとのDHCPで静的IPアドレスが割り当てられない",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-04-15",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -597,14 +1047,164 @@
       "headline_en": "Cat9300 switch high packet drops causing reachability issue after switch reload. Issue is specific to 1G port.",
       "headline_ja": "Cat9300スイッチで、スイッチの再起動後にパケットのドロップ率が高くなり、到達性に関する問題が発生しています。この問題は1Gポートに限定されています。",
       "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/release_notes/ol-17-18-9300.html",
       "date": "2026-04-15",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCws28363",
+      "headline_en": "9200 suddenly stops flow sending to SWC(uploading stuck)",
+      "headline_ja": "9200 が突然、SWC へのフロー送信を停止し（アップロードが停止）",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.3",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-18/release_notes/ol-17-18-9200.html",
+      "date": "2026-04-15",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwk47641",
+      "headline_en": "module 8 randomly fails its POST in C9400 swiches. PHY Loopback test is failing.",
+      "headline_ja": "C9400スイッチにおいて、モジュール8のPOSTがランダムに失敗します。PHYループバックテストが失敗しています。",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwo84496",
+      "headline_en": "Ports from C9400-LC-48H/C9400-LC-48P/C9400-LC-48U with HW rev 7.0 not coming up when we set manually full duplex.",
+      "headline_ja": "ハードウェアリビジョン 7.0 の C9400-LC-48H/C9400-LC-48P/C9400-LC-48U のポートは、手動で全二重モードに設定しても起動しません。",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwo92569",
+      "headline_en": "AC and DC power supplies remaining in power-off state after turning off from circuit breaker",
+      "headline_ja": "回路ブレーカーで電源を切った後も、ACおよびDC電源は電源オフの状態のまま残ります。",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwp29406",
+      "headline_en": "CLI to Power Cycle Peer SUP needed to handle SUP incompatibility condition (not recoverable by SOFT OIR). Requires physical OIR today.",
+      "headline_ja": "SUPの非互換性状態（SOFT OIRでは回復不可）に対処するには、ピアSUPの電源再投入（CLI）が必要。現時点では物理的なOIRが必要である。",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwp85923",
+      "headline_en": "Segmentation Fault in cman_fp Due to Invalid Access",
+      "headline_ja": "無効なアクセスによる cman_fp でのセグメンテーションフォールト",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwq89734",
+      "headline_en": "Catalyst 9000: Interface Total Output Drops Counter May Show Very Large False Values",
+      "headline_ja": "Catalyst 9000：インターフェースの総出力ドロップカウンタが非常に大きな誤った値を示すことがあります",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwr70792",
+      "headline_en": "IOS PHY loopback test fails on connected ports",
+      "headline_ja": "接続されたポートでIOS PHYループバックテストが失敗する",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwr83127",
+      "headline_en": "C9400-LC-48S/C9400-LC-24S line card with SVL DAD link configuration sees ports fail to link up",
+      "headline_ja": "SVL DADリンク構成のC9400-LC-48S/C9400-LC-24Sラインカードでは、ポートがリンクアップしない",
+      "versions": "IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/26-x/release_notes/ol-26-1-x-9400.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCwp61147",
+      "headline_en": "C9500X",
+      "headline_ja": "C9500X",
+      "versions": "IOS XE 17.18系 / 修正済み: 17.18.2 | IOS XE 26.1系 / 修正済み: 26.1.1",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-18/release_notes/ol-17-18-9500.html",
+      "date": "2026-04-10",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -618,7 +1218,7 @@
       "kev": false,
       "epss": 0.00412,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -632,7 +1232,7 @@
       "kev": false,
       "epss": 0.00415,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -646,7 +1246,7 @@
       "kev": false,
       "epss": 0.00415,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -660,7 +1260,7 @@
       "kev": false,
       "epss": 0.00333,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -674,7 +1274,7 @@
       "kev": false,
       "epss": 0.00195,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -688,7 +1288,7 @@
       "kev": false,
       "epss": 0.00106,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -702,7 +1302,7 @@
       "kev": false,
       "epss": 0.00111,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -716,7 +1316,7 @@
       "kev": false,
       "epss": 0.00186,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -730,7 +1330,7 @@
       "kev": false,
       "epss": 0.00183,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -744,7 +1344,7 @@
       "kev": false,
       "epss": 0.0032,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -758,7 +1358,7 @@
       "kev": false,
       "epss": 0.00333,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.8)",
@@ -772,7 +1372,7 @@
       "kev": false,
       "epss": 0.00229,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -780,14 +1380,44 @@
       "headline_en": "Linkflap is detected on the opposing device of C9300X connected to vertically aligned C9300X ports.",
       "headline_ja": "リンクフラップが、垂直に配置されたC9300Xポートに接続されたC9300Xの対向デバイスで検出されました。",
       "versions": "IOS XE 17.15系 / 修正済み: 17.15.5 | IOS XE 17.18系 / 修正済み: 17.18.2",
-      "product": "IOS XE",
+      "product": "IOS XE（Catalyst 9300）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/release_notes/ol-17-15-9300.html",
       "date": "2026-02-25",
       "cvss": null,
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwi77726",
+      "headline_en": "%TDLDB-3-DBPERSIST_OPERATION_FAILURE error and unable to save config",
+      "headline_ja": "%TDLDB-3-DBPERSIST_OPERATION_FAILURE エラー と 設定を保存できません",
+      "versions": "IOS XE 17.15系 / 修正済み: 17.15.5",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/release_notes/ol-17-15-9200.html",
+      "date": "2026-02-25",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwo35491",
+      "headline_en": "\"show int transciever\" randomly shows empty output",
+      "headline_ja": "「show int transciever」を実行すると、ランダムに出力が空になることがある",
+      "versions": "IOS XE 17.15系 / 修正済み: 17.15.5",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-15/release_notes/ol-17-15-9200.html",
+      "date": "2026-02-25",
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 9.0)",
@@ -801,7 +1431,7 @@
       "kev": false,
       "epss": 0.07644,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -815,7 +1445,7 @@
       "kev": false,
       "epss": 0.00572,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -829,7 +1459,7 @@
       "kev": false,
       "epss": 0.00512,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -843,7 +1473,7 @@
       "kev": false,
       "epss": 0.00498,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -857,7 +1487,7 @@
       "kev": true,
       "epss": 0.43846,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -871,7 +1501,7 @@
       "kev": false,
       "epss": 0.00458,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -885,7 +1515,7 @@
       "kev": false,
       "epss": 0.00233,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -899,7 +1529,7 @@
       "kev": false,
       "epss": 0.00165,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -913,7 +1543,7 @@
       "kev": false,
       "epss": 0.00194,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -927,7 +1557,7 @@
       "kev": false,
       "epss": 0.00132,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -941,7 +1571,7 @@
       "kev": false,
       "epss": 0.00335,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -955,7 +1585,7 @@
       "kev": false,
       "epss": 0.00314,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -969,7 +1599,7 @@
       "kev": false,
       "epss": 0.00392,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -983,7 +1613,7 @@
       "kev": false,
       "epss": 0.00229,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -997,7 +1627,7 @@
       "kev": false,
       "epss": 0.00551,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1011,7 +1641,7 @@
       "kev": false,
       "epss": 0.00773,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.6)",
@@ -1025,7 +1655,7 @@
       "kev": false,
       "epss": 0.00773,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 10.0)",
@@ -1039,7 +1669,7 @@
       "kev": false,
       "epss": 0.28402,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1053,7 +1683,7 @@
       "kev": false,
       "epss": 0.00923,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1067,7 +1697,7 @@
       "kev": false,
       "epss": 0.00571,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1081,7 +1711,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1095,7 +1725,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1109,7 +1739,7 @@
       "kev": false,
       "epss": 0.0049,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1123,7 +1753,7 @@
       "kev": false,
       "epss": 0.00237,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1137,7 +1767,7 @@
       "kev": false,
       "epss": 0.00248,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1151,7 +1781,7 @@
       "kev": false,
       "epss": 0.00254,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1165,7 +1795,7 @@
       "kev": false,
       "epss": 0.00254,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1179,7 +1809,7 @@
       "kev": false,
       "epss": 0.00175,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1193,7 +1823,7 @@
       "kev": false,
       "epss": 0.00174,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1207,7 +1837,7 @@
       "kev": false,
       "epss": 0.00462,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1221,7 +1851,7 @@
       "kev": false,
       "epss": 0.00433,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1235,7 +1865,7 @@
       "kev": false,
       "epss": 0.00177,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1249,7 +1879,7 @@
       "kev": false,
       "epss": 0.0034,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1263,7 +1893,7 @@
       "kev": false,
       "epss": 0.00541,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1277,7 +1907,7 @@
       "kev": false,
       "epss": 0.00433,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1291,7 +1921,7 @@
       "kev": false,
       "epss": 0.00349,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1305,7 +1935,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1319,7 +1949,7 @@
       "kev": false,
       "epss": 0.00426,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1333,7 +1963,7 @@
       "kev": false,
       "epss": 0.00778,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1347,7 +1977,7 @@
       "kev": false,
       "epss": 0.00759,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1361,7 +1991,7 @@
       "kev": false,
       "epss": 0.005,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1375,7 +2005,7 @@
       "kev": false,
       "epss": 0.00575,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1389,7 +2019,7 @@
       "kev": false,
       "epss": 0.0098,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1403,7 +2033,7 @@
       "kev": false,
       "epss": 0.00568,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1417,7 +2047,7 @@
       "kev": false,
       "epss": 0.00662,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1431,7 +2061,7 @@
       "kev": false,
       "epss": 0.0086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1445,7 +2075,7 @@
       "kev": false,
       "epss": 0.0063,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -1459,7 +2089,7 @@
       "kev": false,
       "epss": 0.00298,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1473,7 +2103,7 @@
       "kev": false,
       "epss": 0.00264,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -1487,7 +2117,7 @@
       "kev": false,
       "epss": 0.00417,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -1501,7 +2131,7 @@
       "kev": false,
       "epss": 0.00276,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1515,7 +2145,7 @@
       "kev": false,
       "epss": 0.00257,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1529,7 +2159,7 @@
       "kev": false,
       "epss": 0.00256,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS 6.1)",
@@ -1543,7 +2173,7 @@
       "kev": false,
       "epss": 0.00498,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1557,7 +2187,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1571,7 +2201,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1585,7 +2215,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1599,7 +2229,7 @@
       "kev": false,
       "epss": 0.00816,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1613,7 +2243,7 @@
       "kev": false,
       "epss": 0.00256,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1627,7 +2257,7 @@
       "kev": false,
       "epss": 0.00322,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -1641,7 +2271,7 @@
       "kev": false,
       "epss": 0.00726,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1655,7 +2285,7 @@
       "kev": false,
       "epss": 0.00546,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1669,7 +2299,7 @@
       "kev": false,
       "epss": 0.00188,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS 5.9)",
@@ -1683,7 +2313,7 @@
       "kev": false,
       "epss": 0.00249,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -1697,7 +2327,7 @@
       "kev": false,
       "epss": 0.00451,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.6)",
@@ -1711,7 +2341,7 @@
       "kev": false,
       "epss": 0.00102,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -1725,7 +2355,7 @@
       "kev": false,
       "epss": 0.00146,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -1739,7 +2369,7 @@
       "kev": true,
       "epss": 0.92938,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 10.0)",
@@ -1753,7 +2383,7 @@
       "kev": true,
       "epss": 0.99781,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1767,7 +2397,7 @@
       "kev": false,
       "epss": 0.00682,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1781,7 +2411,7 @@
       "kev": false,
       "epss": 0.0099,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1795,7 +2425,7 @@
       "kev": false,
       "epss": 0.00866,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1809,7 +2439,7 @@
       "kev": false,
       "epss": 0.00935,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1823,7 +2453,7 @@
       "kev": false,
       "epss": 0.00877,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1837,7 +2467,7 @@
       "kev": false,
       "epss": 0.00866,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.0)",
@@ -1851,7 +2481,7 @@
       "kev": false,
       "epss": 0.00785,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.6)",
@@ -1865,7 +2495,7 @@
       "kev": true,
       "epss": 0.02504,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -1879,7 +2509,7 @@
       "kev": false,
       "epss": 0.00267,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1893,7 +2523,7 @@
       "kev": false,
       "epss": 0.00951,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1907,7 +2537,7 @@
       "kev": false,
       "epss": 0.0098,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1921,7 +2551,7 @@
       "kev": false,
       "epss": 0.0098,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1935,7 +2565,7 @@
       "kev": false,
       "epss": 0.00206,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -1949,7 +2579,7 @@
       "kev": false,
       "epss": 0.00222,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1963,7 +2593,7 @@
       "kev": false,
       "epss": 0.00303,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -1977,7 +2607,7 @@
       "kev": false,
       "epss": 0.00775,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -1991,7 +2621,7 @@
       "kev": false,
       "epss": 0.00684,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2005,7 +2635,7 @@
       "kev": false,
       "epss": 0.01714,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2019,7 +2649,7 @@
       "kev": false,
       "epss": 0.00375,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2033,7 +2663,7 @@
       "kev": false,
       "epss": 0.00168,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.2)",
@@ -2047,7 +2677,7 @@
       "kev": false,
       "epss": 0.01437,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2061,7 +2691,7 @@
       "kev": false,
       "epss": 0.01022,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2075,7 +2705,7 @@
       "kev": false,
       "epss": 0.01053,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -2089,7 +2719,7 @@
       "kev": false,
       "epss": 0.00974,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2103,7 +2733,7 @@
       "kev": false,
       "epss": 0.00304,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2117,7 +2747,7 @@
       "kev": false,
       "epss": 0.00221,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.6)",
@@ -2131,7 +2761,7 @@
       "kev": false,
       "epss": 0.00289,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2145,7 +2775,7 @@
       "kev": false,
       "epss": 0.0127,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2159,7 +2789,7 @@
       "kev": false,
       "epss": 0.01355,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2173,7 +2803,7 @@
       "kev": false,
       "epss": 0.01084,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2187,7 +2817,7 @@
       "kev": false,
       "epss": 0.01327,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.9)",
@@ -2201,7 +2831,7 @@
       "kev": false,
       "epss": 0.00362,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2215,7 +2845,7 @@
       "kev": false,
       "epss": 0.00845,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2229,7 +2859,7 @@
       "kev": false,
       "epss": 0.01165,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2243,7 +2873,7 @@
       "kev": false,
       "epss": 0.0021,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2257,7 +2887,7 @@
       "kev": false,
       "epss": 0.01155,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2271,7 +2901,7 @@
       "kev": false,
       "epss": 0.01495,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2285,7 +2915,7 @@
       "kev": false,
       "epss": 0.01346,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2299,7 +2929,7 @@
       "kev": false,
       "epss": 0.00961,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2313,7 +2943,7 @@
       "kev": false,
       "epss": 0.00232,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -2327,7 +2957,7 @@
       "kev": false,
       "epss": 0.01149,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2341,7 +2971,7 @@
       "kev": false,
       "epss": 0.00523,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2355,7 +2985,7 @@
       "kev": false,
       "epss": 0.01175,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2369,7 +2999,7 @@
       "kev": false,
       "epss": 0.0131,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -2383,7 +3013,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -2397,7 +3027,7 @@
       "kev": false,
       "epss": 0.01605,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2411,7 +3041,7 @@
       "kev": false,
       "epss": 0.00307,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 10.0)",
@@ -2425,7 +3055,7 @@
       "kev": false,
       "epss": 0.02964,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -2439,7 +3069,7 @@
       "kev": false,
       "epss": 0.02629,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -2453,7 +3083,7 @@
       "kev": false,
       "epss": 0.01758,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2467,7 +3097,7 @@
       "kev": false,
       "epss": 0.0139,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2481,7 +3111,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2495,7 +3125,7 @@
       "kev": false,
       "epss": 0.00978,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2509,7 +3139,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -2523,7 +3153,7 @@
       "kev": false,
       "epss": 0.01187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -2537,7 +3167,7 @@
       "kev": false,
       "epss": 0.01069,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2551,7 +3181,7 @@
       "kev": false,
       "epss": 0.00783,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2565,7 +3195,7 @@
       "kev": false,
       "epss": 0.00389,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2579,7 +3209,7 @@
       "kev": false,
       "epss": 0.0036,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2593,7 +3223,7 @@
       "kev": false,
       "epss": 0.01187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2607,7 +3237,7 @@
       "kev": false,
       "epss": 0.00357,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2621,7 +3251,7 @@
       "kev": false,
       "epss": 0.00357,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2635,7 +3265,7 @@
       "kev": false,
       "epss": 0.00245,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -2649,7 +3279,7 @@
       "kev": false,
       "epss": 0.00266,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -2663,7 +3293,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -2677,7 +3307,7 @@
       "kev": false,
       "epss": 0.00909,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2691,7 +3321,7 @@
       "kev": false,
       "epss": 0.0025,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -2705,7 +3335,7 @@
       "kev": false,
       "epss": 0.01006,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -2719,7 +3349,7 @@
       "kev": false,
       "epss": 0.01194,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2733,7 +3363,7 @@
       "kev": false,
       "epss": 0.01565,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2747,7 +3377,7 @@
       "kev": false,
       "epss": 0.01566,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -2761,7 +3391,7 @@
       "kev": false,
       "epss": 0.03466,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -2775,7 +3405,7 @@
       "kev": false,
       "epss": 0.02365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2789,7 +3419,7 @@
       "kev": false,
       "epss": 0.00252,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2803,7 +3433,7 @@
       "kev": false,
       "epss": 0.00231,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -2817,7 +3447,7 @@
       "kev": false,
       "epss": 0.01679,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2831,7 +3461,7 @@
       "kev": false,
       "epss": 0.00422,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2845,7 +3475,7 @@
       "kev": false,
       "epss": 0.00629,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.3)",
@@ -2859,7 +3489,7 @@
       "kev": false,
       "epss": 0.0036,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -2873,7 +3503,7 @@
       "kev": false,
       "epss": 0.07429,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2887,7 +3517,7 @@
       "kev": false,
       "epss": 0.00234,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2901,7 +3531,7 @@
       "kev": false,
       "epss": 0.0039,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2915,7 +3545,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2929,7 +3559,7 @@
       "kev": false,
       "epss": 0.00251,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -2943,7 +3573,7 @@
       "kev": false,
       "epss": 0.00323,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.6)",
@@ -2957,7 +3587,7 @@
       "kev": false,
       "epss": 0.00266,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2971,7 +3601,7 @@
       "kev": false,
       "epss": 0.00281,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -2985,7 +3615,7 @@
       "kev": false,
       "epss": 0.00293,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2999,7 +3629,7 @@
       "kev": false,
       "epss": 0.02444,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3013,7 +3643,7 @@
       "kev": false,
       "epss": 0.01335,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3027,7 +3657,7 @@
       "kev": false,
       "epss": 0.00288,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3041,7 +3671,7 @@
       "kev": false,
       "epss": 0.00322,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3055,7 +3685,7 @@
       "kev": false,
       "epss": 0.00355,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.8)",
@@ -3069,7 +3699,7 @@
       "kev": false,
       "epss": 0.00669,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3083,7 +3713,7 @@
       "kev": false,
       "epss": 0.00328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3097,7 +3727,7 @@
       "kev": false,
       "epss": 0.00241,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -3111,7 +3741,7 @@
       "kev": false,
       "epss": 0.00989,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS 9.8)",
@@ -3125,7 +3755,7 @@
       "kev": true,
       "epss": 0.99479,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.8)",
@@ -3139,7 +3769,772 @@
       "kev": true,
       "epss": 0.70354,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvq72472",
+      "headline_en": "Private-vlan mapping XXX configuration under SVI is lost from run config after switch reload",
+      "headline_ja": "スイッチのリロード後、SVI 下のプライベート VLAN マッピング XXX の設定が実行設定から消失する",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr87767",
+      "headline_en": "PDs not detected and powered up on 9300 with 2-pair cables",
+      "headline_ja": "2ペアケーブルを使用した場合、9300でPDが検出されず、電源が入らない",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvr88090",
+      "headline_en": "Cat9300 crash on running show platform software fed switch 1 fss abstraction",
+      "headline_ja": "Cat9300 が「show platform software fed switch 1 fss abstraction」を実行中にクラッシュする。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvr92287",
+      "headline_en": "EPC with packet-len opt breaks CPU in-band path for bigger frames",
+      "headline_ja": "EPCのパケット長オプションは、より大きなフレームでCPUのインバンドパスを破壊します",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvr92660",
+      "headline_en": "STP BPDUs not being sent from FED to IOSd",
+      "headline_ja": "FEDからIOSdへSTP BPDUが送信されていない",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvr98281",
+      "headline_en": "After valid ip conflict, SVI admin down responds to GARP",
+      "headline_ja": "有効な IP コンフリクトが起きた後、SVI が管理ダウンになると GARP が応答します。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr98683",
+      "headline_en": "During repeated reload test one of the switch members in a stack may takes more time to come up",
+      "headline_ja": "リロードテストを繰り返す際、スタック内のスイッチメンバーのひとつが起動に時間がかかることがあります。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvr99132",
+      "headline_en": "SPANed multicast packet reduced TTL",
+      "headline_ja": "SPANedマルチキャストパケットのTTLが短縮された",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvs14893",
+      "headline_en": "802.1x-MultiAuth/MultiDomain: C9K - Traffic drop in egress direction for Data-Vlan on a Auth port",
+      "headline_ja": "802.1x-MultiAuth/MultiDomain: C9K - 認証ポート上のデータVLANにおける送信方向のトラフィックが途切れる",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvu13029",
+      "headline_en": "Intermittent Link Flaps on mGig Cat9300 switches to mGig capable endpoints",
+      "headline_ja": "mGig Cat9300スイッチとmGig対応エンドポイント間のリンクが断続的に不安定になる",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvs22896",
+      "headline_en": "DHCPv6 RELAY-REPLY packet is being dropped",
+      "headline_ja": "DHCPv6 RELAY-REPLY パケットがドロップされています。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvs84212",
+      "headline_en": "DHCP server sends out a NAK packet during DHCP renewal process.",
+      "headline_ja": "DHCPサーバーは、DHCPの更新処理中にNAKパケットを送信します。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvs97551",
+      "headline_en": "Unable to use VLAN range 4084-4095 for any business operations",
+      "headline_ja": "VLAN範囲4084～4095は、いかなる業務用途にも使用できません",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvt13518",
+      "headline_en": "QoS ACL matching incorrectly when udp range is used",
+      "headline_ja": "UDP範囲を使用した場合、QoS ACLの照合が正しく行われない",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300, 9400)",
+      "id": "CSCvt27720",
+      "headline_en": "Interface remains down, down after changing access vlan and bouncing interface.",
+      "headline_ja": "インターフェースはダウンしたままで、アクセスVLANを変更しインターフェースをリセットした後もダウンです。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300, 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvu15010",
+      "headline_en": "CMAND crash on 9300 FIAB",
+      "headline_ja": "9300 FIAB での CMAND のクラッシュ",
+      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300, 9500)",
+      "id": "CSCvz85562",
+      "headline_en": "Link may not come up between C9300 and C9500 at 25G with SFP-10/25G-CSR-S",
+      "headline_ja": "SFP-10/25G-CSR-S を使用した場合、C9300 と C9500 間の 25G 接続が確立されない可能性があります。",
+      "versions": "IOS XE 17.3系 / 修正済み: 17.3.5 | IOS XE 17.6系 / 修正済み: 17.6.3 | IOS XE 17.7系 / 未修正（17.7.x の Open Caveats） | IOS XE 17.8系 / 修正済み: 17.8.1",
+      "product": "IOS XE（Catalyst 9300, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvv82624",
+      "headline_en": "C9130 AP having issue with Speed Auto Negotiion on MGIG port with C9300-48UXM",
+      "headline_ja": "C9130 APがC9300-48UXMのMGIGポートで速度自動ネゴシエーションに問題があります",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvv91619",
+      "headline_en": "Crash seen after removing/defaulting REP interfaces using range config",
+      "headline_ja": "range config を使用して REP インターフェースを削除またはデフォルト設定に戻した後にクラッシュが発生した",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvw17155",
+      "headline_en": "Notification timer Expired for RF Client: Inline Power rf client(505)",
+      "headline_ja": "RFクライアントの通知タイマーが期限切れになりました：Inline Power rf client(505)",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvw17869",
+      "headline_en": "Uplink port goes down after \"no switchport\" is issued",
+      "headline_ja": "「no switchport」を実行した後、アップリンクポートがダウンします。",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
+      "id": "CSCvw67128",
+      "headline_en": "Purchase info should be protected and shouldn't be able to erase.",
+      "headline_ja": "購入情報は保護されるべきであり、削除できないようにすべきです。",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200, 9300, 9400, 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300, 9400)",
+      "id": "CSCvx99784",
+      "headline_en": "CPU drop was seen when more than 1.4Gbps traffic come to CPU",
+      "headline_ja": "CPUへのトラフィックが1.4Gbpsを超えると、CPUの負荷低下が見られた",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300, 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw22989",
+      "headline_en": "Static mode Dual Signature Powered Device can draw more than its class values on C9300",
+      "headline_ja": "クラス値を超える電流を引き出すことができる、スタティックモードデュアルシグネチャ電源装置（C9300）",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw79182",
+      "headline_en": "Dynamic power budget values in Ring stack-power on C9300",
+      "headline_ja": "C9300におけるリング・スタック・パワーの動的電力バジェット値",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw99523",
+      "headline_en": "Dynamic power budget negotiation take too long in Ring stack-power on C9300",
+      "headline_ja": "C9300のRingスタック電源において、動的な電力バジェットのネゴシエーションに時間がかかりすぎる",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats） | IOS XE 17.6系 / 未修正（17.6.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwb17436",
+      "headline_en": "traffic drop and Rcv-Err when c9300 mgig switch 10g port connected with 2960 1gig ethernet port",
+      "headline_ja": "c9300 Mgigスイッチの10Gポートを2960の1Gイーサネットポートに接続したときに、トラフィックがドロップし、Rcv‑Errが発生する。",
+      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwa06718",
+      "headline_en": "9500X Reload: No control packet flow due to which all protocols failing b/w 9500X and 9300L",
+      "headline_ja": "9500Xの再起動：制御パケットのフローがないため、9500Xと9300L間のすべてのプロトコルが機能しなくなっている",
+      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9300）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCvr37065",
+      "headline_en": "C9200L kernel Oops jumbo packets",
+      "headline_ja": "C9200L カーネル Oops ジャンボパケット",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-1/release_notes/ol-17-1-9200.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwc15574",
+      "headline_en": "Mgig Cat9200 incrementing FCS-Err/Rcv-Err when mGig port connected to 1Gig ports on IE4K",
+      "headline_ja": "mGig Cat9200：IE4Kの1GigポートにmGigポートを接続すると、FCS-Err/Rcv-Errが増加する",
+      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats） | IOS XE 17.6系 / 未修正（17.6.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-3/release_notes/ol-17-3-9200.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCwe52478",
+      "headline_en": "9200L incompatibility with MC5320",
+      "headline_ja": "9200LとMC5320の互換性がない",
+      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-3/release_notes/ol-17-3-9200.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCvw08075",
+      "headline_en": "C9200L: Port remains down/down after repeating connect/disconnect of the cable",
+      "headline_ja": "C9200L：ケーブルの接続・切断を繰り返すと、ポートがダウン/ダウンのままになる。",
+      "versions": "IOS XE 17.3系 / 修正済み: 17.3.3 | IOS XE 17.4系 / 未修正（17.4.x の Open Caveats） | IOS XE 17.5系 / 修正済み: 17.5.1 | IOS XE 17.6系 / 修正済み: 17.6.1",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-3/release_notes/ol-17-3-9200.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCvu74513",
+      "headline_en": "ERR_DISABLE: gbic-invalid error detected on 40G CU1M, putting 40G CU1M in err-disable state",
+      "headline_ja": "ERR_DISABLE: 40G CU1M で gbic-invalid エラーが検出されました。40G CU1M を err-disable 状態にします。",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-4/release_notes/ol-17-4-9200.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9200)",
+      "id": "CSCvx58145",
+      "headline_en": "9200L: EEM is not working at the timing of stack switchover",
+      "headline_ja": "9200L：スタック切り替えのタイミングで EEM が機能しない",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9200）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-5/release_notes/ol-17-5-9200.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvr43553",
+      "headline_en": "C9400-LC-24XS LC went into faulty state with few ports in err-disabled state, after chassis reload",
+      "headline_ja": "C9400-LC-24XS LC は、いくつかのポートがエラー無効状態になったまま、シャーシをリロードした後、故障状態になりました。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-1/release_notes/ol-17-1-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvr88026",
+      "headline_en": "C9407R Power setting, default to combine after reload",
+      "headline_ja": "C9407R 電源設定、リロード後はデフォルトで結合する",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-1/release_notes/ol-17-1-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvr90237",
+      "headline_en": "Mulitple issues seen if we do SSO with MKA MACsec on Sup ports.",
+      "headline_ja": "SupポートでMKA MACsecを使用したSSOを行うと、複数の問題が発生する。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-1/release_notes/ol-17-1-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvs00513",
+      "headline_en": "iomd crash and LCs in faulty states after autoLC shutdown and config shut/no shut",
+      "headline_ja": "autoLCのシャットダウンおよび設定の shut/no shut 後に、iomd がクラッシュし、LC が不良状態になる。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-1/release_notes/ol-17-1-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvt22293",
+      "headline_en": "Supervisor C9400-SUP-1XL reload with reason \"CPU Usage due to Memory Pressure exceeds threshold\"",
+      "headline_ja": "スーパーバイザー C9400-SUP-1XL が、「メモリ負荷による CPU 使用率がしきい値を超えた」という理由で再起動しました。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-2/release_notes/ol-17-2-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvt27570",
+      "headline_en": "interface with 100FX SFP stuck in up-state",
+      "headline_ja": "100FX SFPを搭載したインターフェースが「up」状態に固定されている",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-2/release_notes/ol-17-2-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvv86775",
+      "headline_en": "9400 SVL damages the startup config on bootup when CSSM unreachable",
+      "headline_ja": "CSSMが利用できない場合、起動時に9400 SVLがスタートアップ設定を破損させます。",
+      "versions": "IOS XE 17.3系 / 修正済み: 17.3.5 | IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-3/release_notes/ol-17-3-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvv60320",
+      "headline_en": "Cat9400: Line protocol flap observed in specific interface frequently on C9400-LC-24S/48S",
+      "headline_ja": "Cat9400：C9400-LC-24S/48Sにおいて、特定のインターフェースで頻繁にラインプロトコルフラップが観測される",
+      "versions": "IOS XE 17.3系 / 修正済み: 17.3.3 | IOS XE 17.4系 / 未修正（17.4.x の Open Caveats） | IOS XE 17.5系 / 修正済み: 17.5.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-3/release_notes/ol-17-3-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvx22097",
+      "headline_en": "interface running-config turns to default and no display in \"show interface status\"",
+      "headline_ja": "interface running-config が default に切り替わり、「show interface status」で表示されない",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-5/release_notes/ol-17-5-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCvx66769",
+      "headline_en": "Interface does not up if 100/full is set in certain port",
+      "headline_ja": "特定のポートで100/Fullに設定すると、インターフェースがアップしません。",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-5/release_notes/ol-17-5-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwa75659",
+      "headline_en": "Cat9400X: Support for DAC cables on cat9400X platform",
+      "headline_ja": "Cat9400X：Cat9400XプラットフォームにおけるDACケーブルのサポート",
+      "versions": "IOS XE 17.7系 / 未修正（17.7.x の Open Caveats） | IOS XE 17.8系 / 修正済み: 17.8.1",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-7/release_notes/ol-17-7-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9400)",
+      "id": "CSCwb51578",
+      "headline_en": "C9400-SUP-2/C9400-SUP-2XL HundredGigE link flap with SR4 or LR4 optic",
+      "headline_ja": "C9400-SUP-2/C9400-SUP-2XL SR4またはLR4光モジュールを搭載したHundredGigEリンクフラップ",
+      "versions": "IOS XE 17.7系 / 未修正（17.7.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9400）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/17-7/release_notes/ol-17-7-9400.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCvr90477",
+      "headline_en": "All models",
+      "headline_ja": "すべてのモデル",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-1/release_notes/ol-17-1-9500.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCvp71508, CSCvq32597, CSCvq86372, CSCvr68056, CSCvr96863",
+      "headline_en": "Catalyst 9500 High Performance",
+      "headline_ja": "Catalyst 9500 ハイパフォーマンス",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-1/release_notes/ol-17-1-9500.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCvt99971, CSCvv77365, CSCwa17838",
+      "headline_en": "All models",
+      "headline_ja": "すべてのモデル",
+      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-3/release_notes/ol-17-3-9500.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCvk13860, CSCvs74735, CSCvt41614, CSCvu65604, CSCvv62890, CSCwc01376, CSCwc77392, CSCwe46621, CSCwe48591",
+      "headline_en": "Catalyst 9500",
+      "headline_ja": "Catalyst 9500",
+      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-3/release_notes/ol-17-3-9500.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9500)",
+      "id": "CSCwb35186",
+      "headline_en": "Catalyst 9500",
+      "headline_ja": "Catalyst 9500",
+      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
+      "product": "IOS XE（Catalyst 9500）",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-8/release_notes/ol-17-8-9500.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -3668,100 +5063,10 @@
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr92287",
-      "headline_en": "EPC with packet-len opt breaks CPU in-band path for bigger frames",
-      "headline_ja": "EPCのパケット長オプションは、より大きなフレームでCPUのインバンドパスを破壊します",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.6 | IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvt13518",
-      "headline_en": "QoS ACL matching incorrectly when udp range is used",
-      "headline_ja": "UDP範囲を使用した場合、QoS ACLの照合が正しく行われない",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.6 | IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvu13029",
-      "headline_en": "Intermittent Link Flaps on mGig Cat9300 switches to mGig capable endpoints",
-      "headline_ja": "mGig Cat9300スイッチとmGig対応エンドポイント間のリンクが断続的に不安定になる",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.6 | IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
       "id": "CSCvo56403",
       "headline_en": "Standby Switch Stuck in HA Sync config after Stack-Merge",
       "headline_ja": "スタックマージ後にスタンバイスイッチがHA同期設定で詰まっている",
       "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.11系 / 未修正（16.11.x の Open Caveats） | IOS XE 16.12系 / 修正済み: 16.12.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvq72472",
-      "headline_en": "Private-vlan mapping XXX configuration under SVI is lost from run config after switch reload",
-      "headline_ja": "スイッチのリロード後、SVI 下のプライベート VLAN マッピング XXX の設定が実行設定から消失する",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.12系 / 修正済み: 16.12.3 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr88090",
-      "headline_en": "Cat3k/9k crash on running show platform software fed switch 1 fss abstraction",
-      "headline_ja": "Cat3k/9kは、Show Platformソフトウェアを実行中に、スイッチ1のFSS抽象化を処理する際にクラッシュする",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.12系 / 修正済み: 16.12.3 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr98281",
-      "headline_en": "After valid ip conflict, SVI admin down responds to GARP",
-      "headline_ja": "有効な IP コンフリクトが起きた後、SVI が管理ダウンになると GARP が応答します。",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.12系 / 修正済み: 16.12.3 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
       "product": "IOS XE",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
       "date": null,
@@ -3908,342 +5213,12 @@
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr87767",
-      "headline_en": "PDs not detected and powered up on 9300 with 2-pair cables",
-      "headline_ja": "2ペアケーブルを使用した場合、9300でPDが検出されず、電源が入らない",
-      "versions": "IOS XE 16.12系 / 未修正（16.12.x の Open Caveats） | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
       "id": "CSCvs89494",
       "headline_en": "C9300-24UX-A connected to 3rd party device stop packet forwarding",
       "headline_ja": "C9300-24UX-Aがサードパーティ製デバイスに接続されていると、パケット転送が停止する",
       "versions": "IOS XE 16.12系 / 未修正（16.12.x の Open Caveats）",
       "product": "IOS XE",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs22896",
-      "headline_en": "DHCPv6 RELAY-REPLY packet is being dropped",
-      "headline_ja": "DHCPv6 RELAY-REPLY パケットがドロップされています。",
-      "versions": "IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs97551",
-      "headline_en": "Unable to use VLAN range 4084-4095 for any business operations",
-      "headline_ja": "VLAN範囲4084～4095は、いかなる業務用途にも使用できません",
-      "versions": "IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr92660",
-      "headline_en": "STP BPDUs not being sent from FED to IOSd",
-      "headline_ja": "FEDからIOSdへSTP BPDUが送信されていない",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr98683",
-      "headline_en": "During repeated reload test one of the switch members in a stack may takes more time to come up",
-      "headline_ja": "リロードテストを繰り返す際、スタック内のスイッチメンバーのひとつが起動に時間がかかることがあります。",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr99132",
-      "headline_en": "SPANed multicast packet reduced TTL",
-      "headline_ja": "SPANedマルチキャストパケットのTTLが短縮された",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs14893",
-      "headline_en": "802.1x-MultiAuth/MultiDomain: C9K - Traffic drop in egress direction for Data-Vlan on a Auth port",
-      "headline_ja": "802.1x-MultiAuth/MultiDomain: C9K - 認証ポート上のデータVLANにおける送信方向のトラフィックが途切れる",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs84212",
-      "headline_en": "DHCP server sends out a NAK packet during DHCP renewal process.",
-      "headline_ja": "DHCPサーバーは、DHCPの更新処理中にNAKパケットを送信します。",
-      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvt27720",
-      "headline_en": "Interface remains down, down after changing access vlan and bouncing interface.",
-      "headline_ja": "インターフェースはダウンしたままで、アクセスVLANを変更しインターフェースをリセットした後もダウンです。",
-      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvu15010",
-      "headline_en": "CMAND crash on 9300 FIAB",
-      "headline_ja": "9300 FIAB での CMAND のクラッシュ",
-      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvz85562",
-      "headline_en": "Link may not come up between C9300 and C9500 at 25G with SFP-10/25G-CSR-S",
-      "headline_ja": "SFP-10/25G-CSR-S を使用した場合、C9300 と C9500 間の 25G 接続が確立されない可能性があります。",
-      "versions": "IOS XE 17.3系 / 修正済み: 17.3.5 | IOS XE 17.6系 / 修正済み: 17.6.3 | IOS XE 17.7系 / 未修正（17.7.x の Open Caveats） | IOS XE 17.8系 / 修正済み: 17.8.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvv82624",
-      "headline_en": "C9130 AP having issue with Speed Auto Negotiion on MGIG port with C9300-48UXM",
-      "headline_ja": "C9130 APがC9300-48UXMのMGIGポートで速度自動ネゴシエーションに問題があります",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvv91619",
-      "headline_en": "Crash seen after removing/defaulting REP interfaces using range config",
-      "headline_ja": "range config を使用して REP インターフェースを削除またはデフォルト設定に戻した後にクラッシュが発生した",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw17155",
-      "headline_en": "Notification timer Expired for RF Client: Inline Power rf client(505)",
-      "headline_ja": "RFクライアントの通知タイマーが期限切れになりました：Inline Power rf client(505)",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw17869",
-      "headline_en": "Uplink port goes down after \"no switchport\" is issued",
-      "headline_ja": "「no switchport」を実行した後、アップリンクポートがダウンします。",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw67128",
-      "headline_en": "Purchase info should be protected and shouldn't be able to erase.",
-      "headline_ja": "購入情報は保護されるべきであり、削除できないようにすべきです。",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvx99784",
-      "headline_en": "CPU drop was seen when more than 1.4Gbps traffic come to CPU",
-      "headline_ja": "CPUへのトラフィックが1.4Gbpsを超えると、CPUの負荷低下が見られた",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw22989",
-      "headline_en": "Static mode Dual Signature Powered Device can draw more than its class values on C9300",
-      "headline_ja": "クラス値を超える電流を引き出すことができる、スタティックモードデュアルシグネチャ電源装置（C9300）",
-      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw79182",
-      "headline_en": "Dynamic power budget values in Ring stack-power on C9300",
-      "headline_ja": "C9300におけるリング・スタック・パワーの動的電力バジェット値",
-      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw99523",
-      "headline_en": "Dynamic power budget negotiation take too long in Ring stack-power on C9300",
-      "headline_ja": "C9300のRingスタック電源において、動的な電力バジェットのネゴシエーションに時間がかかりすぎる",
-      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats） | IOS XE 17.6系 / 未修正（17.6.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCwb17436",
-      "headline_en": "traffic drop and Rcv-Err when c9300 mgig switch 10g port connected with 2960 1gig ethernet port",
-      "headline_ja": "c9300 Mgigスイッチの10Gポートを2960の1Gイーサネットポートに接続したときに、トラフィックがドロップし、Rcv‑Errが発生する。",
-      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCwa06718",
-      "headline_en": "9500X Reload: No control packet flow due to which all protocols failing b/w 9500X and 9300L",
-      "headline_ja": "9500Xの再起動：制御パケットのフローがないため、9500Xと9300L間のすべてのプロトコルが機能しなくなっている",
-      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
       "date": null,
       "cvss": null,
       "kev": null,

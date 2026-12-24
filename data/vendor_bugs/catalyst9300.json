@@ -1,6 +1,6 @@
 {
   "label": "Catalyst 9300",
-  "generated_at": "2026-12-23T04:58:41+00:00",
+  "generated_at": "2026-12-24T04:59:34+00:00",
   "count": 105,
   "retention_days": 365,
   "rows": [
@@ -17,7 +17,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -32,7 +32,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -47,7 +47,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -62,7 +62,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -77,7 +77,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -92,7 +92,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -107,7 +107,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -122,7 +122,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -137,7 +137,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -152,7 +152,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -167,7 +167,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -182,7 +182,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -197,7 +197,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -212,7 +212,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -227,7 +227,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -242,7 +242,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -257,7 +257,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -272,7 +272,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -287,7 +287,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -302,7 +302,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -317,7 +317,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -332,7 +332,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -347,7 +347,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -362,7 +362,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -377,7 +377,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -392,7 +392,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -407,7 +407,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -422,7 +422,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -437,7 +437,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -451,7 +451,7 @@
       "kev": false,
       "epss": 0.00375,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -465,7 +465,427 @@
       "kev": false,
       "epss": 0.00251,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvq72472",
+      "headline_en": "Private-vlan mapping XXX configuration under SVI is lost from run config after switch reload",
+      "headline_ja": "スイッチのリロード後、SVI 下のプライベート VLAN マッピング XXX の設定が実行設定から消失する",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr87767",
+      "headline_en": "PDs not detected and powered up on 9300 with 2-pair cables",
+      "headline_ja": "2ペアケーブルを使用した場合、9300でPDが検出されず、電源が入らない",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr88090",
+      "headline_en": "Cat9300 crash on running show platform software fed switch 1 fss abstraction",
+      "headline_ja": "Cat9300 が「show platform software fed switch 1 fss abstraction」を実行中にクラッシュする。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr92287",
+      "headline_en": "EPC with packet-len opt breaks CPU in-band path for bigger frames",
+      "headline_ja": "EPCのパケット長オプションは、より大きなフレームでCPUのインバンドパスを破壊します",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr92660",
+      "headline_en": "STP BPDUs not being sent from FED to IOSd",
+      "headline_ja": "FEDからIOSdへSTP BPDUが送信されていない",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr98281",
+      "headline_en": "After valid ip conflict, SVI admin down responds to GARP",
+      "headline_ja": "有効な IP コンフリクトが起きた後、SVI が管理ダウンになると GARP が応答します。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr98683",
+      "headline_en": "During repeated reload test one of the switch members in a stack may takes more time to come up",
+      "headline_ja": "リロードテストを繰り返す際、スタック内のスイッチメンバーのひとつが起動に時間がかかることがあります。",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvr99132",
+      "headline_en": "SPANed multicast packet reduced TTL",
+      "headline_ja": "SPANedマルチキャストパケットのTTLが短縮された",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvs14893",
+      "headline_en": "802.1x-MultiAuth/MultiDomain: C9K - Traffic drop in egress direction for Data-Vlan on a Auth port",
+      "headline_ja": "802.1x-MultiAuth/MultiDomain: C9K - 認証ポート上のデータVLANにおける送信方向のトラフィックが途切れる",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvu13029",
+      "headline_en": "Intermittent Link Flaps on mGig Cat9300 switches to mGig capable endpoints",
+      "headline_ja": "mGig Cat9300スイッチとmGig対応エンドポイント間のリンクが断続的に不安定になる",
+      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvs22896",
+      "headline_en": "DHCPv6 RELAY-REPLY packet is being dropped",
+      "headline_ja": "DHCPv6 RELAY-REPLY パケットがドロップされています。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvs84212",
+      "headline_en": "DHCP server sends out a NAK packet during DHCP renewal process.",
+      "headline_ja": "DHCPサーバーは、DHCPの更新処理中にNAKパケットを送信します。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvs97551",
+      "headline_en": "Unable to use VLAN range 4084-4095 for any business operations",
+      "headline_ja": "VLAN範囲4084～4095は、いかなる業務用途にも使用できません",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvt13518",
+      "headline_en": "QoS ACL matching incorrectly when udp range is used",
+      "headline_ja": "UDP範囲を使用した場合、QoS ACLの照合が正しく行われない",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvt27720",
+      "headline_en": "Interface remains down, down after changing access vlan and bouncing interface.",
+      "headline_ja": "インターフェースはダウンしたままで、アクセスVLANを変更しインターフェースをリセットした後もダウンです。",
+      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvu15010",
+      "headline_en": "CMAND crash on 9300 FIAB",
+      "headline_ja": "9300 FIAB での CMAND のクラッシュ",
+      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvz85562",
+      "headline_en": "Link may not come up between C9300 and C9500 at 25G with SFP-10/25G-CSR-S",
+      "headline_ja": "SFP-10/25G-CSR-S を使用した場合、C9300 と C9500 間の 25G 接続が確立されない可能性があります。",
+      "versions": "IOS XE 17.3系 / 修正済み: 17.3.5 | IOS XE 17.6系 / 修正済み: 17.6.3 | IOS XE 17.7系 / 未修正（17.7.x の Open Caveats） | IOS XE 17.8系 / 修正済み: 17.8.1",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvv82624",
+      "headline_en": "C9130 AP having issue with Speed Auto Negotiion on MGIG port with C9300-48UXM",
+      "headline_ja": "C9130 APがC9300-48UXMのMGIGポートで速度自動ネゴシエーションに問題があります",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvv91619",
+      "headline_en": "Crash seen after removing/defaulting REP interfaces using range config",
+      "headline_ja": "range config を使用して REP インターフェースを削除またはデフォルト設定に戻した後にクラッシュが発生した",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw17155",
+      "headline_en": "Notification timer Expired for RF Client: Inline Power rf client(505)",
+      "headline_ja": "RFクライアントの通知タイマーが期限切れになりました：Inline Power rf client(505)",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw17869",
+      "headline_en": "Uplink port goes down after \"no switchport\" is issued",
+      "headline_ja": "「no switchport」を実行した後、アップリンクポートがダウンします。",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw67128",
+      "headline_en": "Purchase info should be protected and shouldn't be able to erase.",
+      "headline_ja": "購入情報は保護されるべきであり、削除できないようにすべきです。",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvx99784",
+      "headline_en": "CPU drop was seen when more than 1.4Gbps traffic come to CPU",
+      "headline_ja": "CPUへのトラフィックが1.4Gbpsを超えると、CPUの負荷低下が見られた",
+      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw22989",
+      "headline_en": "Static mode Dual Signature Powered Device can draw more than its class values on C9300",
+      "headline_ja": "クラス値を超える電流を引き出すことができる、スタティックモードデュアルシグネチャ電源装置（C9300）",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw79182",
+      "headline_en": "Dynamic power budget values in Ring stack-power on C9300",
+      "headline_ja": "C9300におけるリング・スタック・パワーの動的電力バジェット値",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCvw99523",
+      "headline_en": "Dynamic power budget negotiation take too long in Ring stack-power on C9300",
+      "headline_ja": "C9300のRingスタック電源において、動的な電力バジェットのネゴシエーションに時間がかかりすぎる",
+      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats） | IOS XE 17.6系 / 未修正（17.6.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwb17436",
+      "headline_en": "traffic drop and Rcv-Err when c9300 mgig switch 10g port connected with 2960 1gig ethernet port",
+      "headline_ja": "c9300 Mgigスイッチの10Gポートを2960の1Gイーサネットポートに接続したときに、トラフィックがドロップし、Rcv‑Errが発生する。",
+      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "source": "IOS XE リリースノート (Catalyst 9300)",
+      "id": "CSCwa06718",
+      "headline_en": "9500X Reload: No control packet flow due to which all protocols failing b/w 9500X and 9300L",
+      "headline_ja": "9500Xの再起動：制御パケットのフローがないため、9500Xと9300L間のすべてのプロトコルが機能しなくなっている",
+      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
+      "product": "IOS XE",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
+      "date": null,
+      "cvss": null,
+      "kev": null,
+      "epss": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -994,100 +1414,10 @@
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr92287",
-      "headline_en": "EPC with packet-len opt breaks CPU in-band path for bigger frames",
-      "headline_ja": "EPCのパケット長オプションは、より大きなフレームでCPUのインバンドパスを破壊します",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.6 | IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvt13518",
-      "headline_en": "QoS ACL matching incorrectly when udp range is used",
-      "headline_ja": "UDP範囲を使用した場合、QoS ACLの照合が正しく行われない",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.6 | IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvu13029",
-      "headline_en": "Intermittent Link Flaps on mGig Cat9300 switches to mGig capable endpoints",
-      "headline_ja": "mGig Cat9300スイッチとmGig対応エンドポイント間のリンクが断続的に不安定になる",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.6 | IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
       "id": "CSCvo56403",
       "headline_en": "Standby Switch Stuck in HA Sync config after Stack-Merge",
       "headline_ja": "スタックマージ後にスタンバイスイッチがHA同期設定で詰まっている",
       "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.11系 / 未修正（16.11.x の Open Caveats） | IOS XE 16.12系 / 修正済み: 16.12.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvq72472",
-      "headline_en": "Private-vlan mapping XXX configuration under SVI is lost from run config after switch reload",
-      "headline_ja": "スイッチのリロード後、SVI 下のプライベート VLAN マッピング XXX の設定が実行設定から消失する",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.12系 / 修正済み: 16.12.3 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr88090",
-      "headline_en": "Cat3k/9k crash on running show platform software fed switch 1 fss abstraction",
-      "headline_ja": "Cat3k/9kは、Show Platformソフトウェアを実行中に、スイッチ1のFSS抽象化を処理する際にクラッシュする",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.12系 / 修正済み: 16.12.3 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr98281",
-      "headline_en": "After valid ip conflict, SVI admin down responds to GARP",
-      "headline_ja": "有効な IP コンフリクトが起きた後、SVI が管理ダウンになると GARP が応答します。",
-      "versions": "IOS XE 16.9系 / 修正済み: 16.9.5 | IOS XE 16.12系 / 修正済み: 16.12.3 | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
       "product": "IOS XE",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-9/release_notes/ol-16-9-9300.html",
       "date": null,
@@ -1234,342 +1564,12 @@
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr87767",
-      "headline_en": "PDs not detected and powered up on 9300 with 2-pair cables",
-      "headline_ja": "2ペアケーブルを使用した場合、9300でPDが検出されず、電源が入らない",
-      "versions": "IOS XE 16.12系 / 未修正（16.12.x の Open Caveats） | IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
       "id": "CSCvs89494",
       "headline_en": "C9300-24UX-A connected to 3rd party device stop packet forwarding",
       "headline_ja": "C9300-24UX-Aがサードパーティ製デバイスに接続されていると、パケット転送が停止する",
       "versions": "IOS XE 16.12系 / 未修正（16.12.x の Open Caveats）",
       "product": "IOS XE",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs22896",
-      "headline_en": "DHCPv6 RELAY-REPLY packet is being dropped",
-      "headline_ja": "DHCPv6 RELAY-REPLY パケットがドロップされています。",
-      "versions": "IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs97551",
-      "headline_en": "Unable to use VLAN range 4084-4095 for any business operations",
-      "headline_ja": "VLAN範囲4084～4095は、いかなる業務用途にも使用できません",
-      "versions": "IOS XE 16.12系 / 修正済み: 16.12.4 | IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/16-12/release_notes/ol-16-12-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr92660",
-      "headline_en": "STP BPDUs not being sent from FED to IOSd",
-      "headline_ja": "FEDからIOSdへSTP BPDUが送信されていない",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr98683",
-      "headline_en": "During repeated reload test one of the switch members in a stack may takes more time to come up",
-      "headline_ja": "リロードテストを繰り返す際、スタック内のスイッチメンバーのひとつが起動に時間がかかることがあります。",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvr99132",
-      "headline_en": "SPANed multicast packet reduced TTL",
-      "headline_ja": "SPANedマルチキャストパケットのTTLが短縮された",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs14893",
-      "headline_en": "802.1x-MultiAuth/MultiDomain: C9K - Traffic drop in egress direction for Data-Vlan on a Auth port",
-      "headline_ja": "802.1x-MultiAuth/MultiDomain: C9K - 認証ポート上のデータVLANにおける送信方向のトラフィックが途切れる",
-      "versions": "IOS XE 17.1系 / 未修正（17.1.x の Open Caveats） | IOS XE 17.2系 / 修正済み: 17.2.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-1/release_notes/ol-17-1-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvs84212",
-      "headline_en": "DHCP server sends out a NAK packet during DHCP renewal process.",
-      "headline_ja": "DHCPサーバーは、DHCPの更新処理中にNAKパケットを送信します。",
-      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats） | IOS XE 17.3系 / 修正済み: 17.3.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvt27720",
-      "headline_en": "Interface remains down, down after changing access vlan and bouncing interface.",
-      "headline_ja": "インターフェースはダウンしたままで、アクセスVLANを変更しインターフェースをリセットした後もダウンです。",
-      "versions": "IOS XE 17.2系 / 未修正（17.2.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-2/release_notes/ol-17-2-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvu15010",
-      "headline_en": "CMAND crash on 9300 FIAB",
-      "headline_ja": "9300 FIAB での CMAND のクラッシュ",
-      "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvz85562",
-      "headline_en": "Link may not come up between C9300 and C9500 at 25G with SFP-10/25G-CSR-S",
-      "headline_ja": "SFP-10/25G-CSR-S を使用した場合、C9300 と C9500 間の 25G 接続が確立されない可能性があります。",
-      "versions": "IOS XE 17.3系 / 修正済み: 17.3.5 | IOS XE 17.6系 / 修正済み: 17.6.3 | IOS XE 17.7系 / 未修正（17.7.x の Open Caveats） | IOS XE 17.8系 / 修正済み: 17.8.1",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-3/release_notes/ol-17-3-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvv82624",
-      "headline_en": "C9130 AP having issue with Speed Auto Negotiion on MGIG port with C9300-48UXM",
-      "headline_ja": "C9130 APがC9300-48UXMのMGIGポートで速度自動ネゴシエーションに問題があります",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvv91619",
-      "headline_en": "Crash seen after removing/defaulting REP interfaces using range config",
-      "headline_ja": "range config を使用して REP インターフェースを削除またはデフォルト設定に戻した後にクラッシュが発生した",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw17155",
-      "headline_en": "Notification timer Expired for RF Client: Inline Power rf client(505)",
-      "headline_ja": "RFクライアントの通知タイマーが期限切れになりました：Inline Power rf client(505)",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw17869",
-      "headline_en": "Uplink port goes down after \"no switchport\" is issued",
-      "headline_ja": "「no switchport」を実行した後、アップリンクポートがダウンします。",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw67128",
-      "headline_en": "Purchase info should be protected and shouldn't be able to erase.",
-      "headline_ja": "購入情報は保護されるべきであり、削除できないようにすべきです。",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvx99784",
-      "headline_en": "CPU drop was seen when more than 1.4Gbps traffic come to CPU",
-      "headline_ja": "CPUへのトラフィックが1.4Gbpsを超えると、CPUの負荷低下が見られた",
-      "versions": "IOS XE 17.4系 / 未修正（17.4.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-4/release_notes/ol-17-4-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw22989",
-      "headline_en": "Static mode Dual Signature Powered Device can draw more than its class values on C9300",
-      "headline_ja": "クラス値を超える電流を引き出すことができる、スタティックモードデュアルシグネチャ電源装置（C9300）",
-      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw79182",
-      "headline_en": "Dynamic power budget values in Ring stack-power on C9300",
-      "headline_ja": "C9300におけるリング・スタック・パワーの動的電力バジェット値",
-      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCvw99523",
-      "headline_en": "Dynamic power budget negotiation take too long in Ring stack-power on C9300",
-      "headline_ja": "C9300のRingスタック電源において、動的な電力バジェットのネゴシエーションに時間がかかりすぎる",
-      "versions": "IOS XE 17.5系 / 未修正（17.5.x の Open Caveats） | IOS XE 17.6系 / 未修正（17.6.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-5/release_notes/ol-17-5-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCwb17436",
-      "headline_en": "traffic drop and Rcv-Err when c9300 mgig switch 10g port connected with 2960 1gig ethernet port",
-      "headline_ja": "c9300 Mgigスイッチの10Gポートを2960の1Gイーサネットポートに接続したときに、トラフィックがドロップし、Rcv‑Errが発生する。",
-      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
-      "date": null,
-      "cvss": null,
-      "kev": null,
-      "epss": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "source": "IOS XE リリースノート (Catalyst 9300)",
-      "id": "CSCwa06718",
-      "headline_en": "9500X Reload: No control packet flow due to which all protocols failing b/w 9500X and 9300L",
-      "headline_ja": "9500Xの再起動：制御パケットのフローがないため、9500Xと9300L間のすべてのプロトコルが機能しなくなっている",
-      "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
-      "product": "IOS XE",
-      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-8/release_notes/ol-17-8-9300.html",
       "date": null,
       "cvss": null,
       "kev": null,
