@@ -1,6 +1,6 @@
 {
   "label": "Cisco IOS XE",
-  "generated_at": "2026-12-24T05:07:40+00:00",
+  "generated_at": "2026-12-25T04:47:33+00:00",
   "count": 361,
   "retention_days": 365,
   "rows": [
@@ -17,7 +17,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -32,7 +32,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -47,7 +47,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -62,7 +62,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -77,7 +77,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -92,7 +92,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -107,7 +107,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -122,7 +122,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -137,7 +137,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -152,7 +152,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -167,7 +167,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -182,7 +182,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -197,7 +197,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -212,7 +212,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -227,7 +227,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -242,7 +242,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -257,7 +257,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -272,7 +272,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -287,7 +287,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -302,7 +302,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300, 9400)",
@@ -317,7 +317,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -332,7 +332,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -347,7 +347,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -362,7 +362,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -377,7 +377,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -392,7 +392,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -407,7 +407,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -422,7 +422,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -437,7 +437,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -452,7 +452,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -467,7 +467,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -482,7 +482,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -497,7 +497,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -512,7 +512,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -527,7 +527,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -542,7 +542,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -557,7 +557,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -572,7 +572,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -587,7 +587,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -602,7 +602,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -617,7 +617,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -632,7 +632,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -647,7 +647,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -662,7 +662,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -677,7 +677,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -692,7 +692,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -707,7 +707,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -722,7 +722,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -737,7 +737,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -752,7 +752,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -767,7 +767,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -781,7 +781,7 @@
       "kev": false,
       "epss": 0.00408,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 9.0)",
@@ -795,7 +795,7 @@
       "kev": false,
       "epss": 0.0026,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -809,7 +809,7 @@
       "kev": false,
       "epss": 0.00327,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -823,7 +823,7 @@
       "kev": false,
       "epss": 0.00277,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -837,7 +837,7 @@
       "kev": false,
       "epss": 0.00277,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -851,7 +851,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -865,7 +865,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -879,7 +879,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -893,7 +893,7 @@
       "kev": false,
       "epss": 0.00328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -907,7 +907,7 @@
       "kev": false,
       "epss": 0.00353,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.3)",
@@ -921,7 +921,7 @@
       "kev": false,
       "epss": 0.00158,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -935,7 +935,7 @@
       "kev": false,
       "epss": 0.0032,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -950,7 +950,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS -)",
@@ -964,7 +964,7 @@
       "kev": false,
       "epss": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -979,7 +979,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -994,7 +994,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1009,7 +1009,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1024,7 +1024,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1039,7 +1039,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1054,7 +1054,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -1069,7 +1069,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1084,7 +1084,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1099,7 +1099,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1114,7 +1114,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1129,7 +1129,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1144,7 +1144,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1159,7 +1159,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1174,7 +1174,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -1189,7 +1189,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -1204,7 +1204,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1218,7 +1218,7 @@
       "kev": false,
       "epss": 0.00412,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1232,7 +1232,7 @@
       "kev": false,
       "epss": 0.00415,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1246,7 +1246,7 @@
       "kev": false,
       "epss": 0.00415,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1260,7 +1260,7 @@
       "kev": false,
       "epss": 0.00333,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1274,7 +1274,7 @@
       "kev": false,
       "epss": 0.00195,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1288,7 +1288,7 @@
       "kev": false,
       "epss": 0.00106,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1302,7 +1302,7 @@
       "kev": false,
       "epss": 0.00111,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -1316,7 +1316,7 @@
       "kev": false,
       "epss": 0.00186,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -1330,7 +1330,7 @@
       "kev": false,
       "epss": 0.00183,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1344,7 +1344,7 @@
       "kev": false,
       "epss": 0.0032,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1358,7 +1358,7 @@
       "kev": false,
       "epss": 0.00333,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.8)",
@@ -1372,7 +1372,7 @@
       "kev": false,
       "epss": 0.00229,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -1387,7 +1387,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -1402,7 +1402,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -1417,7 +1417,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 9.0)",
@@ -1431,7 +1431,7 @@
       "kev": false,
       "epss": 0.07644,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1445,7 +1445,7 @@
       "kev": false,
       "epss": 0.00572,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1459,7 +1459,7 @@
       "kev": false,
       "epss": 0.00512,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -1473,7 +1473,7 @@
       "kev": false,
       "epss": 0.00498,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1487,7 +1487,7 @@
       "kev": true,
       "epss": 0.43846,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1501,7 +1501,7 @@
       "kev": false,
       "epss": 0.00458,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1515,7 +1515,7 @@
       "kev": false,
       "epss": 0.00233,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1529,7 +1529,7 @@
       "kev": false,
       "epss": 0.00165,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1543,7 +1543,7 @@
       "kev": false,
       "epss": 0.00194,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1557,7 +1557,7 @@
       "kev": false,
       "epss": 0.00132,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -1571,7 +1571,7 @@
       "kev": false,
       "epss": 0.00335,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1585,7 +1585,7 @@
       "kev": false,
       "epss": 0.00314,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1599,7 +1599,7 @@
       "kev": false,
       "epss": 0.00392,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1613,7 +1613,7 @@
       "kev": false,
       "epss": 0.00229,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1627,7 +1627,7 @@
       "kev": false,
       "epss": 0.00551,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1641,7 +1641,7 @@
       "kev": false,
       "epss": 0.00773,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.6)",
@@ -1655,7 +1655,7 @@
       "kev": false,
       "epss": 0.00773,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 10.0)",
@@ -1669,7 +1669,7 @@
       "kev": false,
       "epss": 0.28402,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -1683,7 +1683,7 @@
       "kev": false,
       "epss": 0.00923,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1697,7 +1697,7 @@
       "kev": false,
       "epss": 0.00571,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1711,7 +1711,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -1725,7 +1725,7 @@
       "kev": false,
       "epss": 0.00556,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1739,7 +1739,7 @@
       "kev": false,
       "epss": 0.0049,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1753,7 +1753,7 @@
       "kev": false,
       "epss": 0.00237,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1767,7 +1767,7 @@
       "kev": false,
       "epss": 0.00248,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1781,7 +1781,7 @@
       "kev": false,
       "epss": 0.00254,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -1795,7 +1795,7 @@
       "kev": false,
       "epss": 0.00254,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1809,7 +1809,7 @@
       "kev": false,
       "epss": 0.00175,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -1823,7 +1823,7 @@
       "kev": false,
       "epss": 0.00174,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1837,7 +1837,7 @@
       "kev": false,
       "epss": 0.00462,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -1851,7 +1851,7 @@
       "kev": false,
       "epss": 0.00433,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -1865,7 +1865,7 @@
       "kev": false,
       "epss": 0.00177,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.4)",
@@ -1879,7 +1879,7 @@
       "kev": false,
       "epss": 0.0034,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1893,7 +1893,7 @@
       "kev": false,
       "epss": 0.00541,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1907,7 +1907,7 @@
       "kev": false,
       "epss": 0.00433,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1921,7 +1921,7 @@
       "kev": false,
       "epss": 0.00349,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1935,7 +1935,7 @@
       "kev": false,
       "epss": 0.00244,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -1949,7 +1949,7 @@
       "kev": false,
       "epss": 0.00426,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1963,7 +1963,7 @@
       "kev": false,
       "epss": 0.00778,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -1977,7 +1977,7 @@
       "kev": false,
       "epss": 0.00759,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -1991,7 +1991,7 @@
       "kev": false,
       "epss": 0.005,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2005,7 +2005,7 @@
       "kev": false,
       "epss": 0.00575,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2019,7 +2019,7 @@
       "kev": false,
       "epss": 0.0098,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2033,7 +2033,7 @@
       "kev": false,
       "epss": 0.00568,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2047,7 +2047,7 @@
       "kev": false,
       "epss": 0.00662,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2061,7 +2061,7 @@
       "kev": false,
       "epss": 0.0086,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2075,7 +2075,7 @@
       "kev": false,
       "epss": 0.0063,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -2089,7 +2089,7 @@
       "kev": false,
       "epss": 0.00298,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2103,7 +2103,7 @@
       "kev": false,
       "epss": 0.00264,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -2117,7 +2117,7 @@
       "kev": false,
       "epss": 0.00417,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -2131,7 +2131,7 @@
       "kev": false,
       "epss": 0.00276,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -2145,7 +2145,7 @@
       "kev": false,
       "epss": 0.00257,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2159,7 +2159,7 @@
       "kev": false,
       "epss": 0.00256,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS 6.1)",
@@ -2173,7 +2173,7 @@
       "kev": false,
       "epss": 0.00498,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2187,7 +2187,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2201,7 +2201,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2215,7 +2215,7 @@
       "kev": false,
       "epss": 0.00803,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2229,7 +2229,7 @@
       "kev": false,
       "epss": 0.00816,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2243,7 +2243,7 @@
       "kev": false,
       "epss": 0.00256,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2257,7 +2257,7 @@
       "kev": false,
       "epss": 0.00322,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2271,7 +2271,7 @@
       "kev": false,
       "epss": 0.00726,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2285,7 +2285,7 @@
       "kev": false,
       "epss": 0.00546,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -2299,7 +2299,7 @@
       "kev": false,
       "epss": 0.00188,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS 5.9)",
@@ -2313,7 +2313,7 @@
       "kev": false,
       "epss": 0.00249,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -2327,7 +2327,7 @@
       "kev": false,
       "epss": 0.00451,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.6)",
@@ -2341,7 +2341,7 @@
       "kev": false,
       "epss": 0.00102,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2355,7 +2355,7 @@
       "kev": false,
       "epss": 0.00146,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -2369,7 +2369,7 @@
       "kev": true,
       "epss": 0.92938,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 10.0)",
@@ -2383,7 +2383,7 @@
       "kev": true,
       "epss": 0.99781,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2397,7 +2397,7 @@
       "kev": false,
       "epss": 0.00682,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.8)",
@@ -2411,7 +2411,7 @@
       "kev": false,
       "epss": 0.0099,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2425,7 +2425,7 @@
       "kev": false,
       "epss": 0.00866,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2439,7 +2439,7 @@
       "kev": false,
       "epss": 0.00935,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2453,7 +2453,7 @@
       "kev": false,
       "epss": 0.00877,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2467,7 +2467,7 @@
       "kev": false,
       "epss": 0.00866,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.0)",
@@ -2481,7 +2481,7 @@
       "kev": false,
       "epss": 0.00785,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.6)",
@@ -2495,7 +2495,7 @@
       "kev": true,
       "epss": 0.02504,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2509,7 +2509,7 @@
       "kev": false,
       "epss": 0.00267,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2523,7 +2523,7 @@
       "kev": false,
       "epss": 0.00951,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2537,7 +2537,7 @@
       "kev": false,
       "epss": 0.0098,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2551,7 +2551,7 @@
       "kev": false,
       "epss": 0.0098,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2565,7 +2565,7 @@
       "kev": false,
       "epss": 0.00206,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2579,7 +2579,7 @@
       "kev": false,
       "epss": 0.00222,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2593,7 +2593,7 @@
       "kev": false,
       "epss": 0.00303,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2607,7 +2607,7 @@
       "kev": false,
       "epss": 0.00775,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2621,7 +2621,7 @@
       "kev": false,
       "epss": 0.00684,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2635,7 +2635,7 @@
       "kev": false,
       "epss": 0.01714,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2649,7 +2649,7 @@
       "kev": false,
       "epss": 0.00375,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -2663,7 +2663,7 @@
       "kev": false,
       "epss": 0.00168,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS 7.2)",
@@ -2677,7 +2677,7 @@
       "kev": false,
       "epss": 0.01437,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2691,7 +2691,7 @@
       "kev": false,
       "epss": 0.01022,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2705,7 +2705,7 @@
       "kev": false,
       "epss": 0.01053,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -2719,7 +2719,7 @@
       "kev": false,
       "epss": 0.00974,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2733,7 +2733,7 @@
       "kev": false,
       "epss": 0.00304,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -2747,7 +2747,7 @@
       "kev": false,
       "epss": 0.00221,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.6)",
@@ -2761,7 +2761,7 @@
       "kev": false,
       "epss": 0.00289,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2775,7 +2775,7 @@
       "kev": false,
       "epss": 0.0127,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2789,7 +2789,7 @@
       "kev": false,
       "epss": 0.01355,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2803,7 +2803,7 @@
       "kev": false,
       "epss": 0.01084,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2817,7 +2817,7 @@
       "kev": false,
       "epss": 0.01327,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.9)",
@@ -2831,7 +2831,7 @@
       "kev": false,
       "epss": 0.00362,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.5)",
@@ -2845,7 +2845,7 @@
       "kev": false,
       "epss": 0.00845,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2859,7 +2859,7 @@
       "kev": false,
       "epss": 0.01165,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -2873,7 +2873,7 @@
       "kev": false,
       "epss": 0.0021,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2887,7 +2887,7 @@
       "kev": false,
       "epss": 0.01155,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2901,7 +2901,7 @@
       "kev": false,
       "epss": 0.01495,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2915,7 +2915,7 @@
       "kev": false,
       "epss": 0.01346,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -2929,7 +2929,7 @@
       "kev": false,
       "epss": 0.00961,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -2943,7 +2943,7 @@
       "kev": false,
       "epss": 0.00232,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -2957,7 +2957,7 @@
       "kev": false,
       "epss": 0.01149,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -2971,7 +2971,7 @@
       "kev": false,
       "epss": 0.00523,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2985,7 +2985,7 @@
       "kev": false,
       "epss": 0.01175,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -2999,7 +2999,7 @@
       "kev": false,
       "epss": 0.0131,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3013,7 +3013,7 @@
       "kev": false,
       "epss": 0.00283,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -3027,7 +3027,7 @@
       "kev": false,
       "epss": 0.01605,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3041,7 +3041,7 @@
       "kev": false,
       "epss": 0.00307,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 10.0)",
@@ -3055,7 +3055,7 @@
       "kev": false,
       "epss": 0.02964,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -3069,7 +3069,7 @@
       "kev": false,
       "epss": 0.02629,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 9.8)",
@@ -3083,7 +3083,7 @@
       "kev": false,
       "epss": 0.01758,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3097,7 +3097,7 @@
       "kev": false,
       "epss": 0.0139,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3111,7 +3111,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3125,7 +3125,7 @@
       "kev": false,
       "epss": 0.00978,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3139,7 +3139,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -3153,7 +3153,7 @@
       "kev": false,
       "epss": 0.01187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.7)",
@@ -3167,7 +3167,7 @@
       "kev": false,
       "epss": 0.01069,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3181,7 +3181,7 @@
       "kev": false,
       "epss": 0.00783,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3195,7 +3195,7 @@
       "kev": false,
       "epss": 0.00389,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3209,7 +3209,7 @@
       "kev": false,
       "epss": 0.0036,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3223,7 +3223,7 @@
       "kev": false,
       "epss": 0.01187,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3237,7 +3237,7 @@
       "kev": false,
       "epss": 0.00357,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3251,7 +3251,7 @@
       "kev": false,
       "epss": 0.00357,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3265,7 +3265,7 @@
       "kev": false,
       "epss": 0.00245,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -3279,7 +3279,7 @@
       "kev": false,
       "epss": 0.00266,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -3293,7 +3293,7 @@
       "kev": false,
       "epss": 0.01328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.8)",
@@ -3307,7 +3307,7 @@
       "kev": false,
       "epss": 0.00909,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -3321,7 +3321,7 @@
       "kev": false,
       "epss": 0.0025,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3335,7 +3335,7 @@
       "kev": false,
       "epss": 0.01006,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.7)",
@@ -3349,7 +3349,7 @@
       "kev": false,
       "epss": 0.01194,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3363,7 +3363,7 @@
       "kev": false,
       "epss": 0.01565,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.6)",
@@ -3377,7 +3377,7 @@
       "kev": false,
       "epss": 0.01566,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -3391,7 +3391,7 @@
       "kev": false,
       "epss": 0.03466,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 8.1)",
@@ -3405,7 +3405,7 @@
       "kev": false,
       "epss": 0.02365,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3419,7 +3419,7 @@
       "kev": false,
       "epss": 0.00252,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.8)",
@@ -3433,7 +3433,7 @@
       "kev": false,
       "epss": 0.00231,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.5)",
@@ -3447,7 +3447,7 @@
       "kev": false,
       "epss": 0.01679,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3461,7 +3461,7 @@
       "kev": false,
       "epss": 0.00422,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.4)",
@@ -3475,7 +3475,7 @@
       "kev": false,
       "epss": 0.00629,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.3)",
@@ -3489,7 +3489,7 @@
       "kev": false,
       "epss": 0.0036,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 7.2)",
@@ -3503,7 +3503,7 @@
       "kev": false,
       "epss": 0.07429,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3517,7 +3517,7 @@
       "kev": false,
       "epss": 0.00234,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3531,7 +3531,7 @@
       "kev": false,
       "epss": 0.0039,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.8)",
@@ -3545,7 +3545,7 @@
       "kev": false,
       "epss": 0.00407,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3559,7 +3559,7 @@
       "kev": false,
       "epss": 0.00251,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.7)",
@@ -3573,7 +3573,7 @@
       "kev": false,
       "epss": 0.00323,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.6)",
@@ -3587,7 +3587,7 @@
       "kev": false,
       "epss": 0.00266,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.1)",
@@ -3601,7 +3601,7 @@
       "kev": false,
       "epss": 0.00281,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 6.0)",
@@ -3615,7 +3615,7 @@
       "kev": false,
       "epss": 0.00293,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.5)",
@@ -3629,7 +3629,7 @@
       "kev": false,
       "epss": 0.02444,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.3)",
@@ -3643,7 +3643,7 @@
       "kev": false,
       "epss": 0.01335,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3657,7 +3657,7 @@
       "kev": false,
       "epss": 0.00288,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3671,7 +3671,7 @@
       "kev": false,
       "epss": 0.00322,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 5.1)",
@@ -3685,7 +3685,7 @@
       "kev": false,
       "epss": 0.00355,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.8)",
@@ -3699,7 +3699,7 @@
       "kev": false,
       "epss": 0.00669,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3713,7 +3713,7 @@
       "kev": false,
       "epss": 0.00328,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.4)",
@@ -3727,7 +3727,7 @@
       "kev": false,
       "epss": 0.00241,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "NVD (CVSS 4.3)",
@@ -3741,7 +3741,7 @@
       "kev": false,
       "epss": 0.00989,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS 9.8)",
@@ -3755,7 +3755,7 @@
       "kev": true,
       "epss": 0.99479,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "Cisco PSIRT (CVSS 8.8)",
@@ -3769,7 +3769,7 @@
       "kev": true,
       "epss": 0.70354,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3784,7 +3784,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -3799,7 +3799,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3814,7 +3814,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3829,7 +3829,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3844,7 +3844,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3859,7 +3859,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -3874,7 +3874,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3889,7 +3889,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3904,7 +3904,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -3919,7 +3919,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3934,7 +3934,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3949,7 +3949,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3964,7 +3964,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -3979,7 +3979,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300, 9400)",
@@ -3994,7 +3994,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4009,7 +4009,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300, 9500)",
@@ -4024,7 +4024,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4039,7 +4039,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -4054,7 +4054,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -4069,7 +4069,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -4084,7 +4084,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200, 9300, 9400, 9500)",
@@ -4099,7 +4099,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300, 9400)",
@@ -4114,7 +4114,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4129,7 +4129,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4144,7 +4144,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4159,7 +4159,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4174,7 +4174,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
@@ -4189,7 +4189,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -4204,7 +4204,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -4219,7 +4219,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -4234,7 +4234,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -4249,7 +4249,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -4264,7 +4264,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9200)",
@@ -4279,7 +4279,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4294,7 +4294,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4309,7 +4309,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4324,7 +4324,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4339,7 +4339,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4354,7 +4354,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4369,7 +4369,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4384,7 +4384,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4399,7 +4399,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4414,7 +4414,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4429,7 +4429,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4444,7 +4444,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9400)",
@@ -4459,7 +4459,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -4474,7 +4474,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -4489,7 +4489,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
@@ -4504,13 +4504,13 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
       "id": "CSCvk13860, CSCvs74735, CSCvt41614, CSCvu65604, CSCvv62890, CSCwc01376, CSCwc77392, CSCwe46621, CSCwe48591",
       "headline_en": "Catalyst 9500",
-      "headline_ja": "Catalyst 9500",
+      "headline_ja": "カタリスト 9500",
       "versions": "IOS XE 17.3系 / 未修正（17.3.x の Open Caveats）",
       "product": "IOS XE（Catalyst 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-3/release_notes/ol-17-3-9500.html",
@@ -4519,13 +4519,13 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9500)",
       "id": "CSCwb35186",
       "headline_en": "Catalyst 9500",
-      "headline_ja": "Catalyst 9500",
+      "headline_ja": "カタリスト 9500",
       "versions": "IOS XE 17.8系 / 未修正（17.8.x の Open Caveats）",
       "product": "IOS XE（Catalyst 9500）",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-8/release_notes/ol-17-8-9500.html",
@@ -4534,7 +4534,7 @@
       "kev": null,
       "epss": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "source": "IOS XE リリースノート (Catalyst 9300)",
